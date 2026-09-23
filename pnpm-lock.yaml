@@ -136,9 +136,6 @@ importers:
       '@gemeente-denhaag/file':
         specifier: 2.7.0
         version: 2.7.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@gemeente-denhaag/icons':
-        specifier: 4.2.2
-        version: 4.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@gemeente-denhaag/process-steps':
         specifier: 4.3.4
         version: 4.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -897,12 +894,6 @@ packages:
 
   '@gemeente-denhaag/iconbutton@3.2.3':
     resolution: {integrity: sha512-6xYhVHO0be4r0W1K0pS3gjezLjpxQGWLJs9eMwhrShRK2Pif8dWI31zGg2FCz8IyMhUaoVJq3rbP1+tvtoYOmQ==}
-    peerDependencies:
-      react: 18 || 19
-      react-dom: 18 || 19
-
-  '@gemeente-denhaag/icons@4.2.2':
-    resolution: {integrity: sha512-bmLCkbZzD6L66Sm43GKiZrCDYXR+tAwpgBJhhrzmePl+qMCRtSCWC2l79fhPAkDaPQ4AuQX7W7U7V1O2iyPMRQ==}
     peerDependencies:
       react: 18 || 19
       react-dom: 18 || 19
@@ -7929,12 +7920,6 @@ snapshots:
   '@gemeente-denhaag/iconbutton@3.2.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@gemeente-denhaag/icons': 4.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      clsx: 2.1.1
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
-  '@gemeente-denhaag/icons@4.2.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
