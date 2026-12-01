@@ -113,8 +113,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       '@amsterdam/design-system-react':
-        specifier: 4.2.0
-        version: 4.2.0(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 4.5.0
+        version: 4.5.0(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@chromatic-com/storybook':
         specifier: 5.6.0
         version: 5.6.0(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
@@ -254,8 +254,8 @@ importers:
         specifier: 3.3.0
         version: 3.3.0
       '@amsterdam/design-system-react':
-        specifier: 3.3.0
-        version: 3.3.0(@amsterdam/design-system-css@3.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 4.5.0
+        version: 4.5.0(@amsterdam/design-system-css@3.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@gemeente-denhaag/action':
         specifier: 4.4.4
         version: 4.4.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -360,14 +360,8 @@ packages:
       react: 16 - 19
       react-dom: 16 - 19
 
-  '@amsterdam/design-system-react-icons@2.0.0':
-    resolution: {integrity: sha512-yMQ7aABGOTcPdOANypG9EGeHB5vBv/syX8E+La/tmsfY++CtahRylIIVuRpMq3s6g03+vbWan/ANuRA5Eu0NFg==}
-    peerDependencies:
-      react: 16 - 19
-      react-dom: 16 - 19
-
-  '@amsterdam/design-system-react-icons@2.1.0':
-    resolution: {integrity: sha512-w7KRieeZya8tOSavwoQiucu4VThhx7PamHVi8nTFTPYOfeKP3xDM0lXLtbnc8j100IBdlTZp1RPkV/z01me9Fg==}
+  '@amsterdam/design-system-react-icons@2.3.0':
+    resolution: {integrity: sha512-Sm4WR3c70bwB9UpQd7VzLI5tnJGeRyBOwzJSlqrafY5wV3ESic2GNx7I9lruO1mJN3t9/6l8826sJpiMhzP9ow==}
     peerDependencies:
       react: 16 - 19
       react-dom: 16 - 19
@@ -379,17 +373,10 @@ packages:
       react: 16 - 19
       react-dom: 16 - 19
 
-  '@amsterdam/design-system-react@3.3.0':
-    resolution: {integrity: sha512-o9jk6t18GYSF9abKmSAd6zzIk3u1Jz3sLXlnj6uLRvHBFpQOEcmp3RVAPLlw+7OZuLpubJB7dYVC8FVj186aLg==}
+  '@amsterdam/design-system-react@4.5.0':
+    resolution: {integrity: sha512-dtPhLJCLzEGioOONBicanYBd6ABRt98UCrZYDA8vQOhScrLlcZ/zF2LsVlS9/I4A4oPFDc5vqV5R9i5g8GJzWQ==}
     peerDependencies:
-      '@amsterdam/design-system-css': 3.3.0
-      react: 16 - 19
-      react-dom: 16 - 19
-
-  '@amsterdam/design-system-react@4.2.0':
-    resolution: {integrity: sha512-TfiHKhPmu4Sr17KQ8nPQmNSXrgsbkWz4W8dTvdlJJs1K7xSYY3LEwadAYvWs25pkQZ2E0Z9jz2uKKAao1s1unw==}
-    peerDependencies:
-      '@amsterdam/design-system-css': 4.2.0
+      '@amsterdam/design-system-css': 4.5.0
       react: 16 - 19
       react-dom: 16 - 19
 
@@ -456,8 +443,8 @@ packages:
     resolution: {integrity: sha512-t3yaEOuGu9NlIZ+hIeGbBjFtZT7j2cb2tg0fuaJKeGotchRjjLfrBA9Kwf8quhpP1EUuxModQg04q/mBwyg8uA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/runtime@7.29.2':
-    resolution: {integrity: sha512-JiDShH45zKHWyGe4ZNVRrCjBz8Nh9TMmZG1kh4QTK8hCBTWBi8Da+i7s1fJw7/lYpM4ccepSNfqzZ/QvABBi5g==}
+  '@babel/runtime@7.29.10':
+    resolution: {integrity: sha512-NpugTzbKgGrNe45Ui32cN8vCFFMxVtP/9rtfwv0nP5FRDAjvYBxJcLVpYA9mr1jxP6cnIT7x9LUzuDTbWYYNRA==}
     engines: {node: '>=6.9.0'}
 
   '@babel/runtime@7.29.7':
@@ -7331,12 +7318,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@amsterdam/design-system-react-icons@2.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
-  '@amsterdam/design-system-react-icons@2.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@amsterdam/design-system-react-icons@2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -7350,20 +7332,20 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@amsterdam/design-system-react@3.3.0(@amsterdam/design-system-css@3.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@amsterdam/design-system-react@4.5.0(@amsterdam/design-system-css@3.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@amsterdam/design-system-css': 3.3.0
-      '@amsterdam/design-system-react-icons': 2.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@babel/runtime': 7.29.2
+      '@amsterdam/design-system-react-icons': 2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@babel/runtime': 7.29.10
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@amsterdam/design-system-react@4.2.0(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@amsterdam/design-system-react@4.5.0(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@amsterdam/design-system-css': 4.2.0
-      '@amsterdam/design-system-react-icons': 2.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@babel/runtime': 7.29.7
+      '@amsterdam/design-system-react-icons': 2.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@babel/runtime': 7.29.10
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -7451,7 +7433,7 @@ snapshots:
 
   '@babel/runtime@7.27.4': {}
 
-  '@babel/runtime@7.29.2': {}
+  '@babel/runtime@7.29.10': {}
 
   '@babel/runtime@7.29.7': {}
 
