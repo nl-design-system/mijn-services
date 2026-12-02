@@ -200,8 +200,8 @@ importers:
         specifier: 14.0.1
         version: 14.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/design-tokens':
-        specifier: 6.2.1
-        version: 6.2.1
+        specifier: 8.2.0
+        version: 8.2.0
       '@utrecht/icon':
         specifier: 2.3.0
         version: 2.3.0
@@ -3195,8 +3195,8 @@ packages:
   '@utrecht/data-placeholder-css@3.0.1':
     resolution: {integrity: sha512-gXQ3Qrp+EUagVFaz8XWS7I014uVJe9Zq0uy9srVpOrkFfFeZsVtejddE/+AKSCxohNZYWl40wTu3V5GhdgYCEQ==}
 
-  '@utrecht/design-tokens@6.2.1':
-    resolution: {integrity: sha512-wSh0/uT8FfHM/J3fcN7ZJ80OoJpOXjEdSqLu1higSW6AHW4LYm5ZyeQFFsGcIhGlIYPSjds8ksDpizdgjoab/g==}
+  '@utrecht/design-tokens@8.2.0':
+    resolution: {integrity: sha512-SP0NFNVFyMb8VNYQfIf39fkWpyUmj8a0CnJHKNlV1NTJSxU7eQGpb37TIbQG19pvxn9nJ5EFTbEHe+c4wkVhzQ==}
 
   '@utrecht/digid-button-css@2.0.0':
     resolution: {integrity: sha512-/FynGNe2+BuQruh5K2b6pUqjLrYSVbSv867qNhxqPC/xlUTuO++drqdYFMZppQTwlLodhv3rTcZ8ghDno9+d7A==}
@@ -10631,7 +10631,7 @@ snapshots:
 
   '@utrecht/data-placeholder-css@3.0.1': {}
 
-  '@utrecht/design-tokens@6.2.1':
+  '@utrecht/design-tokens@8.2.0':
     dependencies:
       '@fontsource-variable/noto-sans': 5.2.10
 
