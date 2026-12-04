@@ -1,13 +1,13 @@
 import { Meta, StoryObj } from '@storybook/react-vite';
 import './style.css';
 import './index.scss';
+import { ProgressList, Step, SubStep } from '.';
+import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
+import { Link } from '@nl-design-system-candidate/link-react/css';
+import { Icon } from '@utrecht/component-library-react';
+import { IconArrowRight } from '@tabler/icons-react';
 
 import { FullExample } from './tsx-fragments/FullExample';
-// import { Scenario1Fragment } from './tsx-fragments/Scenario1';
-// import { Scenario2Fragment } from './tsx-fragments/Scenario2';
-// import { Scenario3Fragment } from './tsx-fragments/Scenario3';
-// import { Scenario4Fragment } from './tsx-fragments/Scenario4';
-// import { LosseStatesFragment } from './tsx-fragments/States';
 
 const meta: Meta = {
   title: 'Concepts/Progress List',
@@ -29,27 +29,35 @@ export const VoorbeeldVolledigeLijstStory: Story = {
   render: () => <FullExample />,
 };
 
-// export const Scenario1: Story = {
-//   name: 'Scenario 1: substep met achtergrond + link',
-//   render: () => <Scenario1Fragment />,
-// };
+export const Scenario1: Story = {
+  name: 'Scenario 1: substep met achtergrond + link',
+  render: () => (
+    <ProgressList aria-label="Figma scenario 1">
+      <Step status="checked" label="Ontvangen" static />
 
-// export const Scenario2: Story = {
-//   name: 'Scenario 2: substep met platte paragraaf',
-//   render: () => <Scenario2Fragment />,
-// };
+      <Step status="warning" label="In behandeling" current open dateTime="2026-05-10" dateLabel="8 mei, 2026">
+        <SubStep
+          status="warning"
+          label="Review van documenten"
+          dateTime="2026-05-10"
+          dateLabel="8 mei, 2026"
+          body={
+            <Paragraph>
+              Momenteel is het uitzonderlijk druk. Houd hierdoor rekening met 2 weken verwerkingstijd.{' '}
+              <Link href="#">
+                Documenten bekijken
+                <Icon>
+                  <IconArrowRight />
+                </Icon>
+              </Link>
+            </Paragraph>
+          }
+        />
+        <SubStep status="pending" label="Intern overleg" />
+        <SubStep status="pending" label="Stemmen" />
+      </Step>
 
-// export const Scenario3: Story = {
-//   name: 'Scenario 3: substeps zonder body',
-//   render: () => <Scenario3Fragment />,
-// };
-
-// export const Scenario4: Story = {
-//   name: 'Scenario 4: extra items voor/na',
-//   render: () => <Scenario4Fragment />,
-// };
-
-// export const LosseStates: Story = {
-//   name: 'Losse states',
-//   render: () => <LosseStatesFragment />,
-// };
+      <Step status="pending" label="Resultaat" number={3} static />
+    </ProgressList>
+  ),
+};
