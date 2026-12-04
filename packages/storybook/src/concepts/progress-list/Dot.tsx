@@ -4,7 +4,7 @@ import { IconCheck, IconX, IconExclamationMark } from '@tabler/icons-react';
 import type { Icon as TablerIcon } from '@tabler/icons-react';
 import { Icon } from '@utrecht/component-library-react';
 import '@utrecht/icon-css/dist/index.css';
-import type { ProgressListState } from './ProgressListStepData';
+import type { ProgressListStatus } from './ProgressListStepData';
 // pending & current hebben getallen - via symbol? Of ook een Icon voor consistentie? Vragen bij Robbert
 
 // DH Process Steps gebruikt aparte Step Marker import, maar die mist bepaalde accessibility dingen.
@@ -13,21 +13,21 @@ import type { ProgressListState } from './ProgressListStepData';
 // op dit moment geen forwardRef (= niet nodig denk ik? naar dot miss overkill, bij step mogelijk wel van meerwaarde)
 
 export interface DotProps {
-  state: ProgressListState;
+  status: ProgressListStatus;
   current?: boolean;
   accessibleText: string;
   symbol?: ReactNode;
   subStep?: boolean;
 }
 
-const stateIcons: Partial<Record<ProgressListState, TablerIcon>> = {
+const statusIcons: Partial<Record<ProgressListStatus, TablerIcon>> = {
   checked: IconCheck,
   error: IconX,
   warning: IconExclamationMark,
 };
 
-export function Dot({ current, state, accessibleText, symbol, subStep = false }: DotProps) {
-  const StateIcon = stateIcons[state];
+export function Dot({ current, status, accessibleText, symbol, subStep = false }: DotProps) {
+  const StatusIcon = statusIcons[status];
 
   return (
     <span
@@ -35,16 +35,16 @@ export function Dot({ current, state, accessibleText, symbol, subStep = false }:
         'denhaag-progress-list__dot',
         { 'denhaag-progress-list__dot--sub': subStep },
         { 'denhaag-progress-list__dot--current': current },
-        `denhaag-progress-list__dot--${state}`,
+        `denhaag-progress-list__dot--${status}`,
       )}
     >
       {symbol !== undefined ? (
         <span aria-hidden="true">{symbol}</span>
       ) : (
-        StateIcon &&
+        StatusIcon &&
         !subStep && (
           <Icon>
-            <StateIcon />
+            <StatusIcon />
           </Icon>
         )
       )}
