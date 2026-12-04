@@ -20,10 +20,10 @@ export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
     className,
     current,
     label,
-    state,
+    status,
     dateTime,
     dateLabel,
-    body,
+    body, // Krijgt een body op stapniveau ook een gekleurd vlak?
     bodyVariant,
     static: isStatic,
     open,
@@ -40,13 +40,14 @@ export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
     <li
       ref={forwardedRef}
       aria-current={current ? 'step' : undefined}
-      className={clsx('denhaag-progress-list__step', `denhaag-progress-list__step--${state}`, className)}
+      className={clsx('denhaag-progress-list__step', `denhaag-progress-list__step--${status}`, className)}
       {...restProps}
     >
       {renderStatic ? (
         <div className="denhaag-progress-list__step-row denhaag-progress-list__step-row--static">
           <span className="denhaag-progress-list__marker">
-            <Dot state={state} current={current} accessibleText="TODO" symbol={number} /> {/* TODO: icon ipv symbol */}
+            <Dot status={status} current={current} accessibleText="TODO" symbol={number} />{' '}
+            {/* TODO: icon ipv symbol */}
           </span>
           <span className="denhaag-progress-list__content">
             <span className="denhaag-progress-list__label">{label}</span>
@@ -56,7 +57,7 @@ export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
         <details className="denhaag-progress-list__step-row" open={open}>
           <summary className="denhaag-progress-list__step-row-button">
             <span className="denhaag-progress-list__marker">
-              <Dot state={state} current={current} accessibleText="TODO" symbol={number} />
+              <Dot status={status} current={current} accessibleText="TODO" symbol={number} />
             </span>
             <span className="denhaag-progress-list__content">
               <span className="denhaag-progress-list__label">{label}</span>
@@ -78,7 +79,7 @@ export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
                 <div
                   className={clsx(
                     'denhaag-progress-list__body',
-                    `denhaag-progress-list__body--${bodyVariant ?? state}`,
+                    `denhaag-progress-list__body--${bodyVariant ?? status}`,
                   )}
                 >
                   {body}
