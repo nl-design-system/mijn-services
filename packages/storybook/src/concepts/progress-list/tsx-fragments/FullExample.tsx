@@ -11,23 +11,26 @@ export function FullExample() {
       <Heading level={2} id="demo-progress-list-heading">
         Volledig voorbeeld van een Progress List
       </Heading>
+
       <ProgressList aria-labelledby="demo-progress-list-heading">
+        <Step label="Ontvangen" status="checked"></Step>
         <Step
           label="Ontvangen maar dan met een hele lange tekst om te testen of de chevron meegaat naar de volgende"
           dateTime="2026-05-08"
           dateLabel="8 mei, 2026"
-          state="checked"
+          status="checked"
         ></Step>
-        <Step label="In behandeling" state="warning" dateTime="2026-05-10" dateLabel="10 mei, 2026" current open>
+
+        <Step label="In behandeling" status="warning" dateTime="2026-05-10" dateLabel="10 mei, 2026" current open>
           <SubStep
             label="Review van documenten"
-            state="checked"
+            status="checked"
             dateTime="2026-05-10"
             dateLabel="10 mei, 2026"
           ></SubStep>
           <SubStep
             label="Intern overleg"
-            state="warning"
+            status="warning"
             dateTime="2026-05-10"
             dateLabel="10 mei, 2026"
             body={
@@ -42,9 +45,10 @@ export function FullExample() {
               </Paragraph>
             }
           ></SubStep>
-          <SubStep label="Stemmen" state="pending"></SubStep>
+          <SubStep label="Stemmen" status="pending"></SubStep>
         </Step>
-        <Step label="Resultaat" state="pending" number={3}></Step>
+
+        <Step label="Resultaat" status="pending" number={3}></Step>
       </ProgressList>
     </>
   );
