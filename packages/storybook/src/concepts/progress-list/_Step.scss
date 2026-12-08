@@ -2,11 +2,12 @@
 
 /* Progress List Step */
 .denhaag-progress-list__step {
-  position: relative;
   padding-block-end: var(
     --denhaag-progress-list-step-gap,
     var(--basis-space-block-lg)
   ); /* ruimte onder een hoofdstap */
+
+  position: relative;
 }
 
 .denhaag-progress-list__step:last-child {
@@ -14,13 +15,13 @@
 }
 
 .denhaag-progress-list__step:not(:last-child)::after {
+  background-color: var(--denhaag-progress-list-connector-color, var(--basis-color-default-border-subtle));
   content: "";
-  position: absolute;
-  inset-inline-start: calc(var(--_dpl-marker-col-width) / 2 - 1px);
-  inset-block-start: 0;
-  inset-block-end: 0;
   inline-size: 2px;
-  background-color: var(--denhaag-progress-list-connector-color, var(--basis-color-neutral-border-default));
+  inset-block-end: 0;
+  inset-block-start: 0;
+  inset-inline-start: calc(var(--_denhaag-progress-list-marker-col-width) / 2 - 1px);
+  position: absolute;
   z-index: 0;
 }
 
@@ -42,8 +43,8 @@
 /* eigen class op het klikbare element  */
 .denhaag-progress-list__step-row-button,
 .denhaag-progress-list__step-row--static {
-  display: flex;
   align-items: flex-start;
+  display: flex;
   gap: var(--denhaag-progress-list-marker-gap, var(--basis-space-inline-md));
 }
 
@@ -63,21 +64,25 @@
 /* geen <details> als er niets uit te klappen is, anders zou elk step een chevron tonen die niets doet */
 details.denhaag-progress-list__step-row > .denhaag-progress-list__content {
   margin-inline-start: calc(
-    var(--_dpl-marker-col-width) + var(--denhaag-progress-list-marker-gap, var(--basis-space-inline-md))
+    var(--_denhaag-progress-list-marker-col-width) +
+      var(--denhaag-progress-list-marker-gap, var(--basis-space-inline-md))
   );
 }
 
 /* Chevron (utrecht-icon-mixin) */
+
 /* ?: Gebruik verschillende icons, hier Utrecht maar bij Dot ook DH. Beter consistent houden? */
 .denhaag-progress-list__chevron {
   --utrecht-icon-size: var(--denhaag-progress-list-chevron-size, 1.25rem);
-  --utrecht-icon-color: var(--denhaag-progress-list-chevron-color, var(--basis-color-text-muted));
-  display: flex; /* wrapper = exact de icoongrootte, draait om het midden van het icoon */
+  --utrecht-icon-color: var(--denhaag-progress-list-chevron-color, var(--basis-color-default-color-subtle));
+
   align-self: center;
+  display: flex; /* wrapper = exact de icoongrootte, draait om het midden van het icoon */
   flex-shrink: 0;
+
   /* rotatiewaarde als token ipv hardcoded */
   transform: var(--denhaag-progress-list-chevron-transform, rotate(0deg));
-  transition: transform 0.15s ease;
+  transition: transform 150ms ease;
 }
 
 .denhaag-progress-list__step-row[open] > .denhaag-progress-list__step-row-button .denhaag-progress-list__chevron {
