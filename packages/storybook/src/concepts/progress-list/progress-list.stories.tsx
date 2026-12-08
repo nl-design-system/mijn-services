@@ -1,12 +1,11 @@
+import { Link } from '@nl-design-system-candidate/link-react/css';
+import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
 import { Meta, StoryObj } from '@storybook/react-vite';
+import { IconArrowRight } from '@tabler/icons-react';
+import { Icon } from '@utrecht/component-library-react';
 import './style.css';
 import './index.scss';
 import { ProgressList, Step, SubStep } from '.';
-import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
-import { Link } from '@nl-design-system-candidate/link-react/css';
-import { Icon } from '@utrecht/component-library-react';
-import { IconArrowRight } from '@tabler/icons-react';
-
 import { FullExample } from './tsx-fragments/FullExample';
 
 const meta: Meta = {

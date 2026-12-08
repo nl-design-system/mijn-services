@@ -1,8 +1,8 @@
-import type { ReactNode } from 'react';
-import clsx from 'clsx';
-import { IconCheck, IconX, IconExclamationMark } from '@tabler/icons-react';
+import { IconCheck, IconExclamationMark, IconX } from '@tabler/icons-react';
 import type { Icon as TablerIcon } from '@tabler/icons-react';
 import { Icon } from '@utrecht/component-library-react';
+import clsx from 'clsx';
+import type { ReactNode } from 'react';
 import '@utrecht/icon-css/dist/index.css';
 import type { ProgressListStatus } from './ProgressListStepData';
 // pending & current hebben getallen - via symbol? Of ook een Icon voor consistentie? Vragen bij Robbert
@@ -48,8 +48,8 @@ export function Dot({ current, status, accessibleText, symbol, subStep = false }
           </Icon>
         )
       )}
-      <span className="sr-only denhaag-progress-list__sr-pause">{accessibleText}:</span>
-      <span className="sr-only"> </span>
+      <span className="denhaag-progress-list__sr-only denhaag-progress-list__sr-pause">{accessibleText}:</span>
+      <span className="denhaag-progress-list__sr-only"> </span>
     </span>
   );
 }
