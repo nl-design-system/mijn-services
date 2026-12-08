@@ -6,18 +6,21 @@
     --denhaag-progress-list-substeps-gap,
     var(--basis-space-block-md)
   ); /* ruimte boven de substappenlijst */
-  padding: 0;
+
+  padding-block: 0;
+  padding-inline: 0;
 }
 
 .denhaag-progress-list__substep {
-  position: relative;
-  display: flex;
   align-items: flex-start;
+  display: flex;
   gap: var(--denhaag-progress-list-marker-gap, var(--basis-space-inline-md));
   padding-block-end: var(
     --denhaag-progress-list-substep-gap,
     /* ruimte onder een substap (tussen substappen) */ var(--basis-space-block-lg)
-  ); /* of --denhaag-progress-list-substeps-margin-block-start omdat er anders substep en substeps is (ruimte boven de lijst, tussen de substeps)*/
+  ); /* of --denhaag-progress-list-substeps-margin-block-start omdat er anders substep en substeps is (ruimte boven de lijst, tussen de substeps) */
+
+  position: relative;
 }
 
 .denhaag-progress-list__substep:last-child {
@@ -29,13 +32,13 @@
 }
 
 .denhaag-progress-list__substep:not(:last-child)::after {
+  background-color: var(--denhaag-progress-list-connector-color, var(--basis-color-default-border-subtle));
   content: "";
-  position: absolute;
-  inset-inline-start: calc(var(--_dpl-marker-col-width) / 2 - 1px);
-  inset-block-start: 0;
-  inset-block-end: 0;
   inline-size: 2px;
-  background-color: var(--denhaag-progress-list-connector-color, var(--basis-color-neutral-border-default));
+  inset-block-end: 0;
+  inset-block-start: 0;
+  inset-inline-start: calc(var(--_denhaag-progress-list-marker-col-width) / 2 - 1px);
+  position: absolute;
   z-index: 0;
 }
 
