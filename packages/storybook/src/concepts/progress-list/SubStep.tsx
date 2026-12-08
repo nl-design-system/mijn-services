@@ -1,5 +1,5 @@
-import { forwardRef, type ComponentPropsWithoutRef } from 'react';
 import clsx from 'clsx';
+import { type ComponentPropsWithoutRef, forwardRef } from 'react';
 import { Dot } from './Dot';
 import type { ProgressListStepBase } from './ProgressListStepData';
 

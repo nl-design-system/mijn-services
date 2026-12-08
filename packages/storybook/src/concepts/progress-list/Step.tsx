@@ -1,9 +1,9 @@
-import { forwardRef, type ComponentPropsWithoutRef } from 'react';
+import { IconChevronDown } from '@tabler/icons-react';
+import { Icon } from '@utrecht/component-library-react';
 import clsx from 'clsx';
+import { type ComponentPropsWithoutRef, forwardRef } from 'react';
 import { Dot } from './Dot';
 import type { ProgressListStepBase } from './ProgressListStepData';
-import { Icon } from '@utrecht/component-library-react';
-import { IconChevronDown } from '@tabler/icons-react';
 import '@utrecht/icon-css/dist/index.css';
 
 // zelfde refactor als in SubStep

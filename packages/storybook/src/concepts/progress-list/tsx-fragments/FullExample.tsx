@@ -1,9 +1,9 @@
-import { ProgressList, Step, SubStep } from '../index';
 import { Heading } from '@nl-design-system-candidate/heading-react/css';
 import { Link } from '@nl-design-system-candidate/link-react/css';
 import { Paragraph } from '@nl-design-system-candidate/paragraph-react/css';
-import { Icon } from '@utrecht/component-library-react';
 import { IconArrowRight } from '@tabler/icons-react';
+import { Icon } from '@utrecht/component-library-react';
+import { ProgressList, Step, SubStep } from '../index';
 
 export function FullExample() {
   return (
