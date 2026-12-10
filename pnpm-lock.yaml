@@ -344,8 +344,8 @@ importers:
         specifier: 11.2.0
         version: 11.2.0
       '@rijkshuisstijl-community/components-react':
-        specifier: 15.1.1
-        version: 15.1.1(@amsterdam/design-system-css@4.2.0)(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 18.0.0
+        version: 18.0.0(@amsterdam/design-system-css@4.2.0)(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rijkshuisstijl-community/design-tokens':
         specifier: 15.0.0
         version: 15.0.0
@@ -518,6 +518,12 @@ packages:
 
   '@adobe/css-tools@4.5.0':
     resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==}
+
+  '@amsterdam/design-system-css@1.0.1':
+    resolution: {integrity: sha512-nO1QCqNC0UXEdNESeJBJ8qLnYH4zPXNLWDuD+HRoLanM8NUsLexTVt2EQ9GVT0qYW1EQGgyeou9TouLVfkqPKw==}
+    peerDependencies:
+      '@amsterdam/design-system-assets': 1.0.0
+      '@amsterdam/design-system-tokens': 1.0.1
 
   '@amsterdam/design-system-css@3.3.0':
     resolution: {integrity: sha512-PzkXkk7+1XTp2FLWvU5RTWLB6pE/KlkKtH/eE6TaM4QPzci2FKNVaPfUeOw4sZLMylfsFkK3jsiGRssAFgyvRw==}
@@ -1448,6 +1454,9 @@ packages:
       '@babel/runtime': ^7
       react: ^18 || ^19
 
+  '@nl-design-system-candidate/heading-css@1.1.3':
+    resolution: {integrity: sha512-s4ERGrHcsBkZlCc+qz8+XDB5rCpxvkxwxI2bg4OB2GDS0DU5LzjNMWhsV1I8IPOboTvWMabvrsscxVuj5Bijuw==}
+
   '@nl-design-system-candidate/heading-css@2.0.0':
     resolution: {integrity: sha512-z3SJ/wMwHkgM8RxULs5xVDEomCLM2kG6otDlLaPHBLJ3cF5ps2lC0JjvDHU2Vfz1ZHUozzb4eG4XntmRbsrXZQ==}
 
@@ -1462,6 +1471,9 @@ packages:
     peerDependencies:
       '@babel/runtime': ^7
       react: ^18 || ^19
+
+  '@nl-design-system-candidate/link-css@2.0.3':
+    resolution: {integrity: sha512-NpRIm9YDCK1bihslc9UD3OvV5hmm91Dc7v2oBIllqlZZyS1THFmPsyi+sJ1Vd7ZDa54GgqjuzUJOzAoQDJOFzQ==}
 
   '@nl-design-system-candidate/link-css@3.0.0':
     resolution: {integrity: sha512-M5J3edajdsGfcFOYuqx7tHoC0seCHqnFwh3ak6P8MAo20/OLA1Eod7lTQmoIvXzswyD6TiZp0qjLvGpwfHLqmg==}
@@ -1478,6 +1490,9 @@ packages:
       '@babel/runtime': ^7
       react: ^18 || ^19
 
+  '@nl-design-system-candidate/number-badge-css@1.1.5':
+    resolution: {integrity: sha512-H9/+72dHiuKZUk+xixykqpgoH7O70SUw1Ak71NIAscVcBbivWK4Hzj9fF4uNXpIXdERxVdiJxa1TIBhCdMRwAQ==}
+
   '@nl-design-system-candidate/number-badge-css@1.1.6':
     resolution: {integrity: sha512-xmyX+CJy8YCMHvPGF8HhQngrH7TE0FBkSWxUKGHLLjvYCJMOHyWXXoHbQGVNG6WxEkMwIjVcxbXWllKDjVThBw==}
 
@@ -1492,6 +1507,9 @@ packages:
     peerDependencies:
       '@babel/runtime': ^7
       react: ^18 || ^19
+
+  '@nl-design-system-candidate/paragraph-css@2.1.3':
+    resolution: {integrity: sha512-f3GHiSpisUZAcn4gSNpSX2C3Mhl7y9dg1TfTe+jGMtHAqau/tztrtE3H27FlwrZeVEtsUtvssRCYUA3UO/GDpQ==}
 
   '@nl-design-system-candidate/paragraph-css@3.0.0':
     resolution: {integrity: sha512-muu7/dFpaq99nsfNGvcQrXM+A19q2aOQC4fkMFkKep+U/jcJr2pl84hIFYtI5MBasdDGSiMCtnx0FTEhUvioNA==}
@@ -1954,146 +1972,146 @@ packages:
     resolution: {integrity: sha512-y+xFx+Zz54Xhr8jUdnLENYnt7Y7GEDL6Q03ga7rTtX8DVwefX9H+hQEPgJp1nda7vdH+wJ9/HBVvyfBuW9x6rA==}
     engines: {node: '>=18.17.0', npm: '>=9.5.0'}
 
-  '@rijkshuisstijl-community/accordion-css@2.1.0':
-    resolution: {integrity: sha512-8B9S/aVEUAfspyxCHKT+FyLTYHfnq+LZ69ybkZeT4fZ8lBMz14UPSr+U5sx23x3wcw4PdTEbqG4R4DNQLCXoFw==}
+  '@rijkshuisstijl-community/accordion-css@2.2.0':
+    resolution: {integrity: sha512-II3bP59xgFMaw2ejm9h85MOwj+XDlasvkxEEhCyAEGzcgG3qE7/Jn63Fn6RqIwNAdC7dXdLKg3Wj4Zgsjl9/fA==}
 
-  '@rijkshuisstijl-community/accordion-react@3.1.1':
-    resolution: {integrity: sha512-k87o1y3kbP7wsTsB9H96QlrjgxAHn0/y3FqUw1qLPBWxdwTqagIae0nHB8M0BtkUQNmmWOH67lCBUT2F+QfRYw==}
+  '@rijkshuisstijl-community/accordion-react@3.1.3':
+    resolution: {integrity: sha512-v2pscdKDn3/EKeU1gzbdkwNwomJ3sYvxfoQCLvooQAAtVGrjiEp2iCj91oL0SrkOL3Ndkv0K9j/S9WiRitFROQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/action-group-css@1.1.0':
-    resolution: {integrity: sha512-dFA/K5NkTv792k6hgBVdblct0fBHHx96mbCvpTHosCSXuYsjQsPePITBhnx0puuY9Do9XXc+5IuA0kMXlsEuRw==}
+  '@rijkshuisstijl-community/action-group-css@1.2.0':
+    resolution: {integrity: sha512-HDUtyULQv3eGoIpNBR35l55gdS2UDRmWYlTgXcf3L5FZJ0DRmd2fPLAM3RDuYkaMlxuGNL74IB3qSOgjMJoQPg==}
 
-  '@rijkshuisstijl-community/action-group-react@1.1.1':
-    resolution: {integrity: sha512-9dY9ml009aumAQAg7BiLTkZhW02YsozEVJ59q/7Cox9hy9mCKca1mYR6O0h9o8z8jHmeHlsOq1mG/dDkvJFlRQ==}
+  '@rijkshuisstijl-community/action-group-react@1.1.3':
+    resolution: {integrity: sha512-RXTLYn+XloJoPXusanCG2vPca7t6+CzKpCrCqP2UOHYYnwbDVhucn6t7tKxaAnhs4wIAVnCGCtcVZ2G23iBxAQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/alert-css@4.1.0':
-    resolution: {integrity: sha512-2jDcqYTHQmGaW46UJKir4OOugDLhAueofn1HAQWtzaK4ELWHupyuT5eR5LMKADIzSanV2yInobDi0rm5ItgecQ==}
+  '@rijkshuisstijl-community/alert-css@4.2.0':
+    resolution: {integrity: sha512-IqLWCHzr5qeI3Wo9A7jcqnlIdurdlh4oeNF+3c3X1dSY2N4wRMi9y1MiXfRYkMhW2WfUHJDxPD0HxNLa/gJs1Q==}
 
-  '@rijkshuisstijl-community/alert-react@3.1.1':
-    resolution: {integrity: sha512-MTu6XgeGBWomSE2bgx9FAAmyoPPzbdvBH/TScsUPu9vycd8zCiWAMMXnclF8eExQr1Il41dzt5dDgG5jFRB14Q==}
+  '@rijkshuisstijl-community/alert-react@3.1.4':
+    resolution: {integrity: sha512-FXyv8mRZYpXYikExuPOomAdsnu+xVU2XP9suanq/co3enF00cuAg5WH5pcM8uZvxCjW8z+hFwOuxeLEiuTpsFg==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/article-css@2.1.0':
-    resolution: {integrity: sha512-d2A7iDD5p7ZyP3ETBWkiSe9RcCvtgmXB7MR79omXTnUdMVLJThnu/U+KIQIpnNdvCTDzgqEfSlLP/UT0khgbjA==}
+  '@rijkshuisstijl-community/article-css@2.2.0':
+    resolution: {integrity: sha512-YYozIXZCB0WvOuC1w24ioNMsaQWYTAPfo8Px8NKjjoBKetw4qJtajx8QYAGAFpM8uVOIs6/+796XtkGcVHQAnQ==}
 
-  '@rijkshuisstijl-community/article-react@2.1.1':
-    resolution: {integrity: sha512-hVLM/zayQskUQ0w29dP4GVvU50mS/6UR9qudEloknsuypHDqfw75riZs2xzviiKUNqs5nNMfvO8gsgk619qY7w==}
+  '@rijkshuisstijl-community/article-react@2.1.3':
+    resolution: {integrity: sha512-jcZ50DyPejGx3wi6laOCRRrW2cdVY5eukFvLGSyl6WZd3Uwf43lL8mpz3/28yGL+cF4fHqtZBNB/vKrvWmy8mw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/blockquote-css@1.1.0':
-    resolution: {integrity: sha512-TdSRNHsP2J7cdqGqMtPopzPGO6Oztursq0ar1TM/ZzYSRkXnMfMD5s3z9o4R5Uz22VpNK3lwEt2WhOLAuC4PpQ==}
+  '@rijkshuisstijl-community/blockquote-css@1.2.0':
+    resolution: {integrity: sha512-IdAg3ew3thWBTcmlDnQxgl+hUHEdx1+kVSYUU0VuGSsYV99yNJv4GKOTueOJX8sIUxedQzoC19PjUunnDvL8Eg==}
 
-  '@rijkshuisstijl-community/blockquote-react@1.1.1':
-    resolution: {integrity: sha512-M3swLE1A05PMARvJF7ZzycPuFzOdJqYt4OLvtlA9gaH0k03Ku3GvtHAd8u3+Rjox8Tb3oCeiQoX5FHUyje6MWg==}
+  '@rijkshuisstijl-community/blockquote-react@1.1.3':
+    resolution: {integrity: sha512-DIBEt3T/n6U0wrR6TVs5N2iigE978H8pH3sozrwHQdL5wevQ1bmOTG+aJ2tu8hnvRWF0fliSx7PU6TIJOGvpkA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/body-react@1.0.1':
-    resolution: {integrity: sha512-j7liEAY4R3zKpcIzJjIhbu0mDKhZvWXoY07cVpqnr2ZMCNYl8X9b/doEngaR/ZuONpz2TE62bru3HOnBQ9+NQg==}
+  '@rijkshuisstijl-community/body-react@1.0.2':
+    resolution: {integrity: sha512-N93unDQVRSeT24bOdptlZ5TeISPczg9zMx2jHYTYxjgDzsP0WSdv8QaAW8pFfcwMvA6muMefgdFS6BDVjA+plA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/breadcrumb-nav-css@1.1.0':
-    resolution: {integrity: sha512-dT2wWbOYG1eXE8QCosPED2ShswqpIon6ymEC2uRWJ9+2zJlw1wLDwBY8LHC0ljLdLgbuaNl8fnQV0eyn4gIUXw==}
+  '@rijkshuisstijl-community/breadcrumb-nav-css@1.2.0':
+    resolution: {integrity: sha512-IJQ9G4vPLxYro8i61Toa4UnnAATNC8+hfxlgRUbvoKO2hMvt61ryfAjLIEXboOKv+zUt26P8GDq5MH1Cj22gQw==}
 
-  '@rijkshuisstijl-community/breadcrumb-nav-react@0.1.1':
-    resolution: {integrity: sha512-ZjyIMiPYxkk7YZaKMg3u+6gS3xZAA8B1MWxcq3ffVlKjJgYYHITxE6yy/Ryhlf+CG2Rnz08VEzD2yUZ8N69+cA==}
+  '@rijkshuisstijl-community/breadcrumb-nav-react@0.1.3':
+    resolution: {integrity: sha512-1iK3VIlVzwklNXIxVvaNZu+zx1Uy74eh6s7RQlFP3SkaYex77ox6EmhtTs609F0PX3sLNSG6U2OTQ9VyQUK2fQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/button-css@1.1.0':
-    resolution: {integrity: sha512-tVrLvUOdqvh0ZMArFQ6/GhbaN33zGI0/WYXLhQpdW7DE7AOo7xQ6RB1FnwmVIDFKaeDDYnSCQ+vzP1ouzpu7uA==}
+  '@rijkshuisstijl-community/button-css@2.0.0':
+    resolution: {integrity: sha512-C8ZKGxRmNwLuNVUaQzd4iiVHKZ9Kd6z4OMik+DqZ1L4pY6lgP6hloyWMp7tZajgh4y43yZLVxYusIE6GMcaL5A==}
 
-  '@rijkshuisstijl-community/button-react@1.1.1':
-    resolution: {integrity: sha512-cFE6CWweny24hFxMpOqV7JewLU9ePCGMdMXOnt7QUgyQr1sdjuQuTzIP5P1dEmK1hR6mNIRMAThPuv+2Diujog==}
+  '@rijkshuisstijl-community/button-react@2.0.0':
+    resolution: {integrity: sha512-07Oxd2oeMTrRFsyDKpUpMZabL7Jl+LuWcQWgJvr8ZxgrQTY7WnOQCIwuABLM/43u++G/sop5SX04L9yuHNqB9Q==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/card-as-link-css@1.1.0':
-    resolution: {integrity: sha512-PnT0qYRq19EIoxxxxZf6NIbisjk/NEAWbz3fP8rRNOcHyBti/ELrqjbF4amHC0+8LB84r6a2TeuuurLvDYfdzA==}
+  '@rijkshuisstijl-community/card-as-link-css@1.2.0':
+    resolution: {integrity: sha512-R9FbgEwsQ6AncBYrlmYVtUi0nOrp9cyzWLJKonZWTkED5llYSrLH56gcLMf5y+OAAcZtPojrmVp38/09lDvUWA==}
 
-  '@rijkshuisstijl-community/card-as-link-react@1.1.1':
-    resolution: {integrity: sha512-ucEb0FmOLGCm8fUzgIIXC9momjocgiCm+m6RIK2zeTAnjrQSmT6HxtK8EN6gxPuvbwpEAgZhk3Vfn4TcpE1cGQ==}
+  '@rijkshuisstijl-community/card-as-link-react@1.1.3':
+    resolution: {integrity: sha512-d1xC8zF7jY49u5tk2a6QGtPxvCekjte+D/Hfb3ob8D2FqL555SI5UZw3dkyvqEILMhFZC/aktHD15HLq5lo3Ug==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/card-css@1.1.0':
-    resolution: {integrity: sha512-dy//s22fF8kdT/woAmzbS8DN2BSlLW5kYCCd1wY66fcXO6VopTkxSgYwXkmMhO7uCSkwLvDIONKQLMcl2xb6BQ==}
+  '@rijkshuisstijl-community/card-css@1.2.0':
+    resolution: {integrity: sha512-VXbkN9TPqsvIV4N2r0y70Sbq2mKTme7CuZATuAbX+z21u9jg/Mix5ktGxs1KF4LukJYMPxrzAjruzxMD4332bg==}
 
-  '@rijkshuisstijl-community/card-react@1.1.1':
-    resolution: {integrity: sha512-adq1saBmDPU8myBrrrpXK5Z2RisLxaKJVRBR/Kki4lfRo+UC78u5zGD0dFNdxZauah3NGSmkZpH6wC12rY/VZw==}
+  '@rijkshuisstijl-community/card-react@1.1.3':
+    resolution: {integrity: sha512-VcJy2KkrGMdOuXYVA8pHWjBmwqDca1hqwGfZMDLzeK/6i0Az+GJw6clFAXMW+9+G4b/rmnzfO+mRQkbU5dGAQw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/checkbox-css@1.0.1':
-    resolution: {integrity: sha512-yvFgC//Th6A6LMAC/0y+9UuohW6qVX9u6CCJsDA7r5tMMTjezlRjV7sfxoq7EwJcHn6bz/InQ9j0P/uiyTa3Jg==}
+  '@rijkshuisstijl-community/checkbox-css@1.1.0':
+    resolution: {integrity: sha512-KxmIEU4ZY/unYk7s3Psb0+CUfNYteGo4qL5p5tCtjuTyQ7fFU1cUzZ1wBgWtf+czmgwK4o4ykapxFC5sWUNSwQ==}
 
-  '@rijkshuisstijl-community/checkbox-group-css@1.0.1':
-    resolution: {integrity: sha512-Q677rMkbCtWXQ5iERROHLMjMik21ImNBNklWIB0ocrOocxmq0idSufDnr1J/BZ8J/fCwhAJbmuM0Waot339zJg==}
+  '@rijkshuisstijl-community/checkbox-group-css@1.1.0':
+    resolution: {integrity: sha512-N7MQci0/3u6JNAwFlgVAub99vxjev1AKeNmX5CNrjITrqYUYfAvu32DuzfPksz0Ushm/RHYjGBxO9x+5QZMTCg==}
 
-  '@rijkshuisstijl-community/checkbox-group-react@1.1.1':
-    resolution: {integrity: sha512-d+0e0XNsPzSto+d+kZtoJQHg+16A0Q3k5oeYXjhzqzM2elSk5/+QL12sz2pAbINOpA0feIsEhG848fr60xboPw==}
+  '@rijkshuisstijl-community/checkbox-group-react@1.1.3':
+    resolution: {integrity: sha512-5iJdjb9X9PVg3tCt6lhr9z8k5tPuZKnchpx6BzPmOOtkaAV2kYBU/b2EysQgFj+xvfvxCfGwPy1bkffFZeqTEw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/checkbox-react@1.1.1':
-    resolution: {integrity: sha512-i5SDss0hM6YXbsAPBj3HLQhOwxgcjCNodZ0ftb4vudfMsDNufKYw2zGjteMzO1sCwrFw9yBq6T5Ni4ANgfIdmA==}
+  '@rijkshuisstijl-community/checkbox-react@1.1.3':
+    resolution: {integrity: sha512-NKapOX1zLONu+QDk3/NKhC+G0ngZugjz/7VoUeJOWF610gxLwxaoXriTuHJ4OvKj+BcIjynMd2qLB9FSBvrPlg==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/code-input-css@1.0.0':
-    resolution: {integrity: sha512-flu+HQDIa/2ujt0UtQJkqvJGt4R6j+frzHODaxeapwDehl2+G40UUX7i2/waF0iRAvU6biBmRET3q3ZhwbzXNg==}
+  '@rijkshuisstijl-community/code-input-css@1.1.0':
+    resolution: {integrity: sha512-9UsFfjJEwroSJGRYMG1O/CK6EY5UysF0WS9piutuKabisMT+JTOou2vg0O4MN8K4rnrEpGN2hdPFrVsXme33gw==}
 
-  '@rijkshuisstijl-community/code-input-group-css@1.0.0':
-    resolution: {integrity: sha512-IFKhAvn+FPGfSEyak2R7iXr0K6Z9Xyghs3fJ73Lyd4OMV5UcjPUbQwIh/xZ61mFEjwIIDiUN4JCLl1hSbFiTrw==}
+  '@rijkshuisstijl-community/code-input-group-css@1.1.0':
+    resolution: {integrity: sha512-QcpLIAXsAdpvp8FqzViCm3VVS2JI2AVSIfV2e+Wa+U3eFtzZa4jINn6CnxSCGns/o0uQLNIKraxmX7a4iSjw4A==}
 
-  '@rijkshuisstijl-community/code-input-group-react@1.0.1':
-    resolution: {integrity: sha512-fIA3VLyPed0XSlIgR5gk3gHOEP+BmdaxYY3kurQjyMqbADj997dDh3CFWD3ivv1pq8gevkfZifnU0yH++uhT/A==}
+  '@rijkshuisstijl-community/code-input-group-react@1.0.3':
+    resolution: {integrity: sha512-MguFsuuhrfN6IKA6jMZ1+v5w2kVQ7dscAWu/7QQLj4Z/aRv+U7sN/lX9DmEa7BQ+gyHlMDIc/stoXp+sdUYt/w==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/code-input-react@1.0.1':
-    resolution: {integrity: sha512-PgF0trkP7jJZs4su4/1oQHlp8YjJVMpjizpbPS/4hpclAi2tTY6jj9mDAc7NAw9g2KO/jHYXSOtgt5hMhT3f5w==}
+  '@rijkshuisstijl-community/code-input-react@1.0.3':
+    resolution: {integrity: sha512-QBn+0/0A9osy0iv9CEfP5xk/NZPNhoRzZ0z/S0nB/Dmy4LODgQf0qoo8Fb7KPAFdb+PXOJl/5ERToFCbZIEcJw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/column-layout-react@1.0.1':
-    resolution: {integrity: sha512-FsQfWeo0TU5pDtRU6McOBBY3yoGA3hMlmt5Ge6jHF57yvzoZmt/83bCa7bVKkzVkc4+ftTyaWwkL8CqOUKuRMA==}
+  '@rijkshuisstijl-community/column-layout-react@1.0.2':
+    resolution: {integrity: sha512-Ve7vTnm8tA3lVuIF8PvXuoVcUGPF+pJUTotcXndTrLDMMDFYkKNT6DPZ/hrvKkFjbc/odJSqww9QC2TeZ5anMA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/components-react@15.1.1':
-    resolution: {integrity: sha512-gYbNGAkJPvR14W4cJjKQz3HYx8vAadzzBtP9B5PJg/I3707oX2j378FzXlUaWF2XJTCepaBvLHzF2gNMDTvgYg==}
+  '@rijkshuisstijl-community/components-react@18.0.0':
+    resolution: {integrity: sha512-4TMYcXSj4THNSK4uVBLWP5SvcBLPgj4frafoHTtQbNZ/mJYI8xFog3CpOLI1Xbk1DABs1c3pQ/VAn8Ca57luwQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/data-badge-button-css@1.0.0':
-    resolution: {integrity: sha512-gwRn9mET6tRekkr7Tzjkp8nmKUpo7YFb+PN1V20N9tLsUHn+YBcUzi9HLzGLxP6WrcBtR7Kb8XzPICRVEpHqdA==}
+  '@rijkshuisstijl-community/data-badge-button-css@1.1.0':
+    resolution: {integrity: sha512-YlNla/8OE3BmgPq1u1Kq/fkw4AN86pW+Z7rW1iKCe1e3Nc1N8yLE3UY1jwBvRQnx/SheAxypg7YP7UJWE6fH0Q==}
 
-  '@rijkshuisstijl-community/data-badge-button-react@1.0.1':
-    resolution: {integrity: sha512-gAcR+3NB7QvA+C1mEWJ6Y/MQFLwuVdLXw3hVllnbXrSayDm7rK8kYGe/cjbTnIZuWNSGoEc5sdOhb6XtsN8iHg==}
+  '@rijkshuisstijl-community/data-badge-button-react@1.0.3':
+    resolution: {integrity: sha512-Y+OZ6cTZOZn6FbIgqIqME6ptTYD3ZR37RLGXyp2DEzg3JIASuaAwao4RxynGmf6qB+2rhzd7FjAPjB2neyFURw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
@@ -2101,14 +2119,14 @@ packages:
   '@rijkshuisstijl-community/data-summary-css@1.0.0':
     resolution: {integrity: sha512-I3wCy0RJTf3QJ5SIN3Dafj/yOwvNE9Em/k57NP8wCCd1JuYurRzzZQAnEjxDDyQPzqsEwURWNz4FwZe4k8W5oA==}
 
-  '@rijkshuisstijl-community/data-summary-item-react@1.0.1':
-    resolution: {integrity: sha512-9aWpaP4HxbS5c3iCZ0E34Xn9V4bGZHKh4UJd1e1oe2tj6fxb8lr4qtApYXnJVXVRPVaBsN9xfIlRBXvb6/zeRQ==}
+  '@rijkshuisstijl-community/data-summary-item-react@1.0.3':
+    resolution: {integrity: sha512-VNkHnOA/EqrK8V0L6t9TVfHG9aJF9+UdNu/1YhixxUCZjuCYEiXH7I3ukAL+g/T70DLMdkdC9sV9eKM9/u1Ujw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/data-summary-react@1.0.1':
-    resolution: {integrity: sha512-yZ6Ll0dfVYbI86bzDT/gBdHSDUkePcOXf3+aUidBkwtvEiNc0dUTyngCdkAJRO0UPVwufmt5wl6V0Rme8V6y3g==}
+  '@rijkshuisstijl-community/data-summary-react@1.0.2':
+    resolution: {integrity: sha512-Ujm8DMEnH2JuCYZ5H7i/ZfE3peMsMcJQsujxcePN3SF0DijC7QGBsL5Fo36wKkBtPG8W6LLZ3bZpwTL9vZJ4Dw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
@@ -2122,326 +2140,395 @@ packages:
   '@rijkshuisstijl-community/dot-badge-css@1.1.0':
     resolution: {integrity: sha512-mGn13u+C6v/DTf9Gt5dWXlPEeOAy3U67n1jhLREL3oAQCXmuIkV8mPkqoXzq0TaiqI7urjv4+h0OVP8n04rlWA==}
 
-  '@rijkshuisstijl-community/dot-badge-react@1.1.1':
-    resolution: {integrity: sha512-TGJrARZpn2rhxCR3lOVRIeRw2OLUag8HxHT/UKdr0+l4b4ZCqJeHQNGI+lPyJznoF5WjEBzW1vOTqwNldcBSQw==}
+  '@rijkshuisstijl-community/dot-badge-react@1.1.2':
+    resolution: {integrity: sha512-U354H2fsMo+jWWns9Bt5NE1pB9q10ucWcBPdkH9qIevvmv+sN2XNBbm0Sr+RaWX8S4l/bxX0cZ56uaIflrLilw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/drawer-react@1.0.1':
-    resolution: {integrity: sha512-uFSD3fZQpnwBy9V+BwxCitlwZRw/JGUYq3g1LXyWiOtBOr2AP60PJ3BmITIALqqvv2u7pr53mhAWHXBOivo2Zw==}
+  '@rijkshuisstijl-community/drawer-react@1.0.2':
+    resolution: {integrity: sha512-3RCxVPbw5EcnAyWfylE/iAvb8/0Y8i9wmB0pfNnp9vWYSdrVogh32hqO5XJyYdyLwPA71a40+Q/D4OgaZ9/6pw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/fieldset-react@1.0.1':
-    resolution: {integrity: sha512-RJyVzi2MRaqXxAfv3ClDN1fyNnpyHClI+C5ISmnhZqd/T8kcSW5VXKbZ0dy1tcy5vL+WQft6EbfP50tw8wf8/g==}
+  '@rijkshuisstijl-community/fieldset-react@1.0.2':
+    resolution: {integrity: sha512-KSjuNS2i2iyprNXAiZWTZqMNB7Ju2k0iLHgaDLbgWurNtwRy+E5yUp4pJJY2l9487rZyXesFE1UHZQ9LbN2TBw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/figure-css@1.1.0':
-    resolution: {integrity: sha512-e0dVYPunUG/Ex2Hf4i5Mv6CZ5ZejAK2NuvF9y+foXvMwpdAnHGj3CuyMbC/EO3Aa52JE9346NuCkDXrFR4KKfw==}
+  '@rijkshuisstijl-community/figure-css@1.2.0':
+    resolution: {integrity: sha512-9q1U+/OIfJKFyQUUg0GcASF/a3REzI7Q4BocTyOHhnWYNS9xwM8JxUxjDdcMNOFSK4Kp+pFrK3c3RKV9ZsBb3g==}
 
-  '@rijkshuisstijl-community/figure-react@1.1.1':
-    resolution: {integrity: sha512-75/uqoDSqwP4/b8KxRjfdv5Q89aDIWFtnyto0eB3j5RANHzmJTjoD0STqEgSLgaMJfohPI5hFQIy4XJyUC8l4g==}
+  '@rijkshuisstijl-community/figure-react@1.1.3':
+    resolution: {integrity: sha512-SmTDV3xEt0YFQ1rQTyiR4KC6O4WKmD2rXuDOxqqcnX/2yLRkaMNfN+solTIH6yHOmRwG/Vp/n48eXTy2WN94Ag==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/file-css@1.0.1':
-    resolution: {integrity: sha512-wb/WizOOyCO12xy4GuWRREulbdMV/YkHPi55BUK3cmOk6La34xylhILhDn+ox7p6+bjUFDrJcE8964eAWR1dnQ==}
+  '@rijkshuisstijl-community/file-css@1.1.0':
+    resolution: {integrity: sha512-K7DikkeOkRzRuagGESz3DJVQb8rlqAdUutcNEu3Tk0f1KTa7p+Hn92yFLgLfmLlxXixc3HOBnYPxZojoEjVr7w==}
 
-  '@rijkshuisstijl-community/file-input-css@1.0.0':
-    resolution: {integrity: sha512-/cwnFZBKB/t2arOzcLh6w2wGd40CeFk6Y7dWk945ML+8zcnbXWbWs+YK7nIsYiMCer6l2iFU/gJ+DWgGkS8z+g==}
+  '@rijkshuisstijl-community/file-input-css@1.1.1':
+    resolution: {integrity: sha512-kWBZKdh/jIH7jPMVxkd++TNDbS6NTNqPEXgrJqY9cZz88sb0s6/Ty+qD6HW1jfCx7dw7HPdXJaGN8GFLgU6JqA==}
 
-  '@rijkshuisstijl-community/file-input-react@2.0.1':
-    resolution: {integrity: sha512-EKW0nX9uLpO5MqXP3r+3LcLNm+GQMAxiTMQwd6qLTIzxjfKeH3NJuLHL3sP1B9SAoDpD2XuHPMwSHLDg1DYYfw==}
+  '@rijkshuisstijl-community/file-input-react@2.0.5':
+    resolution: {integrity: sha512-00sH5Epsa5Szrjt4ta+sj8eMGadPoqZmas07+2FTxeXZYMS55P4DiAgc1MQnR/YZg8cg1fg9h0SNsHGKjknGCQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/file-react@1.0.1':
-    resolution: {integrity: sha512-tAxymM8yFuzLjdLtY3h/s5P7mbWOvxU3R2omFFR8GgZOnboiM/+6j6KVFBKyrk7R+S5gsdU/Q7FhdsQwdtI60Q==}
+  '@rijkshuisstijl-community/file-react@1.0.5':
+    resolution: {integrity: sha512-1aSnrlIuEUdKBjAYd064CPpdxvjia02nT0+xuSvT/gVF9Ip1Rc/5W4pQWZsGV4d9kSp8wC8+GnW1AQX1jBtZvw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/footer-css@1.0.1':
-    resolution: {integrity: sha512-zN2imWBnurInrwCPkYVN7BF+c9j8ly2GA/p+TDGNBFlmddAXLj17jsCxpX9n99/AtuiGw7Wecl/82/kK0A51cQ==}
+  '@rijkshuisstijl-community/footer-css@2.1.1':
+    resolution: {integrity: sha512-thAHwG2+uR6uZJ0lcXlZSmKtXaYLOUFkunbbQtqQ6LDiQaeSgTeFfHeIzueqRzgs3QiUH7r0ey/aqBndDlyxjA==}
 
-  '@rijkshuisstijl-community/footer-react@1.0.1':
-    resolution: {integrity: sha512-TnOXiBF7PzNasxTeJKawa/0vWavUYbXWvzBua5unut8djTZJNiaDPyFHsLbkoKBRDtiQqaABtLqaqW3D+rcD1Q==}
+  '@rijkshuisstijl-community/footer-react@0.1.0':
+    resolution: {integrity: sha512-xBku8H/M3plHNmL3hosaqUpCNYUmUhxercGkTQ4Dc4XQMZrL0cykLWFiawlBjn0NIrmtBFxUmMT5B+IyAYXv9Q==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/heading-css@1.0.0':
-    resolution: {integrity: sha512-yxcieXpnoRi505IfJCuVWcouH3x4v7d0+DzSg8jOTmhbakZ2Lm9GvgoGw8BAElaVFhn4SwPG/uWN1JU19CITMQ==}
+  '@rijkshuisstijl-community/grid-css@0.0.2':
+    resolution: {integrity: sha512-7R1AldboQOXWvLdbsiigid9rzPNUaxQWp1rVrN9rcknk6uC2+SW9LjcSMM3OII3xHKXxANrap1KrZPOKHqSH9Q==}
 
-  '@rijkshuisstijl-community/heading-group-react@1.0.1':
-    resolution: {integrity: sha512-0jQvKkVolCLa5gJPlWnftlVggGLuCsMVFKiM7M7Io7GkRPUM4Fno92y4szFZ48vfz8mwsD8KiYHaTRJStIIgbA==}
+  '@rijkshuisstijl-community/heading-css@1.1.0':
+    resolution: {integrity: sha512-AB+phR/uLz6GFS+oCjomE1oA0xZkNWC+3ngbVxz9mtORBDK0CV1/fE0JsgBRuwR98N2CGQT6H6O1gDU/N8K1ZQ==}
+
+  '@rijkshuisstijl-community/heading-group-react@1.0.2':
+    resolution: {integrity: sha512-qn3FVD2r4N5VGovJmogUWscn+6Knxofm4ZXyIjecimcfonjeiIQYUvy8p6jyyEQAkLYrA4GnAY69SjQnXyFx7w==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/heading-react@1.0.1':
-    resolution: {integrity: sha512-sRT5LaFarENfUjZb61704MHB1/EdC31/9k/IJLGVLrxm2JR55hugFYZL5J/+9GT+NoLfBYHhckXUiUiw3Qcf5Q==}
+  '@rijkshuisstijl-community/heading-react@1.0.3':
+    resolution: {integrity: sha512-HgXu/Ap1WK3SKPW0yRWGJMhrJlUCv6h2glJp53gsjmMGC9qj6/WcttMSy99TvO6T6Kd3Iz7vExgtW6i4nv8Tkw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/hero-css@1.0.0':
-    resolution: {integrity: sha512-yeD3wY+98QVcu72T1xgV8uhJPcVF/MI3pm2YDntLf+/qs9n831QdL00KhvWVVHVaUdi5fL2n5OUANHCkuOQ5ZA==}
+  '@rijkshuisstijl-community/hero-css@1.1.0':
+    resolution: {integrity: sha512-KFjWi37CSYwQ6NSRPxRcAdfmkQN7D7h9V+Pvl0QTspJ67vWiPGSpV9h8SA1Q1pTrH0WZLwaeP7uLLEILs1OiXg==}
 
-  '@rijkshuisstijl-community/hero-react@1.0.1':
-    resolution: {integrity: sha512-6DS9h0g5NV1c9flDG3T2X8MctlOWTjdptLYwLbqIaaNN8rMq+qjRfmHO+bYV1ujaG5tcdtqN/SOAM3ISnz+C6Q==}
+  '@rijkshuisstijl-community/hero-react@1.0.3':
+    resolution: {integrity: sha512-aSIFtGZ8V5qHmMZ/+qukHKk3RyQMUjsOCHsoj88KTnxsZrWuDlCnI1hlB7HSBH4VwEhE8y8elAVmS0CJ4ban7Q==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/icon-react@3.1.1':
-    resolution: {integrity: sha512-Fdqps2r0OKYLClK7GxHfEemdybEIy47eT/D4w6UJnRf+pqIBKFEsGlT4TEzRYmyH57jFNlPK9n3HVyn80AoZYQ==}
+  '@rijkshuisstijl-community/icon-react@3.1.3':
+    resolution: {integrity: sha512-NtjhY+l2+sy03//ayPI0zgH7wRI8oRxJ6sJjGbUfYcJ+3f1lhaNaD7ut6XJWG22u9cS87nMyYb0BubVfHx/d9A==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/image-react@2.1.1':
-    resolution: {integrity: sha512-9UqAL96ivt49KoTJxtmwa1qSuLws6YQUxwcyxkFdrsLA1rgERfMUiOMto1mDNMkm6Peo2YT3aOuNNXJojXUDxQ==}
+  '@rijkshuisstijl-community/image-react@2.1.2':
+    resolution: {integrity: sha512-X6KzUhlKsKF0wLmq2KUOQST0g8+j1x9/maygXIuNJ+r23CuM7RlKVl79y6FKMThwbil/Rvc9C2S/k0EtETns8Q==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/language-navigation-css@1.0.1':
-    resolution: {integrity: sha512-u7lUplCOVX078tISjzgOvWQhcvKmlJ8np5LGAfaTzMNjS+EeYLLBOnqDIxpnD26F5s8zx8B+EivwHvzrD//aUA==}
+  '@rijkshuisstijl-community/language-navigation-css@1.2.0':
+    resolution: {integrity: sha512-hqEmvtDRkt02FLfSt3vvprENOpvqGdmeFoSwrAKkvT7i3ZrrW8JMbsE6R/sIy2sYwwM1Rp15aNlYUID5K8tu9w==}
 
-  '@rijkshuisstijl-community/language-navigation-react@1.0.1':
-    resolution: {integrity: sha512-4akJtFFXD1sZNISSi30JIb/mQZb1pBA+qcRfnwWhhQ8T6QnDvznpaKqCUFUmL+7npSal2LUOAXM4v0ezr9nu4g==}
+  '@rijkshuisstijl-community/language-navigation-react@2.1.0':
+    resolution: {integrity: sha512-mi+uCqb/dBmHD2teu2sOIqHVufBE7Ty+nszQyRyzdShxj4Fl5z0gj84pY7UHdkc5eSlo7pJcuMc012yKFhOpeg==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/link-button-css@1.0.0':
-    resolution: {integrity: sha512-zCbQSdcDOBk81XpXmbocX+DA37ly/rKNDJNAlJFWOlxblyHaeJdXCukJUTioDRNGXENlr/DM8pgtB15ilVXaMA==}
+  '@rijkshuisstijl-community/link-button-css@1.1.0':
+    resolution: {integrity: sha512-/LQYnu3ptP4zLDCO/O/kLYOM3mJxNxuJe217PV3zoypHzLgcxNXGIustNwADk46hfzWXAi6aLcOq9uTQcuR1Vw==}
 
-  '@rijkshuisstijl-community/link-button-react@1.0.1':
-    resolution: {integrity: sha512-ng54rRDGyXIAxeuwKgua378Qzme6jALojVpl3bWz7cew8LVHOLLZFvIjdwa0ktfGGfvEOkMlDwa3jmjlrJ/mfg==}
+  '@rijkshuisstijl-community/link-button-react@1.0.3':
+    resolution: {integrity: sha512-gxjrsuCbXj161/ZEaHOooZuXd8RBboHjtOdYU5j87pOhMgbT1PsDqsqqY0RItqJn6vlBcCy7mTxFVrd3o/gA0Q==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/link-css@1.1.0':
-    resolution: {integrity: sha512-Ogk5wpJDjTb3BLcUGedd89/z9D374DmEMMGEwT5Ye1b686hRKGvfv87jZTAZdv4rh/do8/B8i+XFlUTgJ1KCCg==}
+  '@rijkshuisstijl-community/link-css@1.2.0':
+    resolution: {integrity: sha512-NePez2QBWbk8O9UsLszM2TRAlfc9ZlAWwdI49+SPqD5D8J4i0tTBtq0E21hCALD4xGXssUYFZPvif5My9HnBig==}
 
-  '@rijkshuisstijl-community/link-list-card-css@1.0.0':
-    resolution: {integrity: sha512-T+TVU+799+NVvgnErtK/sAOCx2nTaOkd8I5Og23rDPhEWsvsaQ84XTu6xpkVdyB+9IECJ6ZcBLw2SjuKxB3JNQ==}
+  '@rijkshuisstijl-community/link-list-card-css@1.1.0':
+    resolution: {integrity: sha512-vp2Ytl3eotUEkx5/glsTgsUUin0rUkfytqm4BRrbyTcTajPn6sD0GGH6oupP0ZUijKoess7ZAqieaOkI9MceJA==}
 
-  '@rijkshuisstijl-community/link-list-card-react@1.0.1':
-    resolution: {integrity: sha512-hLFo9d5zOVJnLlIHXWRmptdW/TB7VIjlUCY/boJzyFBJZeFg+CTxQa/RqdXBZOuvdLyTuz8tDhFX+/25BCu3og==}
+  '@rijkshuisstijl-community/link-list-card-react@1.0.3':
+    resolution: {integrity: sha512-ZZBGCkDjpTeqQg2z9BN0H1m9O0H0VsWfld3bxYJ3tg7ByURZIN5r1W1CSgdQYkqikooqQu7wB+psyeGlZLwkkw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/link-list-css@1.0.0':
-    resolution: {integrity: sha512-f0dkBqI6MF5uxSYZ/ZmFTWbMRkocgBTK6Vl3hr5EnEHs/7bexPQCxxUg2NVyrpchTBWEbfrYhDVEnepJoq0oGQ==}
+  '@rijkshuisstijl-community/link-list-css@1.2.0':
+    resolution: {integrity: sha512-O1KZGViq0pSPxdzA7ffrPeXantLUJwCdj6N7tYqu/nMjIu4ASyfpcXwPXbjn3o2vEQXKEOxOmW9iHt8y8sbl1A==}
 
-  '@rijkshuisstijl-community/link-list-react@1.0.1':
-    resolution: {integrity: sha512-/BfWCkGJUWUrRXftzQvzncLdCkElBVuMu30OWwbSSEVmDnwoX3XDwb3T0gNpB9IeKIN0vCESCZEhcL8fWWEFng==}
+  '@rijkshuisstijl-community/link-list-react@1.1.1':
+    resolution: {integrity: sha512-D/6AxFM9IXHbuGQTrKrRVE8u3jMSd6N5x5pRwMsRFcy8tw01viTNW5+zv3tHgJHhZyqman4yPgLvs4eEjOxwoA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/link-react@1.1.1':
-    resolution: {integrity: sha512-rkqjIAJMebSDuyKiLHMzKf7/tdScjEg3EQUEJy8Mg/bqIGNw1qLyrQDqtSgktvFom83i2dwFqgBAZQarKaJeqg==}
+  '@rijkshuisstijl-community/link-react@1.1.3':
+    resolution: {integrity: sha512-Fx6cv/TFwilhMt6S7CeJpQ4bgeDQ9EcC8bxBd+JbJFBhxeofBEwaTc+LN4nfnVICTOKhjwEfnB92P/ENGaahHw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/listbox-css@1.0.1':
-    resolution: {integrity: sha512-W/83zwlPGqPpb2ZKwfbL0TEkOBYeZPv2HAYfiIMIjdDSF8WyBPlpMnSWsMSditHk13j82eYWKy8YKnfKdLXgMA==}
+  '@rijkshuisstijl-community/listbox-css@1.1.0':
+    resolution: {integrity: sha512-7I78c9AZY5NFbFJHUvuBtqiM7x2v8Qxf+5eSr/z+CT2iVk+3eclImZFcG3U7gYePfAy8pTcRPP0MmC8Ls62+iw==}
 
-  '@rijkshuisstijl-community/listbox-react@1.0.1':
-    resolution: {integrity: sha512-r0TB1rg5sdKTrbPCi1mJYdVjf9p54akfrYx+q50o/08hQ4SEYMAlsSMUN1VFquo1LAzXSFVct34x/LJijSKG4Q==}
+  '@rijkshuisstijl-community/listbox-react@1.0.3':
+    resolution: {integrity: sha512-VPi43AbRFD4jwCA/QzXwA+2gC9jVKOHLougpRQNW79F3PKXAEkuWsYF87A7mampPNhClykWG23BzUFTygLD2rw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/logo-css@1.0.0':
-    resolution: {integrity: sha512-e9ep7TCf8OW+KY7JzInHa7wqdlA1XFLQ25JYepEtlNQNqV7uVCIWAx6AzGlxtmAWAehPyRmJFMt1vIYxKgXh4Q==}
+  '@rijkshuisstijl-community/logo-css@1.2.0':
+    resolution: {integrity: sha512-b0VoJUTJrIHZDM/jorR8XpReeM3j8+v7ivGYzpNznD+qpLZxPkeAbn1+s8hfsTmFLYVmld0w5rQXsjd1b28lZw==}
 
-  '@rijkshuisstijl-community/logo-react@1.0.1':
-    resolution: {integrity: sha512-I+4nTd74S2aqR57ZugWJNOwDS9p5N5I04sRaFnIRqIq448rzZ06Pkur5mHPMsDkAf2uuqdm6JFZb+Bd4OV4pqw==}
+  '@rijkshuisstijl-community/logo-react@1.1.1':
+    resolution: {integrity: sha512-xaDr42ZkTnI9pe9qCchWAPOGxieh3oWG9yWW4OveMu/DTpJuHlmmOocaDOwG1x/mzYP2DgtcEUWNigwYPdPgxw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/message-list-css@1.0.0':
-    resolution: {integrity: sha512-tMBtyVDxz2J1aZRpqoRfuEwaWuLZ3Yw1v8zWOjqw+GLAACou2N5PQEh3Ur8ONmEzglOY2YtvDfbVmMZ8hmTcLg==}
+  '@rijkshuisstijl-community/message-list-css@1.1.0':
+    resolution: {integrity: sha512-ZJ9hQq7onTuJDGFwFD3clbrs2iBXIg0ohKibCzwZCrxIjjSutxBIQR87MvlVP1n5ZaCoaQGukQyI4ls0jFN3bA==}
 
-  '@rijkshuisstijl-community/message-list-item-react@0.0.2':
-    resolution: {integrity: sha512-ocbh8TYgBCRk6bsqJqZcMMHAHciHiBKjZFzjD3LVHvPvKSkyEE7pXOsuOARvE9J4dsl9AE4iTl1xgRmSbQfeIA==}
+  '@rijkshuisstijl-community/message-list-item-react@0.0.5':
+    resolution: {integrity: sha512-dJmJjkaZNtijyutFxxcHlGIUndvnMqs5oWNEV90T/pO2pvFOTPD9/CL3m/1pLewh7gyOUPwx7bdIs6hJs5n0fg==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/message-list-react@1.0.1':
-    resolution: {integrity: sha512-ro7H+S2nbnO3oYglchz0ALT/zRWMWqs032sTo3uW64EDN2vjkCtCWKlalbWWigOMyL95DXURZ/18WZTo7Rlsrw==}
+  '@rijkshuisstijl-community/message-list-react@1.0.3':
+    resolution: {integrity: sha512-UpT4EOv98B00NjQHfGhheS3XPEitfHZM+sHbSGK7huYrev+8j+HBTKyMqWHMXVXSmCrMyvPmeXbgDOPqNQbPJA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/navigation-bar-css@1.0.0':
-    resolution: {integrity: sha512-eqf0Sh8t8qD5YSf696l/dTXvnsM+VamjZaw7k7NpWl1HCgfIfgba/UeYQXK0oF2DKf7zVe9dq1Qr1bzJFZElyg==}
+  '@rijkshuisstijl-community/navigation-bar-css@2.0.0':
+    resolution: {integrity: sha512-uuirK6ScYVUbdcWhX6fceIC93nCBtRrfcWXs/KNGIxL4nOus41JGp0Vc7swap3ipwHs8z4aN1eQaT/Khh8VlvQ==}
 
-  '@rijkshuisstijl-community/navigation-bar-react@1.0.1':
-    resolution: {integrity: sha512-OCTaT2KzZf9Uoid9GLHCBGcFRoUvdEXwBgli5aA80BX5VnBl5w+SoZv+b35Nba9PvdHrRxJjdyyijic7/bq4VQ==}
+  '@rijkshuisstijl-community/navigation-bar-react@2.0.0':
+    resolution: {integrity: sha512-zQjY0t8BBcG9ix0+x+UO23RNThs6oUESFECWbsQWGtKUdnNOOZwIw0X8pwtIlZG5QAzA9hTOsPwIAopuUu8QLQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/navigation-list-css@1.0.0':
-    resolution: {integrity: sha512-yZtlNdm/km8Ee+ahqKy9I9uCiOE8FUCixQGCA/lZo7OpbJhvkdLN4MOBATmsTNA2U7Jlf8bjxghl3/yOIWj1NA==}
+  '@rijkshuisstijl-community/navigation-list-css@1.1.0':
+    resolution: {integrity: sha512-iyIyitpxFSUgEAOD0gfwvra0FSD7OsjR148Gdf61CMfaYu9CqpMcoY5KhIBHx4hurxEJJn703+QLJp7AbHrUOQ==}
 
-  '@rijkshuisstijl-community/navigation-list-item-react@1.0.1':
-    resolution: {integrity: sha512-daLiWsmytDdkWXi0WYnpwfX3gnMVtZ3I90j8eYwHFblgD21kS13SW1iKwemwOcg+uIzL7k17jSssFyj4RTT7pQ==}
+  '@rijkshuisstijl-community/navigation-list-item-react@1.0.4':
+    resolution: {integrity: sha512-FJSdvSmPBO3kEp+EEeR7A3fV6WY7TY1RaGAdLQCXdbpCsvuY58LFGuyjEcDmlKuh/ofySO+mVmqQcnCldC58JA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/navigation-list-react@1.0.1':
-    resolution: {integrity: sha512-uKiCL38dRwCKLB8dThZsrzZoAOBxnmMmmQXWhUp1+0johIuQTZ/TOEoV5nuxp5dZmErpYuDtdzIOmNvA77KJ3Q==}
+  '@rijkshuisstijl-community/navigation-list-react@1.0.3':
+    resolution: {integrity: sha512-ugI/L3dTHMHkfW6Odu4KK3GUlrDvZczf7+1l4jDsYd9Hl6ufnT2/JBteJS1/OjO9sf7IsKvJE2+4cHnku4d/kA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/number-badge-css@1.0.0':
-    resolution: {integrity: sha512-C8Buafsgt/Y7edxJm3eweDQuCb6cq9RvgInGvbS1CppMGIxLNpvVdI4o6FAgK79WLvR1f7d1ZqPKBZBGZI8wmA==}
+  '@rijkshuisstijl-community/number-badge-css@1.1.0':
+    resolution: {integrity: sha512-jIsX9hckwIgXbhG1d2qwBQgxWveZKHwzp3EFw8ZUIrlg9bdHpBDypYKX0Mmo1Ogrx/vv2JLOzjcJ5wO9/OR9xg==}
 
-  '@rijkshuisstijl-community/number-badge-react@1.0.1':
-    resolution: {integrity: sha512-KJeTLN5Fg3GTl9yblzsfB3/wB5UUCL5wxwofLdLb2NKgRZX8/hvJrWl4h73yTIQ5STWB5Dn+Lb7Rvq0FNfrwWQ==}
+  '@rijkshuisstijl-community/number-badge-react@1.0.3':
+    resolution: {integrity: sha512-GcqIReQBDB02Ya120XEPyHOIxti8gTCrEkzNtWCzPxJc6048+/NNni6HtqZ9b3G/UX+45+JDcQt42Wf8Vn2zZg==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/ordered-list-react@1.0.1':
-    resolution: {integrity: sha512-oXBjqll+Qqb9xZvu06ys7MwadlT/XS7gXMfasJX7jYXz2hdkFZOxJmE3LiuXcdhbJ8Ee+9DwtDKZRDEqKw4BMA==}
+  '@rijkshuisstijl-community/ordered-list-react@1.0.2':
+    resolution: {integrity: sha512-35oCtEWlAvKNoOyFXLKkQJ/STBtw8Fqz4yPkaeyZcCGwjKbASJ/0CcZw+HQQjc1ioFa5ks/nyaVUQA0ZOMkoyQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/page-number-navigation-css@1.0.0':
-    resolution: {integrity: sha512-K81ryqUR+KLnsloCs6YZOlX8hr2u2hN+chYPUq3FoBd9gcfayNYPlUL/Gzhchsd671mvxL/mZ6ffp/ZvdYZ9Iw==}
-
-  '@rijkshuisstijl-community/page-number-navigation-react@1.0.1':
-    resolution: {integrity: sha512-ml+8HbMJUyqxHI9u0GeCgWRx3Upc0chwfCQMVyOrYDYQTl4oEGRT3GgQpcOHRG7+gS7Pkj3GdILPCq3PsY9yew==}
+  '@rijkshuisstijl-community/page-body-react@1.0.0':
+    resolution: {integrity: sha512-Q7F17vOWhYxhnF+eksI52xWYqWv/9jxLCrZg/m5978dvpqExaeRVlU5bqk1jGCLFdptreFkSx9NYQQhTGXnY1Q==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/paragraph-css@2.1.0':
-    resolution: {integrity: sha512-1TgS7VcxpW/W6yVkWUVIqpalGmUuc+FWilu4VcvbbrFHUpe56igI4umhFTJX5CDvvi2ikbagD86cK4FAsT1jBQ==}
-
-  '@rijkshuisstijl-community/paragraph-react@2.1.1':
-    resolution: {integrity: sha512-de8m56yw5vEa8x+uyJbgYnmCTPt2ieZgghaGeUmbU9snYh3ibqZeYcjk2Hso726cDzqpOT2ogqNuFPyfGlx6aw==}
+  '@rijkshuisstijl-community/page-content-react@1.0.0':
+    resolution: {integrity: sha512-LGx/MaMGqbw49ov1xwmIRJ+360W4fWwJk6S16XczEHfyM7pY9rXv3NLFI1dtEvx1Dln/a5CE6kKQXLCLiUmhQw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/radio-css@1.0.0':
-    resolution: {integrity: sha512-HyG5WEBtpa4N+EeHx2LXA4uO+Ou4fVLcx7cIwx55efronq/2z0AxUUOlz+Kf7peiR2ghBlEp2iowinrHOPQmMw==}
+  '@rijkshuisstijl-community/page-header-css@0.1.0':
+    resolution: {integrity: sha512-dGv1Q8MX2QRNE2DxMDvf3hLBxQd+07Nq6POOyMizvr+E7yxq6aTRu1BIg+sor5cXmOhlbhrm7f5qzOmkYJKwCQ==}
 
-  '@rijkshuisstijl-community/radio-react@1.0.1':
-    resolution: {integrity: sha512-ZbUV+g3icyGIrBuqbGSjsBijOL6h8TDi0EnIeWyp8QQsMaXggUgbAbJd9o52ePyBcZMucpAdiwZ4BVxDgKIJkA==}
+  '@rijkshuisstijl-community/page-header-react@1.1.0':
+    resolution: {integrity: sha512-uzEBEy2xP89s5CIx8difPIgpvNcb2eT1MwWvFgv5grPIYCAyXG294izX4viQegFGhYbNXPOKrJBfRfpIlBEYbg==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/root-react@1.0.1':
-    resolution: {integrity: sha512-GiDChKsfSgUv/U1VOByCegt9FGcsmGBjZesRl7dMc6j+H9ECJClJJjC1mUCN7SbVjp0fFuHD7s5GZu4Je48XTQ==}
+  '@rijkshuisstijl-community/page-layout-react@1.0.0':
+    resolution: {integrity: sha512-Xa60O/7IKQAaLaQgxt/s89Jm/CVBfqjGA76IepbiI7q4HSFP+ybz9yOy3J2eJ3EuhB0Xukq34uEfpsfV1lQcNQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/rounded-corner-css@1.0.0':
-    resolution: {integrity: sha512-r9yYEnP4KyPui1P4L+az0hv57yYntn9BFETuDM246z/oEumrezeXWCK5WchmaAhDV6buJnvMD2BIEIWGUAouIg==}
+  '@rijkshuisstijl-community/page-number-navigation-css@1.1.0':
+    resolution: {integrity: sha512-Y0lmP/3ggSugDWC1HtXGcehIO99C6K84jlItktHrxlOrlNlCVn0KflO08DFUf85jS5RWi3euqaWnjekzDqSjGw==}
 
-  '@rijkshuisstijl-community/rounded-corner-react@1.0.1':
-    resolution: {integrity: sha512-LaKLDGw+XpgV6Ok3AEPLmNUq1bKJzf3Dq7wzXzStv6IN68+tIdhNk7P7ni+KN3vP0jiRuVNKUPH1cM9eqCcYWQ==}
+  '@rijkshuisstijl-community/page-number-navigation-react@1.0.3':
+    resolution: {integrity: sha512-mqwbbrNT4bXmwhVpSjowYnNU9l2RVik3vsDtO/O9AvoaFRNE1aoX2mPUjFE546+66HL9jXvvWVFX7sjNqYaBwA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/separator-css@1.1.0':
-    resolution: {integrity: sha512-IVsQ5+cFsSdKJycHqjBa79U2+jQaXxMONYpJfG/EW4/xdHzuC61zMwJujEB+ncFfi0y/ing58F81eilUkMv38w==}
+  '@rijkshuisstijl-community/paragraph-css@2.2.0':
+    resolution: {integrity: sha512-6gyEaz7HqGq6iER/4+j4O47QYyJ8sbzEDL/68vaUZSe+/X0jjfACqiCEvgWlm6dziI0tReZpEUw0uF7Ho/db0Q==}
 
-  '@rijkshuisstijl-community/separator-react@1.1.1':
-    resolution: {integrity: sha512-nd8Gn/n+6HaeIBZ81G72g0HUt+XueKAKApDNBFIqExeYsldkaedDOBn93WkO8gqxJV/ogOmv1MZcooxcmPDN2w==}
+  '@rijkshuisstijl-community/paragraph-react@2.1.3':
+    resolution: {integrity: sha512-zlD4ZXLFJiDwIivDhblqOhhyMWVdMSebgBP5cX4X/g9rUa3mZUZkOngKc8HSE92mI6ZCsvkGz0yEYgiS4EGJIA==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/side-nav-css@1.0.0':
-    resolution: {integrity: sha512-T9yiUShxfpKk+JmcA6KA2inL5SHfLmBEe/wqunGcMOE+WaH6ZdMcW/TCHpybMzaRvwATYi6n1CXKX20NMW/KhA==}
+  '@rijkshuisstijl-community/pre-heading-css@1.1.0':
+    resolution: {integrity: sha512-cKzc5X2idmkUaA27tdJBdcESzx+JqQSUok+g1oPb4mymfhnbqmSawfezhXur82vBZaTgmYZ39TY+Z7v3A3vkHw==}
 
-  '@rijkshuisstijl-community/side-nav-react@1.0.1':
-    resolution: {integrity: sha512-2hr8d7TgFTsuElpDIUC9GvLMXx18IOvDFEUwOF8Kc0ACyAOFDeitDeQDz1wnBs4tpci88f/DZMdKF5s6cNs87w==}
+  '@rijkshuisstijl-community/pre-heading-react@1.0.2':
+    resolution: {integrity: sha512-/YVDj8dgZCtbVORuFywp1AgUgX1IT+gNNHx9j68AtN7soc6Bw28/rtVfHNPpBYnT+G2z1hJ+Veelt/IZQ2z2+A==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/skip-link-css@1.0.0':
-    resolution: {integrity: sha512-HdT0ENOtsVzfPgm8r/4f4HKjIfuozt5SBi5N94JNjT3a1UAQVKMK3nmODIkRT3eMw/JYZHwGab+VDAgF9rbTUw==}
+  '@rijkshuisstijl-community/radio-css@1.1.0':
+    resolution: {integrity: sha512-SvMCVZPJ2bac8DSRJUKawbb/E4vsBiU3SRr8IxQgDYD5QA6Ry9JYbY0ocabFQsaex1lsMBA0wYDqsGLUSFrYLg==}
 
-  '@rijkshuisstijl-community/skip-link-react@1.0.1':
-    resolution: {integrity: sha512-Ie3doXH6HTjPKuO6lhhztEe1vSRbm81dOW7hgWOI9iF7NYgmlFgpT7k4rAeTRoY6h5qJ5E+CF4lmjkYZf7e9Mw==}
+  '@rijkshuisstijl-community/radio-group-css@1.1.0':
+    resolution: {integrity: sha512-UKB+VLwZzTbV4pfAJhWm0mPZUFXVtLsphitK+5BkLSh/dQ0fmpIfaeQ2jz+gceFHU6NCY9mpZ0nIDWegd9jPKg==}
+
+  '@rijkshuisstijl-community/radio-group-react@1.0.1':
+    resolution: {integrity: sha512-tOjQiUBogUrBwgJMtDX3N+JCl73Fh3NCVJnYCdKbJOYohhQqD4UoslQ34W0jcxGCJd1C3EA74s8PxBwTiJ1Omw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/text-input-css@1.0.0':
-    resolution: {integrity: sha512-92e6in5OqkwP6qGVLF2o9TpsQdsKXaI4rjIMfxqqWoaq+BfxVi4dPpaNWVXTCAczdWrF+QE+8eSxEkB/ufrD9w==}
-
-  '@rijkshuisstijl-community/text-input-react@1.0.1':
-    resolution: {integrity: sha512-YRWyO5dsuIPfUqIsu2rP1BiHwugw2eqQU1On/SjCBmveGDD6Ek5fioR6xb2u8i5aJEkDgVktNpPMdSI7iKDlYA==}
+  '@rijkshuisstijl-community/radio-react@1.0.3':
+    resolution: {integrity: sha512-H3zuqA+I5d0ca6rpQoKlj95yRE343TYI6ySj4mWx9aZv+MKUli4Qlye+WuIE7f7FBjFY8qGT7DDf/O40Zm8fWQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/textarea-css@1.0.0':
-    resolution: {integrity: sha512-PR1AXVGZABIMML+EzDgJJYVAlWlrpryo3rj1maGlDMWB65MaYvos5sKKEb0Tqp3MSM0Ed8fo8TbGpoGzkvUHsA==}
-
-  '@rijkshuisstijl-community/textarea-react@1.0.1':
-    resolution: {integrity: sha512-carhXOi9Pw6D4/u4wNPPx3GnJ2PKkhzISgo2XrTU7Nz61bZ/6pIn/Mx3hNBfUPTSLWn0BpVkuPOrE1EAEzoyjg==}
+  '@rijkshuisstijl-community/root-react@1.0.2':
+    resolution: {integrity: sha512-rcJ+ODx4zl7GYqd+syHWG+31V/M7AZHmZtp4VIogz5iLmK5zFFJfGMdFM1LKvCilTu9VV3WAEWaitdvT3rc/xQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/toggletip-css@1.0.0':
-    resolution: {integrity: sha512-qvazibPQYe0h6wCi8FT5LehLwpjupDxhVhjy72WhV4GoabN7RBFNZRfu2e+srEF45/Dthxg5UBgyDOTHBfn8qQ==}
+  '@rijkshuisstijl-community/rounded-corner-css@1.1.0':
+    resolution: {integrity: sha512-dXqAxU+IZs58czCbTwh3Ga18gXz6fXlBnuH4S8FButwkNaBwty7sLkwNIgJI58fcijixeL5Lu2C/jzvenJm19g==}
 
-  '@rijkshuisstijl-community/toggletip-react@1.0.1':
-    resolution: {integrity: sha512-QtiR+UhOIdT0Yc0RBdnDuJVzlnY3K3Ig7ALYpH3QdB5BNFPoLZQiZOXkm3beJbV44mElpezA387xh0soaDgHVg==}
+  '@rijkshuisstijl-community/rounded-corner-react@1.0.3':
+    resolution: {integrity: sha512-Rhi6eKeaWhN6h0cntJeVgEA4SlWqs8TgYixKbrBxrsGlN3F3lIUF85S9RN21UPxERTFubHZWMmjIx4E7IMJE2A==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/unordered-list-item-react@1.0.1':
-    resolution: {integrity: sha512-6VQKvJ8IgYmRXu6dKkJET4BhbCb1f8f8wc0dbaKcwL1ueEBLD6FAa/bzncv1BGXzhqg3PJG9lRV4vx5qsx4GaQ==}
+  '@rijkshuisstijl-community/section-css@0.0.2':
+    resolution: {integrity: sha512-1sKt8qcR5P1vyPawj4uModjpZbm/qneNwFCH740rt6u1xEXyzwYTpeixm5Ftem5eMwlTRGl0iZvF0LX7KXhXTQ==}
+
+  '@rijkshuisstijl-community/separator-css@2.1.0':
+    resolution: {integrity: sha512-mOoF6AVgPTRNHo31Sckwgvdo+yVLLK4/SlnRqdXCJkaXOGaYmeVs31UmU45QicpFXPtnTteqNEaN+44jGr/J+g==}
+
+  '@rijkshuisstijl-community/separator-react@2.0.1':
+    resolution: {integrity: sha512-H29lPkqu7koGSaCrJWVPWufzFTrrvGLCTSuXWUJXKy8P8zg7f2FAjvDDk+qxvzUpdYNdQkTh0aZGeLmWpjU3Tw==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/unordered-list-react@1.0.1':
-    resolution: {integrity: sha512-ZJmijFRM7JqIHDrh0JNpLf5LeIDIeIH0p9pAvxDkFUG01yfu2baog12q+9sT4hbrhVKAHd73RYpXERXFUeQ5VA==}
+  '@rijkshuisstijl-community/side-nav-css@1.1.0':
+    resolution: {integrity: sha512-i+fVK5R1FTfdWt/IkfgtOPZ9aA36GXAOP6BIWqQmZMAdenoMjTqrx3LrpOugtZxWA3lasD2Y6wPF1BgueZF1Sw==}
+
+  '@rijkshuisstijl-community/side-nav-item-react@1.0.0':
+    resolution: {integrity: sha512-na3vsYjwtt+qGHLyRFezoBVkNZRbYJKWVe2jtpzUexnDY5mjBy12nGU8VPcJVM9qozXuqlhuf4PIOmK+YU0LSQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/visually-hidden-css@1.0.0':
-    resolution: {integrity: sha512-AMpgTz6auS9CAZNIAgwzp1fM7/uxifcnWuB+APCOvGoicIO8StWuMlRiLuhCdJS7fKs8BQsiHLtXFRr38OqGXw==}
+  '@rijkshuisstijl-community/side-nav-link-react@1.0.0':
+    resolution: {integrity: sha512-TN8SOIxdVT7+ZLQxVtyGPtiiIqjWQT0qX+zRcYNVoQtxWUxk6YtJW2A0Kon4tX7r1wCDKI1Ln1uVys9U6ZHEbw==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
 
-  '@rijkshuisstijl-community/visually-hidden-react@1.0.1':
-    resolution: {integrity: sha512-/RfcVgQiv2fzoTM3d9T3CCvHMW4yAbzQwIIuZSY5hd+s/AjB6eFJN1lI73FUszEn8ZaZTViMGG6kvkxBsZAKkg==}
+  '@rijkshuisstijl-community/side-nav-list-react@1.0.0':
+    resolution: {integrity: sha512-F8U+bBlbbKuIsYCsC7DjfjgYAHybl0r7l5rY8a1nqtdGEzbigsU4IMB5g3Vw+W2yflp0xV4r/O9zUigOb86UBg==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/side-nav-react@1.0.3':
+    resolution: {integrity: sha512-KbjYsCa+xQaNyrq6PwXG+6JvlR6MLptYlcgbYZia8cGe9IzMJb95HCyemYUGM84mr/hLLdbI+DwlvJcViMfytQ==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/skip-link-css@1.1.0':
+    resolution: {integrity: sha512-p8taW9uyy8gzvn5h7IpLTROE+sbkf1udL/IAlupVyyA20j8P8I/B0p7cB7Y5Y3ibK8NFyWzea6kMGxrSJucfqQ==}
+
+  '@rijkshuisstijl-community/skip-link-react@1.0.3':
+    resolution: {integrity: sha512-Sol20dE/+OyhJs/0dfE0rlAcWw+hmw05OqPZT+yYbxUb5wqSDjaA8cqaL1xdNtX7U5YuL4StNXUtF9C4vOZUGA==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/text-input-css@1.1.0':
+    resolution: {integrity: sha512-XAj+VmKYorlyURF8zDfvC0bOuzyUnr8+Y3Icq/zFoPEJbQ43lVL64qdKHe2MIIYxx/F+Se4A3jBKm1VdFoDK7Q==}
+
+  '@rijkshuisstijl-community/text-input-react@1.0.3':
+    resolution: {integrity: sha512-1czi+rZelDypk1Xujpp1Oxd2fuwDU266GAp+Kje0qDFCzgMFLYWgEQ3MaWQwItI7/ajhsznXHvjUl/D1S1/GGw==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/textarea-css@1.1.0':
+    resolution: {integrity: sha512-6Rx+TlYlprBuYb9O9kBkv+OnNw0eUsJH5jtPevFIs/ulCtlYdNUQVrnIjG5t21VKli/j+FnzHbeRgMpZ7kbDlQ==}
+
+  '@rijkshuisstijl-community/textarea-react@1.0.3':
+    resolution: {integrity: sha512-6AvX9Q26yqY01tETkG04MzcERIznr0dIkSuf929mZ+3rPfv6O5zp568H/NwzdRlS0solU3uUpLn7kQkU/zpLdw==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/toggletip-css@1.1.0':
+    resolution: {integrity: sha512-kmoCE36i7xO5Yh0lfrEbA+4uu2RyGUsv+rkDLVQutYNhP9fRxTZJguWZslx6S3qOPCakoPTPIVI+i7SUMk6GkQ==}
+
+  '@rijkshuisstijl-community/toggletip-react@1.0.4':
+    resolution: {integrity: sha512-QUQvaqVmhhLD8aRXL9+EusjA0yQEUAoFZaKuSct+KisFNX0j8G1clBoJ3G0d1iwDL3opl3rPYNMza9CZ0wXEfw==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/unordered-list-item-react@1.0.2':
+    resolution: {integrity: sha512-AHjGonzudMvjyRUjsyRigwx2yp/sl7Xlfa3TPcnCGvPTpO8NbbyjtESyrIRknbEv5l5syzAxS6qCzGnE3hmZSw==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/unordered-list-react@1.0.2':
+    resolution: {integrity: sha512-MnIe+2nQMxFGCeKVHex1UXmZ6sf6Mnq0N3uJLdMJYVdNaLnPOUd4nwqRkKOncz03rRqrIrddnB2aP2GQjp0q0g==}
+    peerDependencies:
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+
+  '@rijkshuisstijl-community/visually-hidden-css@1.2.0':
+    resolution: {integrity: sha512-UClPfh7czd/ui7/zx47TEMDPOJloj4xVSjiTyuqW7HKy+ctTmKT88AYFxkEDTw75K3bOj1WTNn8I7a4udYsKsg==}
+
+  '@rijkshuisstijl-community/visually-hidden-react@1.0.4':
+    resolution: {integrity: sha512-NCNPbnrKDD7kS/EOrcAulDllbUDU58C5Xx+0QcD5rZwdjIb0vjUPDbtiSUtNoHu1NPrhtgCUK+vBVoSMwDbrZg==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
@@ -3027,6 +3114,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@utrecht/accordion-css@3.0.1':
+    resolution: {integrity: sha512-BWqGNjsJKzZ468gNbicMNyNoAwEAdN6msViCGURrW/tIsWRqoIcck3CozGuWdS9u7pakasfi6hhHvPbXcz4CoA==}
+
   '@utrecht/accordion-css@4.0.0':
     resolution: {integrity: sha512-yhSykfRnQRX7E7DBpH4p2Av3cSNmuku4iCWHCl7fTSvWoD9hyGDopTcQxviekQxEk2OKs6EkOIAcb74Pon08Zw==}
 
@@ -3035,6 +3125,9 @@ packages:
 
   '@utrecht/accordion-css@4.1.0':
     resolution: {integrity: sha512-ngAWb8DAj/gZFc+xVXZHCVv4kBr5110mF5DAjeGgKgcdHnrpiTguATwmbskLP1EiUKkSjIP3xflYCXLm1uB84A==}
+
+  '@utrecht/action-group-css@2.0.0':
+    resolution: {integrity: sha512-4tx8qwAjuz35FMcmo46EL9pyIh4qbJ8tjswBthPje2ZEHqcCWignKO66suA1rApP9R+Lzf7uaXgEQ82dTb8u1w==}
 
   '@utrecht/action-group-css@4.0.0':
     resolution: {integrity: sha512-Motxn2R/r4q19EpnRHWxSdKrmA5AF0T3sg0tCp3r0VJJ5cTr0aRvzEQC1eLgk7Hr59e6u8wxpKU4mMkBeCZ1Tw==}
@@ -3056,6 +3149,9 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
+  '@utrecht/alert-css@2.4.0':
+    resolution: {integrity: sha512-2vrm2Y8yNIPu1VNmEGP7BJkxEFaSPobQ+hcPkQs2TJiPybzX+ut7ZCcm3KaxmE6LSVjIOLSbLXe2YW/fP2g/Rw==}
+
   '@utrecht/alert-css@4.0.1':
     resolution: {integrity: sha512-fTUsSyvyt07taBJCEqZyPpLmjZ0MJ9OzMiuVD4WTK30UPfyeM2L2pJfSe8kmOsMm+mvt8QtLHav+A43pRXcgZQ==}
 
@@ -3073,6 +3169,9 @@ packages:
 
   '@utrecht/alternate-lang-nav-css@3.0.1':
     resolution: {integrity: sha512-Vtv+c0xsbZUX31+VdBchfr1F234JDzXuWzsnr/yzxOZ3fDTO15byq3jiOHmcKS0h6MnvbYDjkfnl+xTxWURdIw==}
+
+  '@utrecht/article-css@1.5.1':
+    resolution: {integrity: sha512-zCRB9L0BTXCYmwNLI6NGlfds4+heXji4yEo79dF/t2O3xGGbMA1hy1zI20Plf6z36P9gnONaYRruqpnFamQFew==}
 
   '@utrecht/article-css@3.0.0':
     resolution: {integrity: sha512-Xb/+cnVliAhd1NTXeN0IM/lLKvJnUKKatwevYdwfinyRIMpB0HXmMFwNYC3eCmWT3ASVXhnIiMGtBBT8tNLnIA==}
@@ -3098,6 +3197,9 @@ packages:
   '@utrecht/badge-list-css@4.0.1':
     resolution: {integrity: sha512-wCRVTeajocYKBTTSTnophwGkxitA914Uvnlj3Kzj9YMBc04mz4/g0MFIUqm7T9sj2jZzVlMFVkSmo1qZA2Rn0A==}
 
+  '@utrecht/blockquote-css@1.6.1':
+    resolution: {integrity: sha512-rebGL4ykw9ck+WuRpQd8vhbVN3QTJhsiico3C3JWbYfG/vvafCDkTI7A6AkuNZvg95V3lMJqn2mkA7fj8s0YWw==}
+
   '@utrecht/blockquote-css@3.0.0':
     resolution: {integrity: sha512-JPu+ibAe5T2Zr4zzNMFMDgQfquWBR7kqNukT5iqKICySz6At040bwD1y5P0u07mmlERkH644Gsgm3R6vTRB/JA==}
 
@@ -3114,11 +3216,17 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
+  '@utrecht/breadcrumb-nav-css@1.5.1':
+    resolution: {integrity: sha512-C6da4Wo4cUSa0oag5riOYs1u4iFKuOJIvjdk93dUN/iW+h3YoWi0PNOiWnY0HbzecH5UxbwSCbqAitH5pmfogg==}
+
   '@utrecht/breadcrumb-nav-css@3.0.0':
     resolution: {integrity: sha512-nKmS1Web4k2BYXPhptGl/ZRqYVKSVdsz4xoFRSZGkpMuy6scAWOcLt+JrDLxAZ918fBnvNAJh5ry4crZBqje5A==}
 
   '@utrecht/breadcrumb-nav-css@3.0.1':
     resolution: {integrity: sha512-Xi94I04iGSTwD9jynmkjyXCQ1lRXr3jz/1TNKKnHmA9iRy9shdyVZKUJBPPVTzlSIJLxuplj8acmICH8uZYbrQ==}
+
+  '@utrecht/button-css@3.1.0':
+    resolution: {integrity: sha512-4iUf9AG12XR+LkZ8679RJwFY+5RMtoJUuj1iYUohc7BEE2hS28hxQuycZ5g28QQST2M6DGBSjyi5QiG3skAVVw==}
 
   '@utrecht/button-css@4.0.0':
     resolution: {integrity: sha512-yDydgsoASatkX3uFtg9032Vnw0JHHmA1e1uEfLixElYsIsVF0pnHQj/zw1bzJAdhYfgFrzql1OV4CmNMfSoiQA==}
@@ -3222,6 +3330,9 @@ packages:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
+
+  '@utrecht/checkbox-css@1.6.1':
+    resolution: {integrity: sha512-P/S3XvYVW+3sgOAub68eZC/Fn8HlJmG9wl5Owky/NyDnRihb811EicdyzEzc8ldpwuxD7n/YNmJLMyj5pRL5NA==}
 
   '@utrecht/checkbox-css@3.0.0':
     resolution: {integrity: sha512-soXV+Ktoi3W31E6D0MRMv1kWhktKqmQtomwSWoTeBCxrrw5NoITc+AzKjhKnXTLCFR2VOpBa0JO0jrQC026GmQ==}
@@ -3340,6 +3451,9 @@ packages:
   '@utrecht/custom-checkbox-css@3.1.0':
     resolution: {integrity: sha512-HluxAU1ZyU9MVlDUjFNt+6GaMsh+A7V9J0q4bprQ3mP13TkfqJ4PIWKCWb7tuXqPdZGxKk/RsKDqRwuZrcDGAQ==}
 
+  '@utrecht/data-badge-css@1.0.1':
+    resolution: {integrity: sha512-GGr4d7duJCsiiZVh3S15AoMnCM+7pO8pNOgsfeyItuD0Xv5Uxymd4TJaxahhgLrjt3HlusIJPhEo0NPUQLrHJw==}
+
   '@utrecht/data-badge-css@3.0.0':
     resolution: {integrity: sha512-Xl1j24b3en+Wq9byYtVQqz3JOxdaV6jkt2IIqI+jx98Od10aTm9geJ8Q+IQWohY4jFv6GIcdEtMsbJZfbibB1Q==}
 
@@ -3416,11 +3530,17 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
+  '@utrecht/figure-css@1.6.0':
+    resolution: {integrity: sha512-RilLivUp4KzN0UmrjOtzaIERa/Q2v+Bp/g3PcOt9/MstXDWb2oY+w0+v0VMeVhHxcTE8CstBP6vK0nJdI6LMzQ==}
+
   '@utrecht/figure-css@3.0.0':
     resolution: {integrity: sha512-H6UxHSCjcg5yvfph4JTkxIVpW/HPf+Zd1/0cmaeb9ceX/+gsNQ+2gkV72LhPfRhwWCkqXzQy65wpSz1jMBsttA==}
 
   '@utrecht/figure-css@3.0.1':
     resolution: {integrity: sha512-jZ4gdgnkWTW2/Xj4XsPEv3JoHbNOD8PTBCGH7oOgvZ3j7Tf6nr2PQ/o2ywz8+YqfP+mwVpfn6fX1GK+ujU2NWQ==}
+
+  '@utrecht/focus-ring-css@2.3.1':
+    resolution: {integrity: sha512-mmZeNnp2VeYVrnG0uhgkLcX2nVuMW0+oZjJ7lCI1FFODpj3ORmtTi7N5UNjhM3Pyppg5LdDwqMM6jF9clPg5Yg==}
 
   '@utrecht/focus-ring-css@4.0.0':
     resolution: {integrity: sha512-Gl1Bo5rmA2AWhgWFxX37pbrAIwjwPEdT7qkE2qXN2Gg68z62Sgkz4XoW15TE4GsnadfShP5kx7eNS3Ee2MDWew==}
@@ -3515,6 +3635,9 @@ packages:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
+
+  '@utrecht/form-fieldset-css@1.5.1':
+    resolution: {integrity: sha512-ORVxcAXSbPLr0dLuj26XhKY+3/YSdUSjj5r7V8cTYXbh32KJwaoAOrAREFo0Jm1i8vJpwxAwsptb7o9Lmhpw8Q==}
 
   '@utrecht/form-fieldset-css@3.0.0':
     resolution: {integrity: sha512-ozmBMq89z/tNzqRB/jgVBLjjUBOeYswBReLT6TpUtkci6aZcAmni+McTnEE512pV9mvSIptrgsTxeTxySRorug==}
@@ -3632,6 +3755,9 @@ packages:
   '@utrecht/index-char-nav-css@3.0.1':
     resolution: {integrity: sha512-jKTfxmKjXzviIraRp16OCDk3CT+ZsgsqpVxGTJsRgg3m4Q7wKtvd9N7mwrVdEaNldBzQhVV7zXc+jkf61rti9g==}
 
+  '@utrecht/link-button-css@2.0.1':
+    resolution: {integrity: sha512-7HxgKyp7IkV0PAZb90ASvr9Iz+BPMw4yqpiN3IiD5HdPzTwQY8CjW7k4/hFZXrh/MMwnRUwcrDLJsbCLSfyKrw==}
+
   '@utrecht/link-button-css@3.0.0':
     resolution: {integrity: sha512-eFdofIw3yQnSlvfJVb7umYh8Ia45Lw51V9QP/eCfkliTWIN/G5iQM3T8gue8G2fCLUnIZw4xY7c3MgqRD6DhoA==}
 
@@ -3646,6 +3772,9 @@ packages:
 
   '@utrecht/link-css@3.0.1':
     resolution: {integrity: sha512-Us/X9ziHRiqj2nsWLLedrOVT0K/BMVMV5ASYgg1yqexKqaQlKfizWzq9w1UP6MAqjVKAmX+gKsLLCV+CMllHAg==}
+
+  '@utrecht/link-list-css@2.3.1':
+    resolution: {integrity: sha512-KUzAe2dUd1sdoSLXFyqv1DjsjyXi9gJyHONGCEcQAkxpHYA4O569XQQnH4v9KVhGgJNRKmtXgcDJswMW09t5Xg==}
 
   '@utrecht/link-list-css@4.0.0':
     resolution: {integrity: sha512-s/ZT1bj/I2pkjvnLBNdLDqBgOnQQkI6CyfXOxnYXdCICKBoeK1z5XqrWrH1TmjapUo2ddchQUefRjBFq0uweJA==}
@@ -3678,6 +3807,9 @@ packages:
 
   '@utrecht/list-social-css@3.0.1':
     resolution: {integrity: sha512-MMij+ktQeUqD0WHTxOTOuhpAvhsg+ce1mfLKUyxBT6Lz8QWpoQZkMK16oq9xKCpAl61kLGJhS+7luksQoFi2Vw==}
+
+  '@utrecht/listbox-css@2.1.1':
+    resolution: {integrity: sha512-GF1/Ed5Cx9wf9LffMgg5gS2v9WoR+tQbw9IwRfkVhwz4zjQ1TuoT3D7MdcxsEffFj4oJB80ZQq0LTUlcm0JK3Q==}
 
   '@utrecht/listbox-css@3.0.0':
     resolution: {integrity: sha512-0niDtSsZIzc4yJ3JJM8/hGdpwFdtaqxR/ixBteRVJ1M6k6IaGoGbFeLcZ8XQjyYFe20ULVOLVbbjCBSIIlhXWg==}
@@ -3871,6 +4003,9 @@ packages:
   '@utrecht/paragraph-css@4.0.1':
     resolution: {integrity: sha512-SQN7TkVcIyWHSmEuNuBYMRGzn7oMegrKRD8kSGCOOsfG3ZJglEPvsUuP9x79rWo1zkGQU+uvye3K9qzkFeRIog==}
 
+  '@utrecht/pre-heading-css@1.4.1':
+    resolution: {integrity: sha512-bCW5XmqhjhoVdYWPAN0HEaTlJEOyezt2kX1qgNSVlQZ191uzfrJYr8bOsxM3XrClJTXlMHLZ0DQfC0sHtQwK2Q==}
+
   '@utrecht/pre-heading-css@3.0.0':
     resolution: {integrity: sha512-iR26Qd6HGCUlqYkf0NdA3uVcpoSMpOAb/NTKIKODzzFvS2s3iXZTKoRyhxP7E6emthOB+dKDjwltZnjJxNwU4w==}
 
@@ -3882,6 +4017,9 @@ packages:
 
   '@utrecht/preserve-data-css@3.0.1':
     resolution: {integrity: sha512-V2SBDSt8HfpbKQGxovjBAerOLrMEoiF8DN+tiOxLWrb6w0Uyjl8ivlQu+UOPG+EIKSavgbbqCJPEd0gPIT+4Bw==}
+
+  '@utrecht/radio-button-css@1.6.1':
+    resolution: {integrity: sha512-AQVGKD100iVjBan4mIx/QOBflgZUdZpNVRxrrCE8eXwgzXCSGlg++Veqx9Z+88vH38CEl+evQynVBdssIydVAA==}
 
   '@utrecht/radio-button-css@3.0.0':
     resolution: {integrity: sha512-KD3EKxN6EJFoSXa7BzszOXLhGFLEXpP3sZjVsWfIIZhFbvrPvcpsJ2/jo9kKFse4+v3njbDJDZ2ZF5YJErSwNg==}
@@ -3930,6 +4068,9 @@ packages:
 
   '@utrecht/select-css@3.0.1':
     resolution: {integrity: sha512-u/i9E3yfhrOw8PirdNO6VMjm5/SzYIUBzDpFFz2cz7H/JwgaTmc0I0nfpTXutD0nAvvTdbqF4k8/ClEX8Ajypg==}
+
+  '@utrecht/separator-css@1.5.1':
+    resolution: {integrity: sha512-uzamK3Ry8fv9qDZ10p8kHK65TkuLI8oZkwysLwk21apdP8Lihee0M2Fy3vPMAVg/hGVVYvB740x8mm3ezDL+4g==}
 
   '@utrecht/separator-css@3.0.0':
     resolution: {integrity: sha512-NmqHbJlPHeIomXjup1QRonrn73DeStRPxRwsHGM1mrMlTtDy3r/+FtWgiGr4UJti9V/SM+/fkKYbM89u88V1yA==}
@@ -3988,6 +4129,9 @@ packages:
   '@utrecht/table-of-contents-css@2.0.1':
     resolution: {integrity: sha512-b4bJEQBJJGFKKSIYni1e6s5d3uHhVy8FI6r5oC0TfZvgLE6ZirbqV8ThHQyf7G1yqh0kvhaNG95RDR4x3gvSNQ==}
 
+  '@utrecht/textarea-css@2.3.2':
+    resolution: {integrity: sha512-//1PLWGMvTqS6exirU0OUO3l9odc7S2Wg1kg4I82v5oeoniUbn2gNgVfvDonPx4l9IywPNhIjlMM/9VfgU8T+Q==}
+
   '@utrecht/textarea-css@4.0.0':
     resolution: {integrity: sha512-f4uSv+jjSpjgIiRxAFtKL4CJBHJQo1V6lBsAt8M+LGtIjKHJrIGaBUoO5ppsQFlzKQxKB5NNm0fYfCMEkQqlIA==}
 
@@ -3996,6 +4140,9 @@ packages:
 
   '@utrecht/textarea-css@4.1.0':
     resolution: {integrity: sha512-rOvOU7LQboFvEx4wLzT4+cFN7Zc9q+vtBDKX3tNxyIrIH3SFnroiL4gQmNUp5tp3RIAXiJr0VWJx8kcCfPApSw==}
+
+  '@utrecht/textbox-css@2.0.0':
+    resolution: {integrity: sha512-z4ewJ6WxC3TMTG2jR4I7k73O5NijdjE/ydR1lovzPr4/Wa27l3I7pM0qjymSarKtc5IapfXsFhIpwV/kKbPPSA==}
 
   '@utrecht/textbox-css@4.0.0':
     resolution: {integrity: sha512-Y+Z3uDbIxRvnnTgB4pprGsJmDviqqIOErcsg8+ocSGO4utPDYYLe8TDceikTqKeVMkirEQEVgeAoSON679VZrQ==}
@@ -7487,6 +7634,8 @@ snapshots:
 
   '@adobe/css-tools@4.5.0': {}
 
+  '@amsterdam/design-system-css@1.0.1': {}
+
   '@amsterdam/design-system-css@3.3.0': {}
 
   '@amsterdam/design-system-css@4.2.0': {}
@@ -8405,6 +8554,8 @@ snapshots:
       clsx: 2.1.1
       react: 19.3.1
 
+  '@nl-design-system-candidate/heading-css@1.1.3': {}
+
   '@nl-design-system-candidate/heading-css@2.0.0': {}
 
   '@nl-design-system-candidate/heading-react@1.1.7(@babel/runtime@7.29.7)(react@19.3.1)':
@@ -8417,6 +8568,8 @@ snapshots:
       '@babel/runtime': 7.29.7
       '@nl-design-system-candidate/heading-css': 2.0.0
       react: 19.3.1
+
+  '@nl-design-system-candidate/link-css@2.0.3': {}
 
   '@nl-design-system-candidate/link-css@3.0.0': {}
 
@@ -8433,6 +8586,8 @@ snapshots:
       clsx: 2.1.1
       react: 19.3.1
 
+  '@nl-design-system-candidate/number-badge-css@1.1.5': {}
+
   '@nl-design-system-candidate/number-badge-css@1.1.6': {}
 
   '@nl-design-system-candidate/number-badge-react@1.3.2(@babel/runtime@7.29.7)(react@19.3.1)':
@@ -8445,6 +8600,8 @@ snapshots:
       '@babel/runtime': 7.29.7
       '@nl-design-system-candidate/number-badge-css': 1.1.6
       react: 19.3.1
+
+  '@nl-design-system-candidate/paragraph-css@2.1.3': {}
 
   '@nl-design-system-candidate/paragraph-css@3.0.0': {}
 
@@ -8817,11 +8974,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@rijkshuisstijl-community/accordion-css@2.1.0': {}
-
-  '@rijkshuisstijl-community/accordion-react@3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/accordion-css@2.2.0':
     dependencies:
-      '@rijkshuisstijl-community/accordion-css': 2.1.0
+      '@utrecht/accordion-css': 3.0.1
+      '@utrecht/button-css': 3.1.0
+
+  '@rijkshuisstijl-community/accordion-react@3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/accordion-css': 2.2.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8830,11 +8990,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/action-group-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/action-group-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/action-group-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/action-group-css': 1.1.0
+      '@utrecht/action-group-css': 2.0.0
+
+  '@rijkshuisstijl-community/action-group-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/action-group-css': 1.2.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8843,12 +9005,15 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/alert-css@4.1.0': {}
-
-  '@rijkshuisstijl-community/alert-react@3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/alert-css@4.2.0':
     dependencies:
-      '@rijkshuisstijl-community/alert-css': 4.1.0
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/alert-css': 2.4.0
+      '@utrecht/icon-css': 2.0.1
+
+  '@rijkshuisstijl-community/alert-react@3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/alert-css': 4.2.0
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8857,11 +9022,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/article-css@2.1.0': {}
-
-  '@rijkshuisstijl-community/article-react@2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/article-css@2.2.0':
     dependencies:
-      '@rijkshuisstijl-community/article-css': 2.1.0
+      '@utrecht/article-css': 1.5.1
+
+  '@rijkshuisstijl-community/article-react@2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/article-css': 2.2.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8870,11 +9037,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/blockquote-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/blockquote-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/blockquote-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/blockquote-css': 1.1.0
+      '@utrecht/blockquote-css': 1.6.1
+
+  '@rijkshuisstijl-community/blockquote-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/blockquote-css': 1.2.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8883,7 +9052,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/body-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/body-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/body-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -8894,11 +9063,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/breadcrumb-nav-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/breadcrumb-nav-react@0.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/breadcrumb-nav-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/breadcrumb-nav-css': 1.1.0
+      '@utrecht/breadcrumb-nav-css': 1.5.1
+
+  '@rijkshuisstijl-community/breadcrumb-nav-react@0.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/breadcrumb-nav-css': 1.2.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8907,12 +9078,15 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/button-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/button-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/button-css@2.0.0':
     dependencies:
-      '@rijkshuisstijl-community/button-css': 1.1.0
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/button-css': 3.1.0
+
+  '@rijkshuisstijl-community/button-react@2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@nl-design-system-candidate/button-react': 1.1.0(@babel/runtime@7.29.7)(react@19.3.1)
+      '@rijkshuisstijl-community/button-css': 2.0.0
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8921,13 +9095,16 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/card-as-link-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/card-as-link-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/card-as-link-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/card-as-link-css': 1.1.0
-      '@rijkshuisstijl-community/image-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-css': 1.2.0
+      '@utrecht/img-css': 1.3.1
+
+  '@rijkshuisstijl-community/card-as-link-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/card-as-link-css': 1.2.0
+      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8936,12 +9113,15 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/card-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/card-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/card-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/card-css': 1.1.0
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-css': 1.2.0
+      '@utrecht/img-css': 1.3.1
+
+  '@rijkshuisstijl-community/card-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/card-css': 1.2.0
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8950,13 +9130,17 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/checkbox-css@1.0.1': {}
-
-  '@rijkshuisstijl-community/checkbox-group-css@1.0.1': {}
-
-  '@rijkshuisstijl-community/checkbox-group-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/checkbox-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/checkbox-group-css': 1.0.1
+      '@utrecht/checkbox-css': 1.6.1
+
+  '@rijkshuisstijl-community/checkbox-group-css@1.1.0':
+    dependencies:
+      '@rijkshuisstijl-community/checkbox-css': 1.1.0
+
+  '@rijkshuisstijl-community/checkbox-group-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/checkbox-group-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8965,9 +9149,9 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/checkbox-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/checkbox-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/checkbox-css': 1.0.1
+      '@rijkshuisstijl-community/checkbox-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8976,15 +9160,15 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/code-input-css@1.0.0': {}
+  '@rijkshuisstijl-community/code-input-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/code-input-group-css@1.0.0': {}
+  '@rijkshuisstijl-community/code-input-group-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/code-input-group-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/code-input-group-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/code-input-group-css': 1.0.0
-      '@rijkshuisstijl-community/code-input-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/fieldset-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/code-input-group-css': 1.1.0
+      '@rijkshuisstijl-community/code-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/fieldset-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -8993,10 +9177,10 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/code-input-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/code-input-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/code-input-css': 1.0.0
-      '@rijkshuisstijl-community/text-input-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/code-input-css': 1.1.0
+      '@rijkshuisstijl-community/text-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9005,7 +9189,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/column-layout-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/column-layout-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -9015,69 +9199,79 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/components-react@15.1.1(@amsterdam/design-system-css@4.2.0)(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/components-react@18.0.0(@amsterdam/design-system-css@4.2.0)(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@amsterdam/design-system-react': 1.1.0(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@nl-design-system-candidate/button-react': 1.1.0(@babel/runtime@7.29.7)(react@19.3.1)
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.7)(react@19.3.1)
       '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.29.7)(react@19.3.1)
-      '@rijkshuisstijl-community/accordion-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/action-group-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/alert-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/article-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/blockquote-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/body-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/breadcrumb-nav-react': 0.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/button-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/card-as-link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/card-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/checkbox-group-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/checkbox-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/code-input-group-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/code-input-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/column-layout-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/data-badge-button-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/data-summary-item-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/data-summary-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/dot-badge-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/drawer-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/fieldset-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/figure-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/file-input-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/file-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/footer-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/heading-group-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/heading-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/hero-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/image-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/language-navigation-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-button-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-list-card-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-list-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/listbox-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/logo-react': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/message-list-item-react': 0.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/message-list-react': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/navigation-bar-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/navigation-list-item-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/navigation-list-react': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/number-badge-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/ordered-list-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/page-number-navigation-react': 1.0.1(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/radio-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/root-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/rounded-corner-react': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/separator-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/side-nav-react': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/skip-link-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/text-input-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/textarea-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/toggletip-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/unordered-list-item-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/unordered-list-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/visually-hidden-react': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/accordion-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/action-group-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/article-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/blockquote-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/body-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/breadcrumb-nav-react': 0.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/button-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/card-as-link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/card-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/checkbox-group-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/checkbox-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/code-input-group-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/code-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/column-layout-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/data-badge-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/data-summary-item-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/data-summary-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/dot-badge-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/drawer-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/fieldset-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/figure-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/file-input-react': 2.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/file-react': 1.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/footer-react': 0.1.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/heading-group-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/hero-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/language-navigation-react': 2.1.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-list-card-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/listbox-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/logo-react': 1.1.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/message-list-item-react': 0.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/message-list-react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/navigation-bar-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/navigation-list-item-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/navigation-list-react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/number-badge-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/ordered-list-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/page-body-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/page-content-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/page-header-react': 1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/page-layout-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/page-number-navigation-react': 1.0.3(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/pre-heading-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/radio-group-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/radio-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/root-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/rounded-corner-react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/separator-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/side-nav-item-react': 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/side-nav-link-react': 1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/side-nav-list-react': 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/side-nav-react': 1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/skip-link-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/text-input-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/textarea-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/toggletip-react': 1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/unordered-list-item-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/unordered-list-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/visually-hidden-react': 1.0.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/body-react': 0.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/page-body-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9088,16 +9282,21 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-css'
+      - '@amsterdam/design-system-tokens'
       - '@babel/runtime'
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/data-badge-button-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/data-badge-button-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/data-badge-button-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/data-badge-button-css': 1.0.0
+      '@utrecht/data-badge-css': 1.0.1
+      '@utrecht/focus-ring-css': 2.3.1
+
+  '@rijkshuisstijl-community/data-badge-button-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/data-badge-button-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9108,9 +9307,9 @@ snapshots:
 
   '@rijkshuisstijl-community/data-summary-css@1.0.0': {}
 
-  '@rijkshuisstijl-community/data-summary-item-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/data-summary-item-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9119,7 +9318,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/data-summary-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/data-summary-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@rijkshuisstijl-community/data-summary-css': 1.0.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9136,7 +9335,7 @@ snapshots:
 
   '@rijkshuisstijl-community/dot-badge-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/dot-badge-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/dot-badge-react@1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@rijkshuisstijl-community/dot-badge-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9147,7 +9346,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/drawer-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/drawer-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -9157,7 +9356,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/fieldset-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/fieldset-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -9167,11 +9366,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/figure-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/figure-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/figure-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/figure-css': 1.1.0
+      '@utrecht/figure-css': 1.6.0
+
+  '@rijkshuisstijl-community/figure-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/figure-css': 1.2.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9180,16 +9381,19 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/file-css@1.0.1': {}
+  '@rijkshuisstijl-community/file-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/file-input-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/file-input-react@2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/file-input-css@1.1.1':
     dependencies:
-      '@rijkshuisstijl-community/button-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/file-input-css': 1.0.0
-      '@rijkshuisstijl-community/file-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/button-css': 2.0.0
+      '@rijkshuisstijl-community/paragraph-css': 2.2.0
+
+  '@rijkshuisstijl-community/file-input-react@2.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/button-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/file-input-css': 1.1.1
+      '@rijkshuisstijl-community/file-react': 1.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9197,14 +9401,14 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/file-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/file-react@1.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/alert-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/button-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/file-css': 1.0.1
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/button-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/file-css': 1.1.0
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9212,17 +9416,18 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/footer-css@1.0.1': {}
-
-  '@rijkshuisstijl-community/footer-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/footer-css@2.1.1':
     dependencies:
-      '@rijkshuisstijl-community/column-layout-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/footer-css': 1.0.1
-      '@rijkshuisstijl-community/heading-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/page-footer-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/heading-css': 1.1.0
+      '@rijkshuisstijl-community/paragraph-css': 2.2.0
+      '@utrecht/page-footer-css': 4.0.2
+
+  '@rijkshuisstijl-community/footer-react@0.1.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/footer-css': 2.1.1
+      '@rijkshuisstijl-community/grid-css': 0.0.2
+      '@rijkshuisstijl-community/section-css': 0.0.2
+      '@rijkshuisstijl-community/separator-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9230,9 +9435,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/heading-css@1.0.0': {}
+  '@rijkshuisstijl-community/grid-css@0.0.2': {}
 
-  '@rijkshuisstijl-community/heading-group-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/heading-css@1.1.0':
+    dependencies:
+      '@nl-design-system-candidate/heading-css': 1.1.3
+
+  '@rijkshuisstijl-community/heading-group-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/heading-group-css': 1.5.1
@@ -9243,24 +9452,28 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/heading-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/heading-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@nl-design-system-candidate/heading-react': 1.1.7(@babel/runtime@7.29.7)(react@19.3.1)
-      '@rijkshuisstijl-community/heading-css': 1.0.0
+      '@rijkshuisstijl-community/heading-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/hero-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/hero-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/hero-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/heading-group-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/heading-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/hero-css': 1.0.0
-      '@rijkshuisstijl-community/image-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/heading-css': 1.1.0
+      '@utrecht/heading-group-css': 1.5.1
+      '@utrecht/img-css': 1.3.1
+
+  '@rijkshuisstijl-community/hero-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/heading-group-react': 1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/hero-css': 1.1.0
+      '@rijkshuisstijl-community/image-react': 2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9268,7 +9481,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/icon-react@3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/icon-react@3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/icon-css': 2.0.1
@@ -9279,7 +9492,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/image-react@2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/image-react@2.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/img-css': 1.3.1
@@ -9290,14 +9503,19 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/language-navigation-css@1.0.1': {}
-
-  '@rijkshuisstijl-community/language-navigation-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/language-navigation-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/language-navigation-css': 1.0.1
-      '@rijkshuisstijl-community/link-button-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-button-css': 1.1.0
+      '@rijkshuisstijl-community/link-css': 1.2.0
+      '@utrecht/focus-ring-css': 2.3.1
+      '@utrecht/listbox-css': 2.1.1
+
+  '@rijkshuisstijl-community/language-navigation-react@2.1.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/language-navigation-css': 1.2.0
+      '@rijkshuisstijl-community/link-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9305,11 +9523,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/link-button-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/link-button-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/link-button-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/link-button-css': 1.0.0
+      '@utrecht/link-button-css': 2.0.1
+
+  '@rijkshuisstijl-community/link-button-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/link-button-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9318,15 +9538,18 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/link-css@1.1.0': {}
-
-  '@rijkshuisstijl-community/link-list-card-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/link-list-card-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/link-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/heading-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-list-card-css': 1.0.0
-      '@rijkshuisstijl-community/link-list-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@nl-design-system-candidate/link-css': 2.0.3
+      '@utrecht/icon-css': 2.0.1
+
+  '@rijkshuisstijl-community/link-list-card-css@1.1.0': {}
+
+  '@rijkshuisstijl-community/link-list-card-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-list-card-css': 1.1.0
+      '@rijkshuisstijl-community/link-list-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9335,11 +9558,15 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/link-list-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/link-list-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/link-list-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/link-list-css': 1.0.0
+      '@rijkshuisstijl-community/link-css': 1.2.0
+      '@utrecht/icon-css': 2.0.1
+      '@utrecht/link-list-css': 2.3.1
+
+  '@rijkshuisstijl-community/link-list-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/link-list-css': 1.2.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9348,20 +9575,22 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/link-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/link-react@1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@nl-design-system-candidate/link-react': 1.1.8(@babel/runtime@7.29.7)(react@19.3.1)
-      '@rijkshuisstijl-community/link-css': 1.1.0
+      '@rijkshuisstijl-community/link-css': 1.2.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/listbox-css@1.0.1': {}
-
-  '@rijkshuisstijl-community/listbox-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/listbox-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/listbox-css': 1.0.1
+      '@utrecht/listbox-css': 2.1.1
+
+  '@rijkshuisstijl-community/listbox-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/listbox-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9370,21 +9599,23 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/logo-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/logo-react@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/logo-css@1.2.0':
     dependencies:
-      '@rijkshuisstijl-community/logo-css': 1.0.0
+      '@utrecht/icon-css': 2.0.1
+
+  '@rijkshuisstijl-community/logo-react@1.1.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/logo-css': 1.2.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@rijkshuisstijl-community/message-list-css@1.0.0': {}
+  '@rijkshuisstijl-community/message-list-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/message-list-item-react@0.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/message-list-item-react@0.0.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/dot-badge-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/dot-badge-react': 1.1.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9392,22 +9623,29 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/message-list-react@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/message-list-react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/message-list-css': 1.0.0
+      '@rijkshuisstijl-community/message-list-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@rijkshuisstijl-community/navigation-bar-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/navigation-bar-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/navigation-bar-css@2.0.0':
     dependencies:
-      '@rijkshuisstijl-community/column-layout-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/heading-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-list-react': 1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/link-react': 1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/navigation-bar-css': 1.0.0
+      '@rijkshuisstijl-community/heading-css': 1.1.0
+      '@rijkshuisstijl-community/link-button-css': 1.1.0
+      '@rijkshuisstijl-community/link-css': 1.2.0
+      '@rijkshuisstijl-community/visually-hidden-css': 1.2.0
+
+  '@rijkshuisstijl-community/navigation-bar-react@2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/button-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/grid-css': 0.0.2
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-button-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/link-react': 1.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/navigation-bar-css': 2.0.0
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/separator-react': 2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9416,12 +9654,12 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/navigation-list-css@1.0.0': {}
+  '@rijkshuisstijl-community/navigation-list-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/navigation-list-item-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/navigation-list-item-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9429,24 +9667,26 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/navigation-list-react@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/navigation-list-react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/navigation-list-css': 1.0.0
+      '@rijkshuisstijl-community/navigation-list-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@rijkshuisstijl-community/number-badge-css@1.0.0': {}
+  '@rijkshuisstijl-community/number-badge-css@1.1.0':
+    dependencies:
+      '@nl-design-system-candidate/number-badge-css': 1.1.5
 
-  '@rijkshuisstijl-community/number-badge-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/number-badge-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@nl-design-system-candidate/number-badge-react': 1.3.2(@babel/runtime@7.29.7)(react@19.3.1)
-      '@rijkshuisstijl-community/number-badge-css': 1.0.0
+      '@rijkshuisstijl-community/number-badge-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/ordered-list-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/ordered-list-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -9456,33 +9696,79 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/page-number-navigation-css@1.0.0': {}
+  '@rijkshuisstijl-community/page-body-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@utrecht/page-body-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
 
-  '@rijkshuisstijl-community/page-number-navigation-react@1.0.1(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/page-content-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+      - react-vega
+      - vega
+
+  '@rijkshuisstijl-community/page-header-css@0.1.0': {}
+
+  '@rijkshuisstijl-community/page-header-react@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/page-header-css': 0.1.0
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@rijkshuisstijl-community/page-layout-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@utrecht/page-layout-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+
+  '@rijkshuisstijl-community/page-number-navigation-css@1.1.0':
+    dependencies:
+      '@amsterdam/design-system-css': 1.0.1
+    transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
+      - '@amsterdam/design-system-tokens'
+
+  '@rijkshuisstijl-community/page-number-navigation-react@1.0.3(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@amsterdam/design-system-react': 1.1.0(@amsterdam/design-system-css@4.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/page-number-navigation-css': 1.0.0
+      '@rijkshuisstijl-community/page-number-navigation-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
+      - '@amsterdam/design-system-assets'
       - '@amsterdam/design-system-css'
+      - '@amsterdam/design-system-tokens'
 
-  '@rijkshuisstijl-community/paragraph-css@2.1.0': {}
+  '@rijkshuisstijl-community/paragraph-css@2.2.0':
+    dependencies:
+      '@nl-design-system-candidate/paragraph-css': 2.1.3
 
-  '@rijkshuisstijl-community/paragraph-react@2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/paragraph-react@2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@nl-design-system-candidate/paragraph-react': 2.2.2(@babel/runtime@7.29.7)(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-css': 2.1.0
+      '@rijkshuisstijl-community/paragraph-css': 2.2.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/radio-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/radio-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/pre-heading-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/radio-css': 1.0.0
+      '@utrecht/pre-heading-css': 1.4.1
+
+  '@rijkshuisstijl-community/pre-heading-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/heading-react': 1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/pre-heading-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9491,7 +9777,38 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/root-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/radio-css@1.1.0':
+    dependencies:
+      '@utrecht/radio-button-css': 1.6.1
+
+  '@rijkshuisstijl-community/radio-group-css@1.1.0':
+    dependencies:
+      '@utrecht/form-fieldset-css': 1.5.1
+      '@utrecht/radio-button-css': 1.6.1
+
+  '@rijkshuisstijl-community/radio-group-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/radio-group-css': 1.1.0
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+      - react-vega
+      - vega
+
+  '@rijkshuisstijl-community/radio-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/radio-css': 1.1.0
+      '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+      - react-vega
+      - vega
+
+  '@rijkshuisstijl-community/root-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/root-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -9499,19 +9816,23 @@ snapshots:
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/rounded-corner-css@1.0.0': {}
+  '@rijkshuisstijl-community/rounded-corner-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/rounded-corner-react@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/rounded-corner-react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/rounded-corner-css': 1.0.0
+      '@rijkshuisstijl-community/rounded-corner-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@rijkshuisstijl-community/separator-css@1.1.0': {}
+  '@rijkshuisstijl-community/section-css@0.0.2': {}
 
-  '@rijkshuisstijl-community/separator-react@1.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/separator-css@2.1.0':
     dependencies:
-      '@rijkshuisstijl-community/separator-css': 1.1.0
+      '@utrecht/separator-css': 1.5.1
+
+  '@rijkshuisstijl-community/separator-react@2.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/separator-css': 2.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9520,30 +9841,54 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/side-nav-css@1.0.0': {}
+  '@rijkshuisstijl-community/side-nav-css@1.1.0': {}
 
-  '@rijkshuisstijl-community/side-nav-react@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/side-nav-item-react@1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/side-nav-css': 1.0.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@rijkshuisstijl-community/skip-link-css@1.0.0': {}
+  '@rijkshuisstijl-community/side-nav-link-react@1.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
+      - react-vega
+      - vega
 
-  '@rijkshuisstijl-community/skip-link-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/side-nav-list-react@1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@rijkshuisstijl-community/side-nav-react@1.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/side-nav-css': 1.1.0
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@rijkshuisstijl-community/skip-link-css@1.1.0':
+    dependencies:
+      '@nl-design-system-candidate/skip-link-css': 1.0.5
+
+  '@rijkshuisstijl-community/skip-link-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@nl-design-system-candidate/skip-link-react': 1.1.7(@babel/runtime@7.29.7)(react@19.3.1)
-      '@rijkshuisstijl-community/skip-link-css': 1.0.0
+      '@rijkshuisstijl-community/skip-link-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@babel/runtime'
 
-  '@rijkshuisstijl-community/text-input-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/text-input-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/text-input-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/text-input-css': 1.0.0
+      '@utrecht/textbox-css': 2.0.0
+
+  '@rijkshuisstijl-community/text-input-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/text-input-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9552,11 +9897,13 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/textarea-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/textarea-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/textarea-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/textarea-css': 1.0.0
+      '@utrecht/textarea-css': 2.3.2
+
+  '@rijkshuisstijl-community/textarea-react@1.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/textarea-css': 1.1.0
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -9565,14 +9912,16 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/toggletip-css@1.0.0': {}
-
-  '@rijkshuisstijl-community/toggletip-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/toggletip-css@1.1.0':
     dependencies:
-      '@rijkshuisstijl-community/alert-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/icon-react': 3.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/paragraph-react': 2.1.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rijkshuisstijl-community/toggletip-css': 1.0.0
+      '@utrecht/icon-css': 2.0.1
+
+  '@rijkshuisstijl-community/toggletip-react@1.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@rijkshuisstijl-community/alert-react': 3.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/icon-react': 3.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/paragraph-react': 2.1.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rijkshuisstijl-community/toggletip-css': 1.1.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -9580,7 +9929,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/unordered-list-item-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/unordered-list-item-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -9590,7 +9939,7 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/unordered-list-react@1.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/unordered-list-react@1.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@utrecht/component-library-react': 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -9600,11 +9949,11 @@ snapshots:
       - react-vega
       - vega
 
-  '@rijkshuisstijl-community/visually-hidden-css@1.0.0': {}
+  '@rijkshuisstijl-community/visually-hidden-css@1.2.0': {}
 
-  '@rijkshuisstijl-community/visually-hidden-react@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rijkshuisstijl-community/visually-hidden-react@1.0.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@rijkshuisstijl-community/visually-hidden-css': 1.0.0
+      '@rijkshuisstijl-community/visually-hidden-css': 1.2.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -10172,11 +10521,15 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.12.2':
     optional: true
 
+  '@utrecht/accordion-css@3.0.1': {}
+
   '@utrecht/accordion-css@4.0.0': {}
 
   '@utrecht/accordion-css@4.0.1': {}
 
   '@utrecht/accordion-css@4.1.0': {}
+
+  '@utrecht/action-group-css@2.0.0': {}
 
   '@utrecht/action-group-css@4.0.0': {}
 
@@ -10198,6 +10551,8 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+  '@utrecht/alert-css@2.4.0': {}
+
   '@utrecht/alert-css@4.0.1': {}
 
   '@utrecht/alert-css@4.0.2': {}
@@ -10209,6 +10564,8 @@ snapshots:
   '@utrecht/alternate-lang-nav-css@3.0.0': {}
 
   '@utrecht/alternate-lang-nav-css@3.0.1': {}
+
+  '@utrecht/article-css@1.5.1': {}
 
   '@utrecht/article-css@3.0.0': {}
 
@@ -10226,6 +10583,8 @@ snapshots:
 
   '@utrecht/badge-list-css@4.0.1': {}
 
+  '@utrecht/blockquote-css@1.6.1': {}
+
   '@utrecht/blockquote-css@3.0.0': {}
 
   '@utrecht/blockquote-css@3.0.1': {}
@@ -10240,9 +10599,13 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+  '@utrecht/breadcrumb-nav-css@1.5.1': {}
+
   '@utrecht/breadcrumb-nav-css@3.0.0': {}
 
   '@utrecht/breadcrumb-nav-css@3.0.1': {}
+
+  '@utrecht/button-css@3.1.0': {}
 
   '@utrecht/button-css@4.0.0': {}
 
@@ -10360,6 +10723,8 @@ snapshots:
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
+
+  '@utrecht/checkbox-css@1.6.1': {}
 
   '@utrecht/checkbox-css@3.0.0': {}
 
@@ -10768,6 +11133,8 @@ snapshots:
 
   '@utrecht/custom-checkbox-css@3.1.0': {}
 
+  '@utrecht/data-badge-css@1.0.1': {}
+
   '@utrecht/data-badge-css@3.0.0': {}
 
   '@utrecht/data-badge-css@3.0.1': {}
@@ -10834,9 +11201,13 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+  '@utrecht/figure-css@1.6.0': {}
+
   '@utrecht/figure-css@3.0.0': {}
 
   '@utrecht/figure-css@3.0.1': {}
+
+  '@utrecht/focus-ring-css@2.3.1': {}
 
   '@utrecht/focus-ring-css@4.0.0': {}
 
@@ -10946,6 +11317,8 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+  '@utrecht/form-fieldset-css@1.5.1': {}
+
   '@utrecht/form-fieldset-css@3.0.0': {}
 
   '@utrecht/form-fieldset-css@3.0.1': {}
@@ -11030,6 +11403,8 @@ snapshots:
 
   '@utrecht/index-char-nav-css@3.0.1': {}
 
+  '@utrecht/link-button-css@2.0.1': {}
+
   '@utrecht/link-button-css@3.0.0': {}
 
   '@utrecht/link-button-css@3.0.1': {}
@@ -11039,6 +11414,8 @@ snapshots:
   '@utrecht/link-css@3.0.0': {}
 
   '@utrecht/link-css@3.0.1': {}
+
+  '@utrecht/link-list-css@2.3.1': {}
 
   '@utrecht/link-list-css@4.0.0': {}
 
@@ -11067,6 +11444,8 @@ snapshots:
   '@utrecht/list-social-css@3.0.0': {}
 
   '@utrecht/list-social-css@3.0.1': {}
+
+  '@utrecht/listbox-css@2.1.1': {}
 
   '@utrecht/listbox-css@3.0.0': {}
 
@@ -11235,6 +11614,8 @@ snapshots:
 
   '@utrecht/paragraph-css@4.0.1': {}
 
+  '@utrecht/pre-heading-css@1.4.1': {}
+
   '@utrecht/pre-heading-css@3.0.0': {}
 
   '@utrecht/pre-heading-css@3.0.1': {}
@@ -11242,6 +11623,8 @@ snapshots:
   '@utrecht/preserve-data-css@3.0.0': {}
 
   '@utrecht/preserve-data-css@3.0.1': {}
+
+  '@utrecht/radio-button-css@1.6.1': {}
 
   '@utrecht/radio-button-css@3.0.0': {}
 
@@ -11285,6 +11668,8 @@ snapshots:
 
   '@utrecht/select-css@3.0.1': {}
 
+  '@utrecht/separator-css@1.5.1': {}
+
   '@utrecht/separator-css@3.0.0': {}
 
   '@utrecht/separator-css@3.0.1': {}
@@ -11323,11 +11708,15 @@ snapshots:
 
   '@utrecht/table-of-contents-css@2.0.1': {}
 
+  '@utrecht/textarea-css@2.3.2': {}
+
   '@utrecht/textarea-css@4.0.0': {}
 
   '@utrecht/textarea-css@4.0.1': {}
 
   '@utrecht/textarea-css@4.1.0': {}
+
+  '@utrecht/textbox-css@2.0.0': {}
 
   '@utrecht/textbox-css@4.0.0': {}
 
