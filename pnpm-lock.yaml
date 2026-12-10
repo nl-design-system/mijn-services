@@ -341,8 +341,8 @@ importers:
         specifier: 1.1.8
         version: 1.1.8(@babel/runtime@7.29.7)(react@19.3.1)
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 11.2.0
-        version: 11.2.0
+        specifier: 15.0.0
+        version: 15.0.0
       '@rijkshuisstijl-community/components-react':
         specifier: 15.1.1
         version: 15.1.1(@amsterdam/design-system-css@4.2.0)(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -458,8 +458,8 @@ importers:
         specifier: 2.2.3
         version: 2.2.3(@babel/runtime@7.29.7)(react@19.3.1)
       '@nl-design-system-unstable/voorbeeld-design-tokens':
-        specifier: 10.1.0
-        version: 10.1.0
+        specifier: 15.0.0
+        version: 15.0.0
       '@rijkshuisstijl-community/design-tokens':
         specifier: 14.0.0
         version: 14.0.0
@@ -1523,11 +1523,8 @@ packages:
       '@babel/runtime': ^7
       react: ^18 || ^19
 
-  '@nl-design-system-unstable/voorbeeld-design-tokens@10.1.0':
-    resolution: {integrity: sha512-NjutTvLWz14iDoE5zkK43+jiGSK3DYCVyKXOii/sDemO+9dQtJdRp0O1PNRgIlEa2bvPjgKaIq9Y+EhdoO22IQ==}
-
-  '@nl-design-system-unstable/voorbeeld-design-tokens@11.2.0':
-    resolution: {integrity: sha512-0fXDe9fDBN256a95+mz83hOYyuNOtjrZUMx8u6vMD7z32DUppH10r2MA0ju3LBoEmQ+ggCnAMbYltBlda6hzBw==}
+  '@nl-design-system-unstable/voorbeeld-design-tokens@15.0.0':
+    resolution: {integrity: sha512-ch2u509e4Sih88MM1PqWw0DZ/NYAjiCsIFE9OutBCOhZ1A12sHni9tdB7TGIiJujTUjJfjWwC++Ym8jhBcHQJQ==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -8476,9 +8473,7 @@ snapshots:
       clsx: 2.1.1
       react: 19.3.1
 
-  '@nl-design-system-unstable/voorbeeld-design-tokens@10.1.0': {}
-
-  '@nl-design-system-unstable/voorbeeld-design-tokens@11.2.0': {}
+  '@nl-design-system-unstable/voorbeeld-design-tokens@15.0.0': {}
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
