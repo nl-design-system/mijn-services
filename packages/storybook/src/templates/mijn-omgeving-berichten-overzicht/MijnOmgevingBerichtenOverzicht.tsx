@@ -11,7 +11,7 @@ import {
 import { Heading } from '@nl-design-system-candidate/heading-react/css';
 import { Link } from '@nl-design-system-candidate/link-react/css';
 import { NumberBadge } from '@nl-design-system-candidate/number-badge-react';
-import { DotBadge } from '@rijkshuisstijl-community/components-react';
+import { DotBadge } from '@rijkshuisstijl-community/dot-badge-react';
 import '@nl-design-system-unstable/voorbeeld-design-tokens/dist/theme.css';
 import '@gemeente-denhaag/design-tokens-components/dist/theme/index.css';
 import '../../themes/index.scss';
