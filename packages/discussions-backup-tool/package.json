@@ -21,7 +21,7 @@
   "devDependencies": {
     "@octokit/core": "7.0.8",
     "@octokit/graphql": "9.0.6",
-    "@octokit/graphql-schema": "15.26.1",
+    "@octokit/graphql-schema": "16.0.0",
     "@octokit/plugin-paginate-graphql": "6.0.0",
     "dotenv": "17.4.2",
     "typescript": "5.9.3"
