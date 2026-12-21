@@ -374,8 +374,8 @@ importers:
         specifier: 3.0.4
         version: 3.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/component-library-react':
-        specifier: 14.0.1
-        version: 14.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.4
+        version: 15.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/design-tokens':
         specifier: 6.2.1
         version: 6.2.1
@@ -467,8 +467,8 @@ importers:
         specifier: 3.54.0
         version: 3.54.0(react@19.3.1)
       '@utrecht/component-library-react':
-        specifier: 13.3.1
-        version: 13.3.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 15.0.4
+        version: 15.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/root-css':
         specifier: 4.1.2
         version: 4.1.2
@@ -3030,9 +3030,6 @@ packages:
   '@utrecht/accordion-css@4.0.0':
     resolution: {integrity: sha512-yhSykfRnQRX7E7DBpH4p2Av3cSNmuku4iCWHCl7fTSvWoD9hyGDopTcQxviekQxEk2OKs6EkOIAcb74Pon08Zw==}
 
-  '@utrecht/accordion-css@4.0.1':
-    resolution: {integrity: sha512-Sqyy/xT3mgutHVDolo1wa4dulq5puUOrOLAooVCVn7UtUFNLXG5OmjeYho4sPXIikF8vQU5XrOabrR8l0hFtnw==}
-
   '@utrecht/accordion-css@4.1.0':
     resolution: {integrity: sha512-ngAWb8DAj/gZFc+xVXZHCVv4kBr5110mF5DAjeGgKgcdHnrpiTguATwmbskLP1EiUKkSjIP3xflYCXLm1uB84A==}
 
@@ -3155,6 +3152,9 @@ packages:
   '@utrecht/button-link-css@3.0.1':
     resolution: {integrity: sha512-7MSPxIvaS0VTxIZAaTGcTmomdYE6v4ny5+5pDa1trhCMZIhxQyjWpdcXqX5ttsZi/4ageG/FxcojQvScn52B9g==}
 
+  '@utrecht/button-link-css@3.1.0':
+    resolution: {integrity: sha512-4Q0Id4xXUXdaClKBinmNuxD/WgL4R/6XfvhQ7p34ZiuuN1g4b+0oQ+eBjx5h/fDw3kfqAiItN3IREwfSJ0KMJg==}
+
   '@utrecht/button-react@3.0.2':
     resolution: {integrity: sha512-4DBIx72ILtkG15/sFpwqV42+78sJ3SKmQpZXM/7PYfTCo3Y2xYI0Lu1NGTJzN2xp/jlGYwLP//Yoz97msGUZFQ==}
     peerDependencies:
@@ -3189,15 +3189,15 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@utrecht/calendar-react@1.1.4':
-    resolution: {integrity: sha512-WjQ2ikehLt7AfXP7YOKGU1gl3TJ8Ii4luu48rOOyYM5JHNU9aY2m3wv/tio8bftOuxCIxeEuP/E4i9OWkH/zLQ==}
+  '@utrecht/calendar-react@1.1.5':
+    resolution: {integrity: sha512-jPJfW299WIzEka4fG/7YFftphGQ6AcBqEEJ9MKEiDirhgmJkfeHJkPJXqp+EQVGPFEzp8rb4Cf5WJcqRHEurDA==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@utrecht/calendar-react@1.1.5':
-    resolution: {integrity: sha512-jPJfW299WIzEka4fG/7YFftphGQ6AcBqEEJ9MKEiDirhgmJkfeHJkPJXqp+EQVGPFEzp8rb4Cf5WJcqRHEurDA==}
+  '@utrecht/calendar-react@1.1.6':
+    resolution: {integrity: sha512-CCdznfACqLWQR7CDUrBdBU6zLY+liN5H/tCG7JijGO3IYwazozYqLWCFGLMyEaGmgWyPg9qfshT4YJ/PnC/S7w==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -3223,24 +3223,21 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
+  '@utrecht/card-react@0.0.7':
+    resolution: {integrity: sha512-/ShO2kIykLkL8g2sdbhRQHbsHUuMarFy665Lte58tbsnWrD1G4UWaRhu8Mme9TExjL6emYIvyA5Sa0cJ1eaGCQ==}
+    peerDependencies:
+      '@babel/runtime': '*'
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
+
   '@utrecht/checkbox-css@3.0.0':
     resolution: {integrity: sha512-soXV+Ktoi3W31E6D0MRMv1kWhktKqmQtomwSWoTeBCxrrw5NoITc+AzKjhKnXTLCFR2VOpBa0JO0jrQC026GmQ==}
-
-  '@utrecht/checkbox-css@3.0.1':
-    resolution: {integrity: sha512-24pi60eyuTkZ3ofMcNFwH5f+ObCZKPb3oCJ63pxYKL05mEt1oeV8VA1+sPTvLS2k3IYwVdkWSpgyAw6/eBqx5w==}
 
   '@utrecht/checkbox-css@3.1.0':
     resolution: {integrity: sha512-w0eAFkXirilHOPtlziOrzht8ktLd+/EJVm+O3v19zIKLv3yrhD1Ht+U97YwyHkM7ymOLz48HDVR9cCQXo7m2Fw==}
 
   '@utrecht/checkbox-react@1.0.13':
     resolution: {integrity: sha512-W5DJHo4ZuzrQsRgSTMLI5KlwaKy4s0WGawcZag5WXt9KMNwEdIVWh3sjZP5iXiBEdc+ZBbi8dmDzdmPhBn0KvQ==}
-    peerDependencies:
-      '@babel/runtime': '*'
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-
-  '@utrecht/checkbox-react@1.0.14':
-    resolution: {integrity: sha512-b8D0pDUlCHEH/xKpuknNaYLCEJgBx+PRVK/0Y5d7XsVsGCnVEq+iwfr9uuepjZskact/8EVIW1qzZ2b3orzL4g==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -3311,15 +3308,15 @@ packages:
       vega:
         optional: true
 
-  '@utrecht/component-library-react@14.0.1':
-    resolution: {integrity: sha512-9uGuGEsBoQtIEzjTDszHvIFEgysQUveiQBNbh3GrrD62M+70CBhIcjFWIwDtursFjE4R1ShPRM2GZJSWGzAQUA==}
+  '@utrecht/component-library-react@15.0.0':
+    resolution: {integrity: sha512-lVG5pQ6CA61H/ylQnYOtar7zJfChDX/S/rY0JN8jPqM08rlvpWkFXDl31IQxjqxHu8eGZRAJXaku7xXsAlRFHQ==}
     peerDependencies:
       '@babel/runtime': ^7.23.6
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@utrecht/component-library-react@15.0.0':
-    resolution: {integrity: sha512-lVG5pQ6CA61H/ylQnYOtar7zJfChDX/S/rY0JN8jPqM08rlvpWkFXDl31IQxjqxHu8eGZRAJXaku7xXsAlRFHQ==}
+  '@utrecht/component-library-react@15.0.4':
+    resolution: {integrity: sha512-ngS6S9ZeqzM3r5eyzRkwCvytwvnSa44KS+u9NgPvTbgdg5QAiLN6JPJZdHtNM5maGYtF0nhHRCPY5O8dFL/9+w==}
     peerDependencies:
       '@babel/runtime': ^7.23.6
       react: ^18.0.0 || ^19.0.0
@@ -3333,9 +3330,6 @@ packages:
 
   '@utrecht/custom-checkbox-css@3.0.0':
     resolution: {integrity: sha512-jiMOiQKsxepEX8DYkGF5gBrFurH/MbZdPuuji/y6pJqUhrtf/meLeOUQ6/TmuXDTscCRsYFSTPI8htBQhDFXKA==}
-
-  '@utrecht/custom-checkbox-css@3.0.1':
-    resolution: {integrity: sha512-YPXQufeIbxutqjSq/OXpQfNw9w3mIKRFCr81gNlDbEdxNTYkSpZMfCbFEuhAd5tmYiATcp8UUQWOzS1P+bpgyg==}
 
   '@utrecht/custom-checkbox-css@3.1.0':
     resolution: {integrity: sha512-HluxAU1ZyU9MVlDUjFNt+6GaMsh+A7V9J0q4bprQ3mP13TkfqJ4PIWKCWb7tuXqPdZGxKk/RsKDqRwuZrcDGAQ==}
@@ -3390,9 +3384,6 @@ packages:
   '@utrecht/drawer-css@3.0.0':
     resolution: {integrity: sha512-29ot5ioWLq0/Se8fishj6b+PWQoiPXKHJ3xUJnVSHsj0cuGVA+tqt96ElOEloS39acuyvMt2SsqRtcR7yLmtXA==}
 
-  '@utrecht/drawer-css@3.0.1':
-    resolution: {integrity: sha512-u8x/Injky1MYAV/tR8Yc1jHl9saiPG7jm5mgN3L2agKkht+1NUUvi7+CB5O/q7OZOnXltnQySi2NGLzz3B326w==}
-
   '@utrecht/drawer-css@3.1.0':
     resolution: {integrity: sha512-hu+no4i2qw/UgWoc9Fp+YKMy3klPi9JFMqf5fulhXeqKbnMdPVSEMnzklz2B1I7tiGJEvOLa8z+VHGrSiqVbJQ==}
 
@@ -3430,13 +3421,6 @@ packages:
 
   '@utrecht/form-field-checkbox-react@1.1.5':
     resolution: {integrity: sha512-Lce0URWWiQlX40kVLo+AZ+kSCVqCEFNw+NgDVP47T1gYLXAlpNgSZaCIdahuTJ9hKRmZjMmIojVJalmCe55mcg==}
-    peerDependencies:
-      '@babel/runtime': '*'
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-
-  '@utrecht/form-field-checkbox-react@1.1.6':
-    resolution: {integrity: sha512-l9uGroJJ1a6bQmMFmZpbLtx/tttrXyeie477vQYPT28uRYKaHsDKpnjGNGTv9aaHkWQZJdwoA3YrYJ9hHaFdTg==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -3497,13 +3481,6 @@ packages:
 
   '@utrecht/form-field-react@1.0.12':
     resolution: {integrity: sha512-reUzvVKyWsEACl1snediMjwYNASmCezMg45Qpr9PgmCeJJo85aZkHOhvWwViThdLBY43UGBEivfPfIvZfFmjsQ==}
-    peerDependencies:
-      '@babel/runtime': '*'
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-
-  '@utrecht/form-field-react@1.0.13':
-    resolution: {integrity: sha512-jkb13mHVvnAAFQhde8mOyxgR548hK4Hpcwi/6nBL4hf+TP8ocGhJTC2mbUDs+L1sejpbbYIo+Jd0uX5fc2QMTg==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -3635,17 +3612,20 @@ packages:
   '@utrecht/link-button-css@3.0.0':
     resolution: {integrity: sha512-eFdofIw3yQnSlvfJVb7umYh8Ia45Lw51V9QP/eCfkliTWIN/G5iQM3T8gue8G2fCLUnIZw4xY7c3MgqRD6DhoA==}
 
-  '@utrecht/link-button-css@3.0.1':
-    resolution: {integrity: sha512-nwTadzdHiI7O6ca653afWlZXqKQOdR2nk96UnhMi2GWHd6W8x5aw+ORdX+INe8M56WHI3iO7jHAYyxsCMe1RpQ==}
-
   '@utrecht/link-button-css@3.1.0':
     resolution: {integrity: sha512-4r19yUViA8ual/AjVvYdGEToUspeUOYPkeSDHUL3inyH3jexD0f+ekp5deMdqyVHn6E8kaoEUkcBVeTGe7Weiw==}
+
+  '@utrecht/link-button-css@3.2.0':
+    resolution: {integrity: sha512-6qDImTV4aCbG9ua1gTxp8K6U6isfNLFq6l07Q/uZU9WGDa1YaVkidzXilFGGRJ03FBqU87CiYRYbwMN6xQ+/jw==}
 
   '@utrecht/link-css@3.0.0':
     resolution: {integrity: sha512-JlH8HIH2mgtuEDnNJemEfiHLUq04PvFryI8NDzz3edM2OQED8UPeRXn+CPkNsz9kjFN3ZdqlVw3N1O67GYIwNg==}
 
   '@utrecht/link-css@3.0.1':
     resolution: {integrity: sha512-Us/X9ziHRiqj2nsWLLedrOVT0K/BMVMV5ASYgg1yqexKqaQlKfizWzq9w1UP6MAqjVKAmX+gKsLLCV+CMllHAg==}
+
+  '@utrecht/link-css@3.1.0':
+    resolution: {integrity: sha512-qHtZfyG3SMON2YOuAOGNClDYGubd/iNSLXBcAZ+YWMWqAM7IgKJx8ZdtpVx4pDjyiKSx1hKb3Q12M+K2MEaAuQ==}
 
   '@utrecht/link-list-css@4.0.0':
     resolution: {integrity: sha512-s/ZT1bj/I2pkjvnLBNdLDqBgOnQQkI6CyfXOxnYXdCICKBoeK1z5XqrWrH1TmjapUo2ddchQUefRjBFq0uweJA==}
@@ -3662,6 +3642,13 @@ packages:
 
   '@utrecht/link-react@1.0.12':
     resolution: {integrity: sha512-Y4yhSguh2YOqhehDYD3JWsiCk5T5CL72dJK+1TI1V45oKJI/zeXH27fw7js5yrf7yXrCLVRuGLWisKK1BGdMCg==}
+    peerDependencies:
+      '@babel/runtime': '*'
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
+
+  '@utrecht/link-react@1.0.13':
+    resolution: {integrity: sha512-O15kdzBersXZR0r130A/8ZdAbx+MgBFCatnPHYWzCPFMlwtpQYYOHESw+HOtRKSvGh3IQtU8B4hxza5jj20vhA==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -3768,21 +3755,21 @@ packages:
   '@utrecht/open-forms-container-css@3.0.0':
     resolution: {integrity: sha512-e7jFPVhyBOJqIOq6KZDyxX26Uc0iZDGmNIaVCQby8OGImGnFLR4AFOzFjvFTCzp7yfsk3l+rtgNHc8OWn/9Q6Q==}
 
-  '@utrecht/open-forms-container-css@3.0.1':
-    resolution: {integrity: sha512-3DirKCuZkdgKno01ZdIsMbSVaoI5rMbK9MMw+vwHDgwunueE0Lfm0dTADQhmOiy2rSzjKzCqf8QzEZF/lLl/9A==}
-
   '@utrecht/open-forms-container-css@3.0.2':
     resolution: {integrity: sha512-3ZJMay6FEotkqwNYwfo7RUBGMprRmlRK+Qmsu56dHwP2AF3UgYjxRVkAlEiTZGLttO8E/THqx+dZ8pNv8h93Sg==}
 
-  '@utrecht/open-forms-container-react@1.0.10':
-    resolution: {integrity: sha512-SnNTGgjj18xXFn7fNMX8JUdqLLoFNUnsgwTp1v3C/sX2mykdbl8YddzGMHB3kT/koG/mmXLo7S+XmAT4gyp2KA==}
+  '@utrecht/open-forms-container-css@3.2.0':
+    resolution: {integrity: sha512-BCgGLx63lJIFGXs98oYIDawwqI1JHcfNDUIn/BS7UeJVvcatl9fgQkjMpNXRoXEpIDW/gARVEE9LYTPJvFbSbA==}
+
+  '@utrecht/open-forms-container-react@1.0.11':
+    resolution: {integrity: sha512-RclhVzyq4HB2HuyVjT3gL/2t84LKV+Ly/DnEBrZPebC8PIuMGpq35j3lE+oCiekOGDzLHrTors1oBIRRLSUZSg==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@utrecht/open-forms-container-react@1.0.11':
-    resolution: {integrity: sha512-RclhVzyq4HB2HuyVjT3gL/2t84LKV+Ly/DnEBrZPebC8PIuMGpq35j3lE+oCiekOGDzLHrTors1oBIRRLSUZSg==}
+  '@utrecht/open-forms-container-react@1.0.13':
+    resolution: {integrity: sha512-Rj+pYHT4HIxVdWw8LJt18kzopYSdCZHnZx/0DZQIjecbWygMWXsIjrH0h38my/UqXRaKxCi4bViGkU/qISXrQg==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -3946,9 +3933,6 @@ packages:
   '@utrecht/spotlight-section-css@3.0.1':
     resolution: {integrity: sha512-BjfbtEwaAfILQSdabm+pMG00WdAm17pz3cuvcDBt4U9R/ZZSEB2LXGeWfW7yXmD6NmpGn/+UFuTE7a2RRJ4iEw==}
 
-  '@utrecht/spotlight-section-css@3.0.2':
-    resolution: {integrity: sha512-OLMz4DKIUqG0pYoQqqMVfslaFkF2ncTec8IbNB+4Qn0gBYusA6d+Sklg59c1P/4cJmsvrL/izdOAt35ETw4Cxw==}
-
   '@utrecht/spotlight-section-css@3.0.3':
     resolution: {integrity: sha512-xg3nJ8y4qem30EyHhuuiigSjoAQp6mjSGTEVN39Xm4Y65KdxnxU97k+h429ZmOigqKPIfJ+OghXzY7XjudFYfg==}
 
@@ -3991,30 +3975,17 @@ packages:
   '@utrecht/textarea-css@4.0.0':
     resolution: {integrity: sha512-f4uSv+jjSpjgIiRxAFtKL4CJBHJQo1V6lBsAt8M+LGtIjKHJrIGaBUoO5ppsQFlzKQxKB5NNm0fYfCMEkQqlIA==}
 
-  '@utrecht/textarea-css@4.0.1':
-    resolution: {integrity: sha512-zBplMHqKnZ4QVq7yYv9LXr+mRik6WHlde6/QLQgoJOxiEzW008pAKapHPf3FK/rS/WquSf74nuEvXFbTmqj+xw==}
-
   '@utrecht/textarea-css@4.1.0':
     resolution: {integrity: sha512-rOvOU7LQboFvEx4wLzT4+cFN7Zc9q+vtBDKX3tNxyIrIH3SFnroiL4gQmNUp5tp3RIAXiJr0VWJx8kcCfPApSw==}
 
   '@utrecht/textbox-css@4.0.0':
     resolution: {integrity: sha512-Y+Z3uDbIxRvnnTgB4pprGsJmDviqqIOErcsg8+ocSGO4utPDYYLe8TDceikTqKeVMkirEQEVgeAoSON679VZrQ==}
 
-  '@utrecht/textbox-css@4.0.1':
-    resolution: {integrity: sha512-lmZyMV2RW/b3nOt1UO9lsF68AKVYG9YFwOxIrkZcMAHfpL/IyOxQkhhJmzrp9uGV4KVdW0AGN/ldAjtBYFfD0A==}
-
   '@utrecht/textbox-css@4.1.0':
     resolution: {integrity: sha512-HCudOMXw+qhmB+Qw8bXeHeSBeuUL9oI1cVOJwhGU4FxPi83ZXIqLnEADdMb8dFUeVg1dOrLCy+z8qfPjfhMRMg==}
 
   '@utrecht/textbox-react@1.0.15':
     resolution: {integrity: sha512-uuCIvsHLJP6zxyY7s207M1j2RvYNwQwCxZT3JB+6f/dWvxLx+5xo0Z0Lk4lUw7agy5Mo41pAQZYFeBkEBvXx1g==}
-    peerDependencies:
-      '@babel/runtime': ^7.23.6
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-
-  '@utrecht/textbox-react@1.0.16':
-    resolution: {integrity: sha512-UBfQt9Z0MshnIjZkooTlitYiB4wnLRWOxp17ebcpiyGxR30QlD6fin9ZAc/1R8SzMliPf3LlZblbHl6Pb3iO/g==}
     peerDependencies:
       '@babel/runtime': ^7.23.6
       react: ^18.0.0 || ^19.0.0
@@ -4044,6 +4015,9 @@ packages:
 
   '@utrecht/unordered-list-css@3.1.1':
     resolution: {integrity: sha512-cWhDU02Hg5BnfpRebjYkuj3I18todui/bXk0LfA5OrovfOQRxCdQZK/hmTD/M+uCZRKUrnLO/jDI+VYoXFpdYA==}
+
+  '@utrecht/unordered-list-css@4.0.0':
+    resolution: {integrity: sha512-oYfR0QaE2gsOmELndXDZeeEzcR0QgqYoFHd4h0QC/AIrDta1MLa5AB4MrIG4HjQBBADp47lVHE7f7n+xBwUVdA==}
 
   '@utrecht/url-data-css@3.0.0':
     resolution: {integrity: sha512-0sx9tvBirf8T2XSUxmRM8MN1BoZa4FtTkdraEMVgmdRI72SN45ekgcWKYF9ZKiDNAniyOFw6NTmWgqc1k+LPcw==}
@@ -10174,8 +10148,6 @@ snapshots:
 
   '@utrecht/accordion-css@4.0.0': {}
 
-  '@utrecht/accordion-css@4.0.1': {}
-
   '@utrecht/accordion-css@4.1.0': {}
 
   '@utrecht/action-group-css@4.0.0': {}
@@ -10274,6 +10246,8 @@ snapshots:
 
   '@utrecht/button-link-css@3.0.1': {}
 
+  '@utrecht/button-link-css@3.1.0': {}
+
   '@utrecht/button-react@3.0.2(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
@@ -10313,7 +10287,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@utrecht/calendar-react@1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@utrecht/calendar-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -10324,10 +10298,10 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@utrecht/calendar-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@utrecht/calendar-react@1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/button-react': 3.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/calendar-css': 3.0.1
       clsx: 2.1.1
       date-fns: 4.1.0
@@ -10361,9 +10335,16 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@utrecht/checkbox-css@3.0.0': {}
+  '@utrecht/card-react@0.0.7(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@babel/runtime': 7.29.7
+      '@utrecht/card-css': 2.0.1
+      '@utrecht/link-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      clsx: 2.1.1
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
 
-  '@utrecht/checkbox-css@3.0.1': {}
+  '@utrecht/checkbox-css@3.0.0': {}
 
   '@utrecht/checkbox-css@3.1.0': {}
 
@@ -10372,15 +10353,6 @@ snapshots:
       '@babel/runtime': 7.29.7
       '@utrecht/checkbox-css': 3.0.0
       '@utrecht/custom-checkbox-css': 3.0.0
-      clsx: 2.1.1
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
-  '@utrecht/checkbox-react@1.0.14(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.29.7
-      '@utrecht/checkbox-css': 3.0.1
-      '@utrecht/custom-checkbox-css': 3.0.1
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -10540,115 +10512,6 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@utrecht/component-library-react@14.0.1(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.29.7
-      '@utrecht/accordion-css': 4.0.1
-      '@utrecht/action-group-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/alert-css': 4.0.2
-      '@utrecht/alert-dialog-css': 3.0.1
-      '@utrecht/alternate-lang-nav-css': 3.0.1
-      '@utrecht/article-css': 3.0.1
-      '@utrecht/backdrop-css': 3.0.1
-      '@utrecht/badge-counter-css': 3.0.1
-      '@utrecht/badge-list-css': 4.0.1
-      '@utrecht/blockquote-css': 3.0.1
-      '@utrecht/breadcrumb-nav-css': 3.0.1
-      '@utrecht/button-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/button-link-css': 3.0.1
-      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/calendar-react': 1.1.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/card-css': 2.0.1
-      '@utrecht/card-react': 0.0.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/checkbox-react': 1.0.14(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/code-block-css': 3.0.1
-      '@utrecht/code-css': 3.0.1
-      '@utrecht/color-sample-css': 3.0.1
-      '@utrecht/column-layout-css': 3.0.1
-      '@utrecht/combobox-react': 0.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/currency-data-css': 3.0.1
-      '@utrecht/custom-checkbox-css': 3.0.1
-      '@utrecht/data-badge-css': 3.0.1
-      '@utrecht/data-badge-react': 1.0.9(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/data-list-css': 3.0.1
-      '@utrecht/data-placeholder-css': 3.0.1
-      '@utrecht/digid-button-css': 2.0.1
-      '@utrecht/document-css': 3.0.1
-      '@utrecht/drawer-css': 3.0.1
-      '@utrecht/emphasis-css': 3.0.1
-      '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/figure-css': 3.0.1
-      '@utrecht/focus-ring-css': 4.0.1
-      '@utrecht/form-field-checkbox-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-field-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-toggle-css': 3.0.1
-      '@utrecht/heading-1-css': 3.0.1
-      '@utrecht/heading-2-css': 3.0.1
-      '@utrecht/heading-3-css': 3.0.1
-      '@utrecht/heading-4-css': 3.0.1
-      '@utrecht/heading-5-css': 3.0.1
-      '@utrecht/heading-6-css': 3.0.1
-      '@utrecht/heading-group-css': 3.0.1
-      '@utrecht/html-content-css': 3.0.1
-      '@utrecht/iban-data-css': 3.0.1
-      '@utrecht/icon-css': 4.0.1
-      '@utrecht/img-css': 3.0.1
-      '@utrecht/index-char-nav-css': 3.0.1
-      '@utrecht/link-button-css': 3.0.1
-      '@utrecht/link-list-css': 4.0.1
-      '@utrecht/link-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/link-social-css': 3.0.1
-      '@utrecht/list-social-css': 3.0.1
-      '@utrecht/listbox-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/logo-button-css': 2.0.1
-      '@utrecht/logo-css': 3.0.1
-      '@utrecht/logo-image-css': 2.0.1
-      '@utrecht/map-control-button-css': 4.0.1
-      '@utrecht/map-marker-css': 3.0.1
-      '@utrecht/mark-css': 3.0.1
-      '@utrecht/multiline-data-css': 3.0.1
-      '@utrecht/nav-bar-css': 3.2.1
-      '@utrecht/nav-list-css': 2.0.1
-      '@utrecht/number-badge-css': 4.0.1
-      '@utrecht/number-data-css': 3.0.1
-      '@utrecht/open-forms-container-css': 3.0.1
-      '@utrecht/open-forms-container-react': 1.0.10(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/ordered-list-css': 4.0.1
-      '@utrecht/page-content-css': 3.0.1
-      '@utrecht/page-css': 3.0.1
-      '@utrecht/page-footer-css': 4.0.2
-      '@utrecht/page-header-css': 3.0.2
-      '@utrecht/pagination-css': 3.0.1
-      '@utrecht/paragraph-css': 4.0.1
-      '@utrecht/pre-heading-css': 3.0.1
-      '@utrecht/preserve-data-css': 3.0.1
-      '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/rich-text-css': 3.0.1
-      '@utrecht/search-bar-css': 4.0.1
-      '@utrecht/select-css': 3.0.1
-      '@utrecht/separator-css': 3.0.1
-      '@utrecht/skip-link-css': 3.0.1
-      '@utrecht/spotlight-section-css': 3.0.2
-      '@utrecht/status-badge-css': 2.0.1
-      '@utrecht/subscript-css': 3.0.1
-      '@utrecht/superscript-css': 3.0.1
-      '@utrecht/surface-css': 3.0.1
-      '@utrecht/table-css': 3.0.1
-      '@utrecht/table-of-contents-css': 2.0.1
-      '@utrecht/textarea-css': 4.0.1
-      '@utrecht/textbox-react': 1.0.16(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/top-task-link-css': 3.1.0
-      '@utrecht/top-task-nav-css': 2.0.1
-      '@utrecht/unordered-list-css': 3.1.1
-      '@utrecht/url-data-css': 3.0.1
-      clsx: 2.1.1
-      lodash.chunk: 4.2.0
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
   '@utrecht/component-library-react@15.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
@@ -10758,13 +10621,120 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+  '@utrecht/component-library-react@15.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@babel/runtime': 7.29.7
+      '@utrecht/accordion-css': 4.1.0
+      '@utrecht/action-group-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/alert-css': 4.0.2
+      '@utrecht/alert-dialog-css': 3.0.1
+      '@utrecht/alternate-lang-nav-css': 3.0.1
+      '@utrecht/article-css': 3.0.1
+      '@utrecht/backdrop-css': 3.0.1
+      '@utrecht/badge-counter-css': 3.0.1
+      '@utrecht/badge-list-css': 4.0.1
+      '@utrecht/blockquote-css': 3.0.1
+      '@utrecht/breadcrumb-nav-css': 3.0.1
+      '@utrecht/button-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/button-link-css': 3.1.0
+      '@utrecht/button-react': 3.0.4(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/calendar-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/card-css': 2.0.1
+      '@utrecht/card-react': 0.0.7(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/code-block-css': 3.0.1
+      '@utrecht/code-css': 3.0.1
+      '@utrecht/color-sample-css': 3.0.1
+      '@utrecht/column-layout-css': 3.0.1
+      '@utrecht/combobox-react': 0.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/currency-data-css': 3.0.1
+      '@utrecht/custom-checkbox-css': 3.1.0
+      '@utrecht/data-badge-css': 3.0.1
+      '@utrecht/data-badge-react': 1.0.9(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/data-list-css': 3.0.1
+      '@utrecht/data-placeholder-css': 3.0.1
+      '@utrecht/digid-button-css': 2.0.1
+      '@utrecht/document-css': 3.0.1
+      '@utrecht/drawer-css': 3.1.0
+      '@utrecht/emphasis-css': 3.0.1
+      '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/figure-css': 3.0.1
+      '@utrecht/focus-ring-css': 4.0.1
+      '@utrecht/form-field-checkbox-react': 1.1.7(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/form-field-react': 2.0.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/form-toggle-css': 3.0.1
+      '@utrecht/heading-1-css': 3.0.1
+      '@utrecht/heading-2-css': 3.0.1
+      '@utrecht/heading-3-css': 3.0.1
+      '@utrecht/heading-4-css': 3.0.1
+      '@utrecht/heading-5-css': 3.0.1
+      '@utrecht/heading-6-css': 3.0.1
+      '@utrecht/heading-group-css': 3.0.1
+      '@utrecht/html-content-css': 3.0.1
+      '@utrecht/iban-data-css': 3.0.1
+      '@utrecht/icon-css': 4.0.1
+      '@utrecht/img-css': 3.0.1
+      '@utrecht/index-char-nav-css': 3.0.1
+      '@utrecht/link-button-css': 3.2.0
+      '@utrecht/link-list-css': 4.0.1
+      '@utrecht/link-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/link-social-css': 3.0.1
+      '@utrecht/list-social-css': 3.0.1
+      '@utrecht/listbox-react': 1.0.17(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/logo-button-css': 2.0.1
+      '@utrecht/logo-css': 3.0.1
+      '@utrecht/logo-image-css': 2.0.1
+      '@utrecht/map-control-button-css': 4.0.1
+      '@utrecht/map-marker-css': 3.0.1
+      '@utrecht/mark-css': 3.0.1
+      '@utrecht/multiline-data-css': 3.0.1
+      '@utrecht/nav-bar-css': 3.2.1
+      '@utrecht/nav-list-css': 2.0.1
+      '@utrecht/number-badge-css': 4.0.1
+      '@utrecht/number-data-css': 3.0.1
+      '@utrecht/open-forms-container-css': 3.2.0
+      '@utrecht/open-forms-container-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/ordered-list-css': 4.0.1
+      '@utrecht/page-content-css': 3.0.1
+      '@utrecht/page-css': 3.0.1
+      '@utrecht/page-footer-css': 4.0.2
+      '@utrecht/page-header-css': 3.0.2
+      '@utrecht/pagination-css': 3.0.1
+      '@utrecht/paragraph-css': 4.0.1
+      '@utrecht/pre-heading-css': 3.0.1
+      '@utrecht/preserve-data-css': 3.0.1
+      '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/rich-text-css': 3.0.1
+      '@utrecht/search-bar-css': 4.0.1
+      '@utrecht/select-css': 3.0.1
+      '@utrecht/separator-css': 3.0.1
+      '@utrecht/skip-link-css': 3.0.1
+      '@utrecht/spotlight-section-css': 3.0.3
+      '@utrecht/status-badge-css': 2.0.1
+      '@utrecht/subscript-css': 3.0.1
+      '@utrecht/superscript-css': 3.0.1
+      '@utrecht/surface-css': 3.0.1
+      '@utrecht/table-css': 3.0.1
+      '@utrecht/table-of-contents-css': 2.0.1
+      '@utrecht/textarea-css': 4.1.0
+      '@utrecht/textbox-react': 1.1.0(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@utrecht/top-task-link-css': 3.1.0
+      '@utrecht/top-task-nav-css': 2.0.1
+      '@utrecht/unordered-list-css': 4.0.0
+      '@utrecht/url-data-css': 3.0.1
+      clsx: 2.1.1
+      lodash.chunk: 4.2.0
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
   '@utrecht/currency-data-css@3.0.0': {}
 
   '@utrecht/currency-data-css@3.0.1': {}
 
   '@utrecht/custom-checkbox-css@3.0.0': {}
-
-  '@utrecht/custom-checkbox-css@3.0.1': {}
 
   '@utrecht/custom-checkbox-css@3.1.0': {}
 
@@ -10810,8 +10780,6 @@ snapshots:
 
   '@utrecht/drawer-css@3.0.0': {}
 
-  '@utrecht/drawer-css@3.0.1': {}
-
   '@utrecht/drawer-css@3.1.0': {}
 
   '@utrecht/emphasis-css@3.0.0': {}
@@ -10850,18 +10818,6 @@ snapshots:
       '@utrecht/form-field-error-message-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/form-field-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@utrecht/form-label-react': 1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      clsx: 2.1.1
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
-  '@utrecht/form-field-checkbox-react@1.1.6(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.29.7
-      '@utrecht/checkbox-react': 1.0.14(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-field-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -10926,14 +10882,6 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/form-field-css': 3.0.0
-      clsx: 2.1.1
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
-  '@utrecht/form-field-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.29.7
-      '@utrecht/form-field-css': 3.0.1
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -11032,13 +10980,15 @@ snapshots:
 
   '@utrecht/link-button-css@3.0.0': {}
 
-  '@utrecht/link-button-css@3.0.1': {}
-
   '@utrecht/link-button-css@3.1.0': {}
+
+  '@utrecht/link-button-css@3.2.0': {}
 
   '@utrecht/link-css@3.0.0': {}
 
   '@utrecht/link-css@3.0.1': {}
+
+  '@utrecht/link-css@3.1.0': {}
 
   '@utrecht/link-list-css@4.0.0': {}
 
@@ -11056,6 +11006,14 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/link-css': 3.0.1
+      clsx: 2.1.1
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@utrecht/link-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@babel/runtime': 7.29.7
+      '@utrecht/link-css': 3.1.0
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -11137,28 +11095,32 @@ snapshots:
       '@utrecht/focus-ring-css': 4.0.0
       '@utrecht/textbox-css': 4.0.0
 
-  '@utrecht/open-forms-container-css@3.0.1':
-    dependencies:
-      '@utrecht/focus-ring-css': 4.0.1
-      '@utrecht/textbox-css': 4.0.1
-
   '@utrecht/open-forms-container-css@3.0.2':
     dependencies:
       '@utrecht/focus-ring-css': 4.0.1
       '@utrecht/textbox-css': 4.1.0
 
-  '@utrecht/open-forms-container-react@1.0.10(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@utrecht/open-forms-container-css@3.2.0':
     dependencies:
-      '@babel/runtime': 7.29.7
-      '@utrecht/open-forms-container-css': 3.0.1
-      clsx: 2.1.1
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
+      '@utrecht/focus-ring-css': 4.0.1
+      '@utrecht/form-label-css': 3.0.1
+      '@utrecht/heading-2-css': 3.0.1
+      '@utrecht/multiline-data-css': 3.0.1
+      '@utrecht/spotlight-section-css': 3.0.3
+      '@utrecht/textbox-css': 4.1.0
 
   '@utrecht/open-forms-container-react@1.0.11(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/open-forms-container-css': 3.0.2
+      clsx: 2.1.1
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@utrecht/open-forms-container-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@babel/runtime': 7.29.7
+      '@utrecht/open-forms-container-css': 3.2.0
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -11295,8 +11257,6 @@ snapshots:
 
   '@utrecht/spotlight-section-css@3.0.1': {}
 
-  '@utrecht/spotlight-section-css@3.0.2': {}
-
   '@utrecht/spotlight-section-css@3.0.3': {}
 
   '@utrecht/status-badge-css@2.0.0': {}
@@ -11325,13 +11285,9 @@ snapshots:
 
   '@utrecht/textarea-css@4.0.0': {}
 
-  '@utrecht/textarea-css@4.0.1': {}
-
   '@utrecht/textarea-css@4.1.0': {}
 
   '@utrecht/textbox-css@4.0.0': {}
-
-  '@utrecht/textbox-css@4.0.1': {}
 
   '@utrecht/textbox-css@4.1.0': {}
 
@@ -11339,14 +11295,6 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.29.7
       '@utrecht/textbox-css': 4.0.0
-      clsx: 2.1.1
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
-  '@utrecht/textbox-react@1.0.16(@babel/runtime@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.29.7
-      '@utrecht/textbox-css': 4.0.1
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -11370,6 +11318,8 @@ snapshots:
   '@utrecht/unordered-list-css@3.1.0': {}
 
   '@utrecht/unordered-list-css@3.1.1': {}
+
+  '@utrecht/unordered-list-css@4.0.0': {}
 
   '@utrecht/url-data-css@3.0.0': {}
 
