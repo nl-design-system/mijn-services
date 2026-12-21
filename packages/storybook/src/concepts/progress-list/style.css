@@ -1,11 +1,9 @@
-/*   Basis token fallback test? Moet een DH layer tussenkomen.
-     Die DH tokens bestaan mogelijk niet, not sure.
-     Zijn nu based op Figma token opzetje van Thijs en Jeffreys marker tokens.
-     Nu voor codepen hardcoded waardes gegeven. 
-     TODO: in VSC thema binnenhalen?
-*/
+/* BASISTOKENS */
 
-:root {
+/* --basis-color-negative-border-default: #f14848;
+  --basis-color-default-color-default: #595959; 
+  --basis-color-default-bg-default: #f1f1f1;
+  --basis-color-default-color-document: #1b1b1b;
   --basis-space-block-sm: 0.25rem;
   --basis-space-block-md: 0.5rem;
   --basis-space-block-lg: 1.5rem;
@@ -31,17 +29,72 @@
   --basis-color-warning-bg-default: #fdf1e0;
   --basis-color-warning-inverse-bg-default: #e15601;
   --basis-color-warning-inverse-color-default: #fff;
-  --basis-color-danger-color-default: #cf1c08;
+  --basis-color-negative-color-default: #cf1c08;
   --basis-color-danger-border-default: transparent;
-  --basis-color-danger-bg-default: #fbeae8;
+  --basis-color-negative-bg-default: #fbeae8;
   --basis-color-negative-inverse-bg-default: #cf1c08;
   --basis-color-negative-inverse-color-default: #fff;
   --basis-color-default-bg-document: #fff;
   --basis-color-default-border-subtle: #d2d2d2;
   --basis-color-default-color-subtle: #4b4b4b;
   --basis-color-neutral-color-default: #6b6b6b;
-  --basis-color-neutral-border-default: #b5b5b5;
+  --basis-color-default-border-subtle: #b5b5b5;
   --basis-color-neutral-bg-default: #f2f2f2;
   --basis-color-text-default: #1a1a1a;
-  --basis-color-text-muted: #5c5c5c;
+  --basis-color-default-color-subtle: #5c5c5c; */
+
+/* COMPONENT TOKENS PROGRESS LIST  */
+.denhaag-theme {
+  --denhaag-progress-list-body-border-radius: 0.25rem;
+  --denhaag-progress-list-body-error-background-color: #fbeae8;
+  --denhaag-progress-list-body-gap: 0.5rem;
+  --denhaag-progress-list-body-padding-block: 0.5rem;
+  --denhaag-progress-list-body-padding-inline: 0.5rem;
+  --denhaag-progress-list-body-warning-background-color: #ffdbad;
+  --denhaag-progress-list-chevron-color: #5c5c5c;
+  --denhaag-progress-list-chevron-expanded-transform: rotate(180deg);
+  --denhaag-progress-list-chevron-size: 1.25rem;
+  --denhaag-progress-list-chevron-transform: rotate(0deg);
+  --denhaag-progress-list-connector-color: #d2d2d2;
+  --denhaag-progress-list-connector-positive-color: #248641;
+  --denhaag-progress-list-content-gap: 0.25rem;
+  --denhaag-progress-list-date-color: #5c5c5c;
+  --denhaag-progress-list-date-font-size: 0.875rem;
+  --denhaag-progress-list-date-gap: 0.25rem;
+  --denhaag-progress-list-dot-border-radius: 999px;
+  --denhaag-progress-list-dot-border-width: 2px;
+  --denhaag-progress-list-dot-checked-background-color: #fff;
+  --denhaag-progress-list-dot-checked-border-color: #248641;
+  --denhaag-progress-list-dot-checked-icon-color: #248641;
+  --denhaag-progress-list-dot-current-background-color: #248641; /* klopt current wel? waarom groen, current kan ook warning zijn right? - uitzoeken */
+  --denhaag-progress-list-dot-current-border-color: transparent;
+  --denhaag-progress-list-dot-current-icon-color: #fff;
+  --denhaag-progress-list-dot-error-background-color: #cf1c08;
+  --denhaag-progress-list-dot-error-border-color: transparent;
+  --denhaag-progress-list-dot-error-icon-color: #fff;
+  --denhaag-progress-list-dot-font-weight: 700;
+  --denhaag-progress-list-dot-icon-size: 1.125rem;
+  --denhaag-progress-list-dot-padding-block-end: 0.25rem;
+  --denhaag-progress-list-dot-padding-block-start: 0.25rem;
+  --denhaag-progress-list-dot-padding-inline-end: 0.25rem;
+  --denhaag-progress-list-dot-padding-inline-start: 0.25rem;
+  --denhaag-progress-list-dot-pending-background-color: #fff;
+  --denhaag-progress-list-dot-pending-border-color: #d2d2d2;
+  --denhaag-progress-list-dot-pending-color: #4b4b4b;
+  --denhaag-progress-list-dot-sub-danger-color: #cf1c08;
+  --denhaag-progress-list-dot-sub-neutral-color: #d2d2d2;
+  --denhaag-progress-list-dot-sub-positive-color: #248641;
+  --denhaag-progress-list-dot-sub-size: 0.75rem;
+  --denhaag-progress-list-dot-sub-warning-color: #e15601;
+  --denhaag-progress-list-dot-warning-background-color: #e15601;
+  --denhaag-progress-list-dot-warning-border-color: transparent;
+  --denhaag-progress-list-dot-warning-icon-color: #fff;
+  --denhaag-progress-list-icon-size: 1.25rem;
+  --denhaag-progress-list-label-font-weight: 700;
+  --denhaag-progress-list-marker-background-color: Canvas;
+  --denhaag-progress-list-marker-gap: 0.5rem;
+  --denhaag-progress-list-max-inline-size: 32rem;
+  --denhaag-progress-list-step-gap: 1.5rem;
+  --denhaag-progress-list-substep-gap: 1.5rem;
+  --denhaag-progress-list-substeps-gap: 0.5rem;
 }

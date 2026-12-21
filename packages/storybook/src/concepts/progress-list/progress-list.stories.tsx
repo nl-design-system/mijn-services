@@ -7,10 +7,14 @@ import './style.css';
 import './index.scss';
 import { ProgressList, Step, SubStep } from '.';
 import { FullExample } from './tsx-fragments/FullExample';
+import '@nl-design-system-unstable/voorbeeld-design-tokens/dist/theme.css';
+import '@gemeente-denhaag/design-tokens-components/dist/theme/index.css';
+import '../../themes/index.scss';
 
 const meta: Meta = {
   title: 'Concepts/Progress List',
   parameters: {
+    theme: 'denhaag-theme',
     docs: {
       description: {
         component: 'Concept-opzet voor het Progress List-component.',
@@ -59,4 +63,16 @@ export const Scenario1: Story = {
       <Step status="pending" label="Resultaat" number={3} static />
     </ProgressList>
   ),
+};
+
+export const DenHaagThema: Story = {
+  name: 'Thema: Den Haag',
+  parameters: { theme: 'denhaag-theme' },
+  render: () => <FullExample />,
+};
+
+export const VoorbeeldThema: Story = {
+  name: 'Thema: Voorbeeld',
+  parameters: { theme: 'voorbeeld-theme' },
+  render: () => <FullExample />,
 };
