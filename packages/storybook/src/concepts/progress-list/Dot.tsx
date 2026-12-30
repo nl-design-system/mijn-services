@@ -45,15 +45,12 @@ export function Dot({ current, status, symbol, subStep = false }: DotProps) {
         `denhaag-progress-list__dot--${status}`,
       )}
     >
-      {symbol !== undefined ? (
-        <span aria-hidden="true">{symbol}</span>
+      {StatusIcon && !subStep ? (
+        <Icon>
+          <StatusIcon />
+        </Icon>
       ) : (
-        StatusIcon &&
-        !subStep && (
-          <Icon>
-            <StatusIcon />
-          </Icon>
-        )
+        symbol !== undefined && <span aria-hidden="true">{symbol}</span>
       )}
       <span className="denhaag-progress-list__sr-only denhaag-progress-list__sr-pause">{statusText}:</span>
       <span className="denhaag-progress-list__sr-only"> </span>
