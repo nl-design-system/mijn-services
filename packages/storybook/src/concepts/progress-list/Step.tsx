@@ -46,8 +46,7 @@ export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
       {renderStatic ? (
         <div className="denhaag-progress-list__step-row denhaag-progress-list__step-row--static">
           <span className="denhaag-progress-list__marker">
-            <Dot status={status} current={current} accessibleText="TODO" symbol={number} />{' '}
-            {/* TODO: icon ipv symbol */}
+            <Dot status={status} current={current} symbol={number} /> {/* TODO: icon ipv symbol */}
           </span>
           <span className="denhaag-progress-list__content">
             <span className="denhaag-progress-list__label">{label}</span>
@@ -57,7 +56,7 @@ export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
         <details className="denhaag-progress-list__step-row" open={open}>
           <summary className="denhaag-progress-list__step-row-button">
             <span className="denhaag-progress-list__marker">
-              <Dot status={status} current={current} accessibleText="TODO" symbol={number} />
+              <Dot status={status} current={current} symbol={number} />
             </span>
             <span className="denhaag-progress-list__content">
               <span className="denhaag-progress-list__label">{label}</span>

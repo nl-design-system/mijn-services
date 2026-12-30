@@ -15,7 +15,6 @@ import type { ProgressListStatus } from './ProgressListStepData';
 export interface DotProps {
   status: ProgressListStatus;
   current?: boolean;
-  accessibleText: string;
   symbol?: ReactNode;
   subStep?: boolean;
 }
@@ -26,8 +25,16 @@ const statusIcons: Partial<Record<ProgressListStatus, TablerIcon>> = {
   warning: IconExclamationMark,
 };
 
-export function Dot({ current, status, accessibleText, symbol, subStep = false }: DotProps) {
+const statusTexts: Record<ProgressListStatus, string> = {
+  checked: 'Voltooid',
+  warning: 'Let op',
+  error: 'Fout',
+  pending: 'Nog niet gestart',
+};
+
+export function Dot({ current, status, symbol, subStep = false }: DotProps) {
   const StatusIcon = statusIcons[status];
+  const statusText = statusTexts[status];
 
   return (
     <span
@@ -48,7 +55,7 @@ export function Dot({ current, status, accessibleText, symbol, subStep = false }
           </Icon>
         )
       )}
-      <span className="denhaag-progress-list__sr-only denhaag-progress-list__sr-pause">{accessibleText}:</span>
+      <span className="denhaag-progress-list__sr-only denhaag-progress-list__sr-pause">{statusText}:</span>
       <span className="denhaag-progress-list__sr-only"> </span>
     </span>
   );

@@ -16,7 +16,7 @@ export const SubStep = forwardRef<HTMLLIElement, SubStepProps>(function SubStep(
       {...restProps}
     >
       <span className="denhaag-progress-list__marker">
-        <Dot status={status} accessibleText="TODO" subStep />
+        <Dot status={status} subStep />
       </span>
       <div className="denhaag-progress-list__content">
         <p className="denhaag-progress-list__label">{label}</p>
