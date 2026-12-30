@@ -1,0 +1,96 @@
+import { IconChevronDown } from '@tabler/icons-react';
+import { Icon } from '@utrecht/component-library-react';
+import clsx from 'clsx';
+import { type ComponentPropsWithoutRef, forwardRef } from 'react';
+import { Dot } from './Dot';
+import type { ProgressListStepBase } from './ProgressListStepData';
+import '@utrecht/icon-css/dist/index.css';
+export interface StepProps extends ComponentPropsWithoutRef<'li'>, ProgressListStepBase {
+  className?: string;
+  static?: boolean;
+  open?: boolean;
+  number?: number;
+}
+
+export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
+  {
+    className,
+    current,
+    label,
+    status,
+    dateTime,
+    dateLabel,
+    body,
+    bodyVariant,
+    static: isStatic,
+    open,
+    number,
+    children,
+    ...restProps
+  },
+  forwardedRef,
+) {
+  const isExpandable = Boolean(dateTime || body || children);
+  const renderStatic = isStatic || !isExpandable;
+
+  return (
+    <li
+      ref={forwardedRef}
+      aria-current={current ? 'step' : undefined}
+      className={clsx('denhaag-progress-list__step', `denhaag-progress-list__step--${status}`, className)}
+      {...restProps}
+    >
+      {renderStatic ? (
+        <div className="denhaag-progress-list__step-row denhaag-progress-list__step-row--static">
+          <span className="denhaag-progress-list__marker">
+            <Dot status={status} current={current} symbol={number} /> {/* TODO: icon ipv symbol */}
+          </span>
+          <span className="denhaag-progress-list__content">
+            <span className="denhaag-progress-list__label">{label}</span>
+          </span>
+        </div>
+      ) : (
+        <details className="denhaag-progress-list__step-row" open={open}>
+          <summary className="denhaag-progress-list__step-row-button">
+            <span className="denhaag-progress-list__marker">
+              <Dot status={status} current={current} symbol={number} />
+            </span>
+            <span className="denhaag-progress-list__content">
+              <span className="denhaag-progress-list__label">{label}</span>
+            </span>
+            <span className="denhaag-progress-list__chevron">
+              <Icon>
+                <IconChevronDown />
+              </Icon>
+            </span>
+          </summary>
+          {(dateTime || body) && (
+            <div className="denhaag-progress-list__content">
+              {dateTime && (
+                <p className="denhaag-progress-list__date">
+                  <time dateTime={dateTime}>{dateLabel ?? dateTime}</time>
+                </p>
+              )}
+              {body && (
+                <div
+                  className={clsx(
+                    'denhaag-progress-list__body',
+                    `denhaag-progress-list__body--${bodyVariant ?? status}`,
+                  )}
+                >
+                  {body}
+                </div>
+              )}
+            </div>
+          )}
+          {children && (
+            <ol className="denhaag-progress-list__substeps" role="list">
+              {children}
+            </ol>
+          )}
+        </details>
+      )}
+    </li>
+  );
+});
+Step.displayName = 'Step';

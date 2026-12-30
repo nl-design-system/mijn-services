@@ -1,0 +1,135 @@
+/* Dot: marker kolom, dot met alle states, subdot en verborgen tekst. */
+
+.denhaag-progress-list__marker {
+  background-color: var(--denhaag-progress-list-marker-background-color, Canvas);
+  display: grid;
+  flex-shrink: 0;
+  inline-size: var(--_denhaag-progress-list-marker-col-width, 2rem);
+  place-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.denhaag-progress-list__substep .denhaag-progress-list__marker {
+  background-color: transparent;
+  margin-block-start: calc((1lh - 0.75rem) / 2);
+}
+
+.denhaag-progress-list__dot {
+  --utrecht-icon-size: var(--_denhaag-progress-list-dot-icon-size);
+  --_denhaag-progress-list-dot-icon-size: var(--denhaag-progress-list-dot-icon-size, var(--basis-size-icon-sm));
+  --utrecht-icon-color: currentColor;
+  --_denhaag-progress-list-dot-radius: var(--denhaag-progress-list-dot-border-radius, var(--basis-border-radius-round));
+  --_denhaag-progress-list-dot-pbs: var(--denhaag-progress-list-dot-padding-block-start, var(--basis-space-block-sm));
+  --_denhaag-progress-list-dot-pbe: var(--denhaag-progress-list-dot-padding-block-end, var(--basis-space-block-sm));
+  --_denhaag-progress-list-dot-pis: var(--denhaag-progress-list-dot-padding-inline-start, var(--basis-space-block-sm));
+  --_denhaag-progress-list-dot-pie: var(--denhaag-progress-list-dot-padding-inline-end, var(--basis-space-block-sm));
+  --_denhaag-progress-list-dot-border-width: var(
+    --denhaag-progress-list-dot-border-width,
+    var(--basis-border-width-md)
+  );
+
+  background-color: var(--denhaag-progress-list-dot-pending-background-color, var(--basis-color-default-bg-document));
+  block-size: calc(
+    var(--_denhaag-progress-list-dot-icon-size) + var(--_denhaag-progress-list-dot-pbs) +
+      var(--_denhaag-progress-list-dot-pbe)
+  );
+  border-color: var(--denhaag-progress-list-dot-pending-border-color, var(--basis-color-default-border-subtle));
+  border-radius: var(--_denhaag-progress-list-dot-radius);
+  border-style: solid;
+  border-width: var(--_denhaag-progress-list-dot-border-width);
+  color: var(--denhaag-progress-list-dot-pending-color, var(--basis-color-default-color-subtle));
+  display: grid;
+  font-size: var(--_denhaag-progress-list-dot-icon-size);
+  font-weight: var(--denhaag-progress-list-dot-font-weight, var(--basis-text-font-weight-bold));
+  inline-size: calc(
+    var(--_denhaag-progress-list-dot-icon-size) + var(--_denhaag-progress-list-dot-pis) +
+      var(--_denhaag-progress-list-dot-pie)
+  );
+  padding-block-end: var(--_denhaag-progress-list-dot-pbe);
+  padding-block-start: var(--_denhaag-progress-list-dot-pbs);
+  padding-inline-end: var(--_denhaag-progress-list-dot-pie);
+  padding-inline-start: var(--_denhaag-progress-list-dot-pis);
+  place-content: center;
+  place-items: center;
+}
+
+.denhaag-progress-list__dot--checked {
+  background-color: var(--denhaag-progress-list-dot-checked-background-color, var(--basis-color-default-bg-document));
+  border-color: var(--denhaag-progress-list-dot-checked-border-color, var(--basis-color-positive-border-default));
+  color: var(--denhaag-progress-list-dot-checked-icon-color, var(--basis-color-positive-color-default));
+}
+
+.denhaag-progress-list__dot--current {
+  background-color: var(
+    --denhaag-progress-list-dot-current-background-color,
+    var(--basis-color-accent-1-inverse-bg-default)
+  );
+  border-color: var(--denhaag-progress-list-dot-current-border-color, transparent);
+  color: var(--denhaag-progress-list-dot-current-icon-color, var(--basis-color-accent-1-inverse-color-default, Canvas));
+}
+
+.denhaag-progress-list__dot--warning {
+  background-color: var(
+    --denhaag-progress-list-dot-warning-background-color,
+    var(--basis-color-warning-inverse-bg-default)
+  );
+  border-color: var(--denhaag-progress-list-dot-warning-border-color, transparent);
+  color: var(--denhaag-progress-list-dot-warning-icon-color, var(--basis-color-warning-inverse-color-default));
+}
+
+.denhaag-progress-list__dot--error {
+  background-color: var(
+    --denhaag-progress-list-dot-error-background-color,
+    var(--basis-color-negative-inverse-bg-default)
+  );
+  border-color: var(--denhaag-progress-list-dot-error-border-color, transparent);
+  color: var(--denhaag-progress-list-dot-error-icon-color, var(--basis-color-negative-inverse-color-default));
+}
+
+.denhaag-progress-list__dot--sub {
+  --_denhaag-progress-list-dot-sub-size: var(--denhaag-progress-list-dot-sub-size, 0.75rem);
+
+  block-size: var(--_denhaag-progress-list-dot-sub-size);
+  border: none;
+  inline-size: var(--_denhaag-progress-list-dot-sub-size);
+}
+
+.denhaag-progress-list__dot--sub.denhaag-progress-list__dot--checked,
+.denhaag-progress-list__dot--sub.denhaag-progress-list__dot--current {
+  background-color: var(--denhaag-progress-list-dot-sub-positive-color, var(--basis-color-positive-color-default));
+}
+
+.denhaag-progress-list__dot--sub.denhaag-progress-list__dot--warning {
+  background-color: var(--denhaag-progress-list-dot-sub-warning-color, var(--basis-color-warning-color-default));
+}
+
+.denhaag-progress-list__dot--sub.denhaag-progress-list__dot--error {
+  background-color: var(--denhaag-progress-list-dot-sub-danger-color, var(--basis-color-negative-color-default));
+}
+
+.denhaag-progress-list__dot--sub.denhaag-progress-list__dot--pending {
+  background-color: var(--denhaag-progress-list-dot-sub-neutral-color, var(--basis-color-default-border-subtle));
+}
+
+/* natuurlijke sr-pause (onzichtbare ".") */
+.denhaag-progress-list__sr-pause::after {
+  clip-path: inset(50%) !important;
+  content: ".";
+  font-size: 0.1px;
+}
+
+/* SR only  */
+.denhaag-progress-list__sr-only {
+  block-size: 1px;
+  border: 0;
+  clip-path: inset(50%);
+  inline-size: 1px;
+  margin-block: -1px;
+  margin-inline: -1px;
+  overflow: hidden;
+  padding-block: 0;
+  padding-inline: 0;
+  position: absolute;
+  white-space: nowrap;
+}
