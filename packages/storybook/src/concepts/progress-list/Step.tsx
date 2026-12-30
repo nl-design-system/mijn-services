@@ -5,14 +5,11 @@ import { type ComponentPropsWithoutRef, forwardRef } from 'react';
 import { Dot } from './Dot';
 import type { ProgressListStepBase } from './ProgressListStepData';
 import '@utrecht/icon-css/dist/index.css';
-
-// zelfde refactor als in SubStep
 export interface StepProps extends ComponentPropsWithoutRef<'li'>, ProgressListStepBase {
   className?: string;
-  // current?: boolean;
   static?: boolean;
   open?: boolean;
-  number?: number; // number ook via icon op te halen + same size maken, geen apart number (if voor axe dan miss https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-posinset)
+  number?: number;
 }
 
 export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
@@ -23,7 +20,7 @@ export const Step = forwardRef<HTMLLIElement, StepProps>(function Step(
     status,
     dateTime,
     dateLabel,
-    body, // Krijgt een body op stapniveau ook een gekleurd vlak?
+    body,
     bodyVariant,
     static: isStatic,
     open,

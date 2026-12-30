@@ -303,42 +303,12 @@ export const GeenDatum: Story = {
   ),
 };
 
-// Tijd over:
+// TODO
 // [ ] Lange labels en lange body
 // [ ] Body met actieknop
-// [ ] Neutrale body
-// [ ] Laatste stap open, met substappen
-
-// Later, samen met de fixes:
 // [ ] Info-body en success-body
 // [ ] Static stap met datum, body en substappen
 // [ ] Alleen dateLabel
 // [ ] Huidige substap
 // [ ] Data via steps
-// [ ] Donker thema
-
-export const ScenarioX: Story = {
-  name: 'Scenario X: KORTE OMSCHRIJVING',
-  render: () => (
-    <ProgressList aria-label="Figma scenario X">
-      {/* Afgeronde stap: geen number, anders verdwijnt het vinkje */}
-      <Step status="checked" label="STAP 1" static />
-
-      {/* Huidige stap: status is pending, warning of error */}
-      <Step status="pending" label="STAP 2" current open dateTime="2026-05-08" dateLabel=" mei 2026">
-        <SubStep status="checked" label="SUBSTAP 1" dateTime="2026-05-08" dateLabel="8 mei 2026" />
-        <SubStep
-          status="warning"
-          label="SUBSTAP 2"
-          dateTime="2026-05-10"
-          dateLabel="10 mei 2026"
-          body={<Paragraph>WAT IS ER, EN WAT KAN IEMAND DOEN?</Paragraph>}
-        />
-        <SubStep status="pending" label="SUBSTAP 3" />
-      </Step>
-
-      {/* Stap die nog moet komen */}
-      <Step status="pending" label="STAP 3" number={3} static />
-    </ProgressList>
-  ),
-};
+// [ ] Darkmode thema?

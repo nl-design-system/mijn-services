@@ -71,7 +71,6 @@ details.denhaag-progress-list__step-row > .denhaag-progress-list__content {
 
 /* Chevron (utrecht-icon-mixin) */
 
-/* ?: Gebruik verschillende icons, hier Utrecht maar bij Dot ook DH. Beter consistent houden? */
 .denhaag-progress-list__chevron {
   --utrecht-icon-size: var(--denhaag-progress-list-chevron-size, 1.25rem);
   --utrecht-icon-color: var(--denhaag-progress-list-chevron-color, var(--basis-color-default-color-subtle));

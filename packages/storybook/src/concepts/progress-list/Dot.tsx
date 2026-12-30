@@ -5,12 +5,6 @@ import clsx from 'clsx';
 import type { ReactNode } from 'react';
 import '@utrecht/icon-css/dist/index.css';
 import type { ProgressListStatus } from './ProgressListStepData';
-// pending & current hebben getallen - via symbol? Of ook een Icon voor consistentie? Vragen bij Robbert
-
-// DH Process Steps gebruikt aparte Step Marker import, maar die mist bepaalde accessibility dingen.
-// Opties: step marker verbeteren en die gebruiken? Of Progress List deze eigen Dot gebruiken?
-
-// op dit moment geen forwardRef (= niet nodig denk ik? naar dot miss overkill, bij step mogelijk wel van meerwaarde)
 
 export interface DotProps {
   status: ProgressListStatus;

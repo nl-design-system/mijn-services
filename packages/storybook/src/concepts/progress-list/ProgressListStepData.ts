@@ -4,36 +4,15 @@ export type ProgressListStatus = 'checked' | 'warning' | 'error' | 'pending';
 export interface ProgressListStepBase {
   label: string;
   status: ProgressListStatus;
-  // checked als aparte prop? boolean? (edge case: mocht interterm ooit nodig zijn = aparte prop ernaast)
   dateTime?: string; // ISO 8601, voor het dateTime-attribuut van <time>
   dateLabel?: string; // voor leesbare tekst (bijv. 10 mei, 2026). Formatteren buiten comp (bv. met Intl.DateTimeFormat)
-  current?: boolean; // Vraag voor Thijs: kan een substap de huidige zijn? (Zo niet = current alleen bij StepProps)
+  current?: boolean;
   body?: ReactNode;
   bodyVariant?: 'checked' | 'warning' | 'error' | 'pending';
 }
 
 export interface ProgressListStepData extends ProgressListStepBase {
-  substeps?: ProgressListSubStepData[]; // subSteps
+  substeps?: ProgressListSubStepData[];
 }
 
 export interface ProgressListSubStepData extends ProgressListStepBase {}
-
-// Test
-// const stap2: ProgressListStepData = {
-//   label: 'In behandeling',
-//   status: 'warning',
-//   date: '10 mei 2026',
-//   body: {
-//     text: 'Momenteel is het uitzonderlijk druk. Houd hierdoor rekening met 2 weken verwerkingstijd.',
-//   },
-//   substeps: [
-//     {
-//       label: 'Review van documenten',
-//       status: 'warning',
-//       date: '10 mei 2026',
-//       body: {
-//         text: 'Momenteel is het uitzonderlijk druk. Houd hierdoor rekening met 2 weken verwerkingstijd.',
-//       },
-//     },
-//   ],
-// };
