@@ -96,5 +96,5 @@
   --denhaag-progress-list-max-inline-size: 32rem;
   --denhaag-progress-list-step-gap: 1.5rem;
   --denhaag-progress-list-substep-gap: 1.5rem;
-  --denhaag-progress-list-substeps-gap: 0.5rem;
+  --denhaag-progress-list-substeps-gap: 1.5rem;
 }
