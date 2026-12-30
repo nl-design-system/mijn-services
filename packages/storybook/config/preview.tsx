@@ -42,6 +42,9 @@ const withTheme = (Story: any, { parameters, args }: { parameters: any; args: an
 };
 
 const preview: Preview = {
+  initialGlobals: {
+    lang: 'nl',
+  },
   decorators: [
     (Story, options) => {
       return options.parameters['isPage'] ? (
