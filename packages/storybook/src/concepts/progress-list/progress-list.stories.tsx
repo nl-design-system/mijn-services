@@ -157,11 +157,151 @@ export const Scenario4: Story = {
 };
 
 // Niet in Figma:
-// [ ] Fout (eigen voorstel)
-// [ ] Alles afgerond
-// [ ] Eén stap
-// [ ] Geen substappen
-// [ ] Geen datum
+
+export const Fout: Story = {
+  name: 'Fout in een (sub)stap',
+  render: () => (
+    <ProgressList aria-label="Fout in een (sub)stap">
+      <Step status="checked" label="Ontvangen" static />
+
+      <Step status="error" label="In behandeling" current open dateTime="2026-05-08" dateLabel="8 mei 2026">
+        <SubStep
+          status="error"
+          label="Review van documenten"
+          dateTime="2026-05-08"
+          dateLabel="8 mei 2026"
+          body={
+            <>
+              <Paragraph>
+                We kunnen uw document niet openen. Stuur het opnieuw op. Daarna gaan we verder met uw aanvraag.
+              </Paragraph>
+              <Link href="#">
+                Document opnieuw versturen
+                <Icon>
+                  <IconArrowRight />
+                </Icon>
+              </Link>
+            </>
+          }
+        />
+
+        <SubStep status="pending" label="Intern overleg" />
+        <SubStep status="pending" label="Stemmen" />
+      </Step>
+
+      <Step status="pending" label="Resultaat" number={3} static />
+    </ProgressList>
+  ),
+};
+
+export const AllesAfgerond: Story = {
+  name: 'Alles afgerond',
+  render: () => (
+    <ProgressList aria-label="Alles afgerond">
+      <Step status="checked" label="Ontvangen" static />
+
+      <Step status="checked" label="In behandeling" dateTime="2026-05-08" dateLabel="8 mei 2026">
+        <SubStep status="checked" label="Review van documenten" dateTime="2026-05-08" dateLabel="8 mei 2026" />
+        <SubStep status="checked" dateTime="2026-05-10" dateLabel="10 mei 2026" label="Intern overleg" />
+        <SubStep status="checked" label="Stemmen" dateTime="2026-05-09" dateLabel="9 mei 2026" />
+      </Step>
+
+      <Step
+        status="checked"
+        label="Resultaat"
+        dateTime="2026-05-10"
+        dateLabel="10 mei 2026"
+        open
+        body={
+          <>
+            <Paragraph>Uw aanvraag is goedgekeurd. </Paragraph>
+            <Link href="#">
+              Brief bekijken
+              <Icon>
+                <IconArrowRight />
+              </Icon>
+            </Link>
+          </>
+        }
+      />
+    </ProgressList>
+  ),
+};
+
+export const EenStap: Story = {
+  name: 'Één stap',
+  render: () => (
+    <ProgressList aria-label="Een stap">
+      <Step
+        status="checked"
+        label="In behandeling"
+        dateTime="2026-05-08"
+        dateLabel="8 mei 2026"
+        open
+        current
+        number={1}
+      >
+        <SubStep status="checked" label="Review van documenten" dateTime="2026-05-08" dateLabel="8 mei 2026" />
+      </Step>
+    </ProgressList>
+  ),
+};
+
+export const GeenSubstappen: Story = {
+  name: 'Geen substappen',
+  render: () => (
+    <ProgressList aria-label="Geen substappen">
+      <Step status="checked" label="Ontvangen" static />
+
+      <Step
+        status="warning"
+        label="In behandeling"
+        current
+        open
+        dateTime="2026-05-08"
+        dateLabel="8 mei 2026"
+        body={
+          <>
+            <Paragraph>De door u aangeleverde documenten zijn niet compleet.</Paragraph>
+            <Link href="#">
+              Documenten bekijken
+              <Icon>
+                <IconArrowRight />
+              </Icon>
+            </Link>
+          </>
+        }
+      ></Step>
+
+      <Step status="pending" label="Resultaat" number={3} static />
+    </ProgressList>
+  ),
+};
+
+export const GeenDatum: Story = {
+  name: 'Geen datum',
+  render: () => (
+    <ProgressList aria-label="Geen datum">
+      <Step status="checked" label="Ontvangen" static />
+
+      <Step status="warning" label="In behandeling" current open>
+        <SubStep status="checked" label="Review van documenten" />
+        <SubStep
+          status="warning"
+          label="Intern overleg"
+          body={
+            <Paragraph>
+              Momenteel is het uitzonderlijk druk. Houd hierdoor rekening met 2 weken verwerkingstijd.
+            </Paragraph>
+          }
+        />
+        <SubStep status="pending" label="Stemmen" />
+      </Step>
+
+      <Step status="pending" label="Resultaat" number={3} static />
+    </ProgressList>
+  ),
+};
 
 // Tijd over:
 // [ ] Lange labels en lange body
