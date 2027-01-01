@@ -64,7 +64,7 @@
     "react-syntax-highlighter": "16.1.2",
     "rimraf": "6.1.4",
     "sass-embedded": "1.108.2",
-    "storybook": "10.6.9",
+    "storybook": "11.1.2",
     "typescript": "5.9.3",
     "vite": "8.4.0"
   }
