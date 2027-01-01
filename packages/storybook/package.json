@@ -65,7 +65,7 @@
     "rimraf": "6.1.4",
     "sass-embedded": "1.108.2",
     "storybook": "10.6.9",
-    "typescript": "5.9.3",
+    "typescript": "7.1.2",
     "vite": "8.4.0"
   }
 }
