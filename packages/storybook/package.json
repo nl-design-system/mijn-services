@@ -45,7 +45,7 @@
     "@storybook/addon-a11y": "10.6.9",
     "@storybook/addon-docs": "10.6.9",
     "@storybook/addon-links": "10.6.9",
-    "@storybook/react-vite": "10.6.9",
+    "@storybook/react-vite": "11.1.2",
     "@tabler/icons-react": "3.54.0",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
